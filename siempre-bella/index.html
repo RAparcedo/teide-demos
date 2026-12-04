@@ -72,7 +72,7 @@ html:not(.js) .js-only { display: none; }
 .disp { font-family: var(--disp); font-weight: 400; letter-spacing: .012em; line-height: .9; text-transform: uppercase; }
 .kick { font: 500 .78rem/1.3 var(--mono); letter-spacing: .14em; text-transform: uppercase; display: flex; gap: .7em; align-items: baseline; }
 .kick b { font-weight: 500; color: var(--mute-l); }
-.hero .kick b, .s-opin .kick b, .s-alma .kick b { color: var(--mute-d); }
+.s-opin .kick b, .s-alma .kick b { color: var(--mute-d); }
 .s-cita .kick b { color: var(--amber-hi); }
 .sec { position: relative; padding-block: clamp(4.2rem, 10vw, 8rem); }
 .sec h2 { font-size: clamp(3.3rem, 12.5vw, 8.2rem); margin-top: .9rem; }
@@ -96,7 +96,7 @@ html:not(.js) .js-only { display: none; }
 .lang button { background: none; border: 0; min-width: 2.75rem; min-height: 2.75rem; padding: 0 .7rem; font: 500 .8rem/1 var(--mono); letter-spacing: .08em; color: var(--mute-d); }
 .lang button[aria-pressed="true"] { background: var(--chalk); color: var(--ink); }
 .mast .btn { min-height: 2.75rem; padding: .5rem 1.05rem; font-size: .93rem; }
-.count { display: inline-grid; place-items: center; min-width: 1.5em; height: 1.5em; padding: 0 .35em; border-radius: 999px; background: var(--ink); color: var(--amber-hi); font: 500 .78em/1 var(--mono); }
+.count { display: inline-grid; place-items: center; min-width: 1.6em; height: 1.6em; padding: 0 .5em; border-radius: 999px; background: var(--ink); color: var(--amber-hi); font: 500 .78em/1 var(--mono); }
 .count[data-n="0"] { display: none; }
 @media (max-width: 47.99rem) { .mast { position: static; } .mast .btn { display: none; } }
 
@@ -117,8 +117,10 @@ html:not(.js) .js-only { display: none; }
 .st-hero { top: 0; right: -9%; width: min(74%, 47rem); height: 100%; opacity: .96; -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 55%, transparent 97%); mask-image: linear-gradient(180deg, #000 0%, #000 55%, transparent 97%); }
 .scrim { position: absolute; inset: 0; z-index: -1; background: linear-gradient(100deg, var(--ink) 0%, rgba(22, 21, 20, .9) 34%, rgba(22, 21, 20, .3) 62%, rgba(22, 21, 20, 0) 80%), linear-gradient(180deg, rgba(22, 21, 20, 0) 0%, rgba(22, 21, 20, 0) 36%, var(--ink) 64%); }
 .hero-copy { grid-column: 1 / -1; position: relative; }
-.hero .kick { color: var(--amber-hi); flex-direction: column; gap: .3rem; max-width: 56%; }
-.hero h1 { font-size: clamp(5.6rem, 27.5vw, 17rem); line-height: .8; margin-top: 1rem; text-shadow: 0 0 2px rgba(22, 21, 20, .9), 0 3px 30px rgba(22, 21, 20, .8); }
+.salon { font: 600 clamp(1.05rem, 3.4vw, 1.3rem)/1.25 var(--body); color: var(--amber-hi); margin-top: 1rem; text-shadow: 0 1px 14px rgba(22, 21, 20, .8); }
+.salon-what { color: var(--chalk); font-weight: 400; }
+.salon-what::before { content: "· "; color: var(--mute-d); }
+.hero h1 { font-size: clamp(5.6rem, 27.5vw, 17rem); line-height: .8; margin-top: 0; text-shadow: 0 0 2px rgba(22, 21, 20, .9), 0 3px 30px rgba(22, 21, 20, .8); }
 .hero h1 .w { display: block; overflow: hidden; padding-top: .06em; }
 .hero h1 .ltr { display: inline-block; }
 .swash { display: block; width: clamp(9rem, 34vw, 21rem); height: .62rem; margin-top: 1.1rem; border-radius: 999px; background: var(--tone); transform-origin: 0 50%; transition: background-color .8s; box-shadow: 0 0 0 1px rgba(246, 242, 236, .28); }
@@ -133,7 +135,7 @@ html:not(.js) .js-only { display: none; }
 .card { grid-column: 1 / -1; position: relative; background: rgba(33, 31, 29, .92); border: 1px solid rgba(246, 242, 236, .2); border-radius: 1.2rem; padding: 1.15rem 1.25rem 1.2rem; max-width: 25rem; transform: rotate(-1.4deg); box-shadow: 0 24px 50px -18px rgba(0, 0, 0, .7); }
 .flap { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem .7rem; }
 .flap-w { display: inline-flex; gap: 2px; font: 400 1.75rem/1 var(--disp); letter-spacing: .04em; }
-.fl { display: inline-grid; place-items: center; min-width: .78em; padding: .16em .1em .08em; background: #0c0b0b; color: var(--amber-hi); border-radius: 3px; box-shadow: inset 0 -1px 0 rgba(255, 255, 255, .08); }
+.fl { display: inline-grid; place-items: center; min-width: .86em; padding: .2em .2em .12em; background: #0c0b0b; color: var(--amber-hi); border-radius: 3px; box-shadow: inset 0 -1px 0 rgba(255, 255, 255, .08); }
 .flap.closed .fl { color: var(--mute-d); }
 .flap-d { font: 500 .84rem/1.3 var(--mono); color: var(--chalk); }
 .card ul { margin-top: .95rem; display: grid; gap: .55rem; font-size: .98rem; }
@@ -144,7 +146,6 @@ html:not(.js) .js-only { display: none; }
 @media (min-width: 60rem) {
 	.scrim { background: linear-gradient(95deg, var(--ink) 0%, rgba(22, 21, 20, .86) 40%, rgba(22, 21, 20, 0) 66%); }
 	.hero-in { padding-top: 4.6rem; }
-	.hero .kick { flex-direction: row; gap: .9em; max-width: none; }
 	.hero h1 { font-size: clamp(9rem, 16.5vw, 13.4rem); }
 	.hero-copy { grid-column: 1 / span 8; }
 	.card { grid-column: 9 / -1; justify-self: end; align-self: end; margin-bottom: .6rem; }
@@ -159,7 +160,7 @@ html:not(.js) .js-only { display: none; }
 .grp-k { color: var(--mute-l); }
 .svc, .rit { width: 100%; display: flex; align-items: baseline; gap: .9rem; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line); padding: .78rem .5rem .62rem .15rem; min-height: 3.6rem; position: relative; transition: background-color .25s, color .25s, padding .3s var(--out); }
 .svc-n, .rit-n { font: 400 clamp(1.8rem, 6.6vw, 2.5rem)/.95 var(--disp); letter-spacing: .015em; text-transform: uppercase; flex: 1 1 auto; min-width: 0; }
-.svc-c { font: 500 .76rem/1.2 var(--mono); letter-spacing: .06em; color: var(--mute-l); white-space: nowrap; transition: color .25s; }
+.svc-c { font: 500 .78rem/1.2 var(--mono); letter-spacing: .01em; color: var(--mute-l); white-space: nowrap; transition: color .25s; }
 .svc-ck { align-self: center; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; box-shadow: inset 0 0 0 1.5px currentColor; flex: none; transition: transform .35s var(--spring), background-color .25s, color .25s; }
 .svc-ck .ico { width: 1rem; height: 1rem; transition: transform .35s var(--spring); }
 .svc:hover, .rit:hover { background: var(--chalk-2); }
@@ -175,7 +176,7 @@ html:not(.js) .js-only { display: none; }
 .rit:hover { background: var(--green-2); }
 .rit[aria-pressed="true"] { background: var(--chalk); color: var(--ink); }
 .rit-n { flex: 0 0 auto; }
-.rit-d { font: 500 .8rem/1.2 var(--mono); letter-spacing: .05em; margin-left: auto; white-space: nowrap; }
+.rit-d { font: 500 .8rem/1.2 var(--mono); letter-spacing: .01em; margin-left: auto; white-space: nowrap; }
 .rit-track { order: 5; flex: 1 0 100%; height: .5rem; border-radius: 999px; background: rgba(246, 242, 236, .14); overflow: hidden; }
 .rit[aria-pressed="true"] .rit-track { background: rgba(22, 21, 20, .12); }
 .rit-bar { display: block; height: 100%; width: calc(var(--w) * 100%); border-radius: inherit; background: var(--amber); transform-origin: 0 50%; }
@@ -195,7 +196,7 @@ html:not(.js) .js-only { display: none; }
 .s-color .lede { color: #4b443c; }
 .quote-big { font: 400 clamp(2.5rem, 9.4vw, 5.2rem)/.94 var(--disp); text-transform: uppercase; letter-spacing: .012em; margin-top: 1.1rem; }
 .quote-big mark { background: linear-gradient(transparent 54%, var(--amber) 54%, var(--amber) 90%, transparent 90%); color: inherit; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.quote-by { font: 500 .8rem/1.3 var(--mono); letter-spacing: .06em; margin-top: .9rem; color: #4b443c; }
+.quote-by { font: 500 .82rem/1.3 var(--mono); letter-spacing: .01em; margin-top: .9rem; color: #4b443c; }
 .tube { position: relative; margin-top: 2.2rem; border-radius: 1.4rem; background: var(--chalk); min-height: 24rem; overflow: hidden; isolation: isolate; box-shadow: 0 30px 60px -30px rgba(74, 49, 35, .55); }
 .st-color { inset: 0; width: 100%; height: 100%; }
 .tube-label { position: absolute; left: 1rem; bottom: 1rem; right: 1rem; background: var(--ink); color: var(--chalk); border-radius: .9rem; padding: .8rem 1rem .75rem; display: grid; gap: .1rem; }
@@ -224,7 +225,7 @@ html:not(.js) .js-only { display: none; }
 .years .n { font: 400 clamp(7.5rem, 31vw, 15rem)/.76 var(--disp); color: var(--amber); letter-spacing: -.01em; }
 .years p { font: 500 .86rem/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; padding-bottom: .6rem; max-width: 12rem; }
 .story { font-size: clamp(1.2rem, 2.5vw, 1.6rem); line-height: 1.38; margin-top: 2rem; max-width: 33rem; }
-.story-by { font: 500 .78rem/1.3 var(--mono); letter-spacing: .06em; color: var(--leaf); margin-top: .8rem; }
+.story-by { font: 500 .8rem/1.3 var(--mono); letter-spacing: .01em; color: var(--leaf); margin-top: .8rem; }
 .traits { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.6rem; }
 .traits li { border: 1.5px solid rgba(246, 242, 236, .5); border-radius: 999px; padding: .42rem .9rem; font-weight: 600; font-size: .95rem; }
 .slots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin-top: 2.6rem; }
@@ -256,7 +257,7 @@ html:not(.js) .js-only { display: none; }
 .rv p { margin-top: .7rem; font-size: 1.06rem; line-height: 1.5; }
 .rv-big p { font-size: clamp(1.25rem, 2.6vw, 1.7rem); line-height: 1.36; font-weight: 500; }
 .rv mark { background: linear-gradient(var(--amber-hi), var(--amber-hi)) 0 88% / 100% .5em no-repeat; color: inherit; }
-.rv footer { margin-top: .9rem; font: 500 .76rem/1.4 var(--mono); letter-spacing: .04em; color: var(--mute-l); }
+.rv footer { margin-top: .9rem; font: 500 .78rem/1.4 var(--mono); letter-spacing: .01em; color: var(--mute-l); }
 .rv footer b { color: var(--ink); font-weight: 500; }
 @media (min-width: 60rem) {
 	.s-opin .head { grid-column: 1 / span 5; }
@@ -290,7 +291,7 @@ html:not(.js) .js-only { display: none; }
 .slip dt { color: var(--mute-l); letter-spacing: .06em; text-transform: uppercase; font-size: .74rem; padding-top: .12rem; }
 .slip dd { margin: 0; overflow-wrap: anywhere; }
 .slip dd.dim { color: var(--mute-l); }
-.stamp { position: absolute; right: 1rem; top: 1rem; font: 500 .68rem/1.1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--teal); border: 2px solid var(--teal); border-radius: .4rem; padding: .32rem .5rem; transform: rotate(7deg) scale(.6); opacity: 0; transition: opacity .3s, transform .5s var(--spring); }
+.stamp { position: absolute; right: 1rem; top: 1rem; font: 500 .68rem/1.1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--teal); border: 2px solid var(--teal); border-radius: .4rem; padding: .5rem .75rem; transform: rotate(7deg) scale(.6); opacity: 0; transition: opacity .3s, transform .5s var(--spring); }
 .slip.ready .stamp { opacity: 1; transform: rotate(7deg); }
 .slip .btn { width: 100%; margin-top: 1.1rem; }
 .btn-wa { background: #0f6b3c; color: #fff; }
@@ -365,9 +366,9 @@ html:not(.js) .js-only { display: none; }
 .motion .strands.reset .s-dye path { stroke-dashoffset: 1 !important; transition: none !important; }
 .motion .hero h1 .ltr { transform: translateY(108%); }
 .motion .hero.on h1 .ltr { transform: none; transition: transform .9s var(--out) calc(var(--l) * 48ms + 520ms); }
-.motion .hero .kick, .motion .hero .typed-line, .motion .hero .lede, .motion .hero .cta { opacity: 0; transform: translateY(14px); }
-.motion .hero.on .kick, .motion .hero.on .typed-line, .motion .hero.on .lede, .motion .hero.on .cta { opacity: 1; transform: none; transition: opacity .7s var(--out) var(--d, .3s), transform .8s var(--out) var(--d, .3s); }
-.motion .hero .typed-line { --d: 1.25s; } .motion .hero .lede { --d: 1.4s; } .motion .hero .cta { --d: 1.55s; }
+.motion .hero .salon, .motion .hero .typed-line, .motion .hero .lede, .motion .hero .cta { opacity: 0; transform: translateY(14px); }
+.motion .hero.on .salon, .motion .hero.on .typed-line, .motion .hero.on .lede, .motion .hero.on .cta { opacity: 1; transform: none; transition: opacity .7s var(--out) var(--d, .3s), transform .8s var(--out) var(--d, .3s); }
+.motion .hero .salon { --d: 1.2s; } .motion .hero .typed-line { --d: 1.3s; } .motion .hero .lede { --d: 1.4s; } .motion .hero .cta { --d: 1.55s; }
 .motion .hero .swash { transform: scaleX(0); }
 .motion .hero.on .swash { transform: none; transition: transform .9s var(--out) 1.15s, background-color .8s; }
 .motion .hero .card { opacity: 0; transform: rotate(4deg) translateY(40px); }
@@ -441,9 +442,9 @@ html:not(.js) .js-only { display: none; }
 	<div class="scrim" aria-hidden="true"></div>
 	<div class="pg hero-in">
 		<div class="hero-copy">
-			<p class="kick"><span>Alma by Siempre Bella</span><b data-en="Hair &amp; beauty">Peluquería y estética</b></p>
 			<h1 class="disp" aria-label="Siempre Bella"><span class="w"><span class="ltr" style="--l:0">S</span><span class="ltr" style="--l:1">i</span><span class="ltr" style="--l:2">e</span><span class="ltr" style="--l:3">m</span><span class="ltr" style="--l:4">p</span><span class="ltr" style="--l:5">r</span><span class="ltr" style="--l:6">e</span></span> <span class="w"><span class="ltr" style="--l:7">B</span><span class="ltr" style="--l:8">e</span><span class="ltr" style="--l:9">l</span><span class="ltr" style="--l:10">l</span><span class="ltr" style="--l:11">a</span></span></h1>
 			<span class="swash" aria-hidden="true"></span>
+			<p class="salon"><span>Alma by Siempre Bella</span> <span class="salon-what" data-en="hair &amp; beauty salon">peluquería y estética</span></p>
 			<p class="typed-line"><span data-en="People come here for">Aquí se viene a por</span> <span class="typed" data-words="[[&quot;cortes&quot;, &quot;cuts&quot;], [&quot;color&quot;, &quot;colour&quot;], [&quot;mechas&quot;, &quot;highlights&quot;], [&quot;peinados&quot;, &quot;styling&quot;], [&quot;cejas y pestañas&quot;, &quot;brows &amp; lashes&quot;], [&quot;faciales&quot;, &quot;facials&quot;], [&quot;manicura&quot;, &quot;manicure&quot;], [&quot;un masaje relajante&quot;, &quot;a relaxing massage&quot;]]"><span class="typed-w" data-en="cuts">cortes</span><span class="caret" aria-hidden="true"></span></span></p>
 			<p class="lede" data-en="Hair and beauty on Avenida de Buenos Aires, Santa Cruz. Behind it is Ana Lía, beautician and hairdresser with more than 23 years in the trade.">Peluquería y estética en la Avenida de Buenos Aires, en Santa Cruz. Detrás está Ana Lía, esteticista y peluquera con más de 23 años de oficio.</p>
 			<div class="cta">
