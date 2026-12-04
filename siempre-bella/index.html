@@ -5,16 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Siempre Bella · peluquería y estética en la Avenida de Buenos Aires, Santa Cruz de Tenerife</title>
-<meta name="description" content="Siempre Bella (Alma by Siempre Bella): peluquería y estética en Av. de Buenos Aires, 94, Santa Cruz de Tenerife. Cortes, color, mechas, K89, faciales, cejas y pestañas, manicura y masaje. Lun–Vie 10:30–18:30 · Sáb 10:30–14:00 · Dom cerrado. Cita por WhatsApp.">
+<meta name="description" content="Siempre Bella: peluquería, estética y nutrición en Av. de Buenos Aires, 94, Santa Cruz de Tenerife. Cortes, color, mechas, keratina, faciales, cejas y pestañas, manicura y suplementación deportiva. Lun–Vie 10:30–13:30 y 16:30–19:30 · Sáb con cita previa · Dom cerrado. Cita por WhatsApp.">
 <meta property="og:title" content="Siempre Bella · peluquería y estética en Santa Cruz">
-<meta property="og:description" content="Cortes, color, mechas, estética y los rituales Alma, de la mano de Ana Lía. Cita por WhatsApp.">
-<meta property="og:image" content="https://raparcedo.github.io/teide-demos/siempre-bella/assets/og.jpg">
+<meta property="og:description" content="Cortes, color, mechas, estética y suplementación deportiva, de la mano de Ana Lía. Cita por WhatsApp.">
+<meta property="og:image" content="https://raparcedo.github.io/teide-demos/siempre-bella/assets/og-v2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://raparcedo.github.io/teide-demos/siempre-bella/">
 <meta name="theme-color" content="#161514">
 <link rel="preload" href="assets/fonts/display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/body.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/salon-640.webp" imagesrcset="assets/img/salon-640.webp 640w, assets/img/salon-900.webp 900w, assets/img/salon-1200.webp 1200w" imagesizes="(min-width: 60rem) 33rem, 92vw" fetchpriority="high">
 <script>
 /* Motion is opt-in: without this class every element sits in its finished state (JS off, reduced motion).
    If the main script never finishes, the class comes off again after 3 s and everything shows. */
@@ -33,7 +34,8 @@
 @font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/mono.woff2") format("woff2"); font-weight: 500; font-display: swap; }
 
 /* Colours come from her salon as it looks in her own photos: white brick, charcoal chairs, the green wall,
-   the teal treatment bed and the warm hanging bulbs. The hair tones are the colour chart. */
+   the teal treatment bed, the warm hanging bulbs and the copper of her pendant lamps. The hair tones are the
+   colour chart. */
 :root {
 	--ink: #161514; --ink-2: #211f1d; --ink-3: #2e2b28;
 	--chalk: #f6f2ec; --chalk-2: #ebe5db; --chalk-3: #ddd5c8;
@@ -41,6 +43,8 @@
 	--teal: #155652; --teal-2: #1b6b66; --mint: #d3ebe6;
 	--amber: #f4b85c; --amber-hi: #ffdfa3; --amber-ink: #5a3706;
 	--sand: #eddfca; --sand-2: #e0cfb5;
+	--copper: #d39a7a; --copper-2: #c2835f; --copper-ink: #47240f;
+	--line: rgba(22, 21, 20, .16);
 	--mute-d: #c3bcb1; --mute-l: #57514a;
 	--tone: #b85f2c; --tone-prev: #3a2a22;
 	--disp: "Bebas Neue", "Arial Narrow", Impact, sans-serif;
@@ -91,7 +95,7 @@ html:not(.js) .js-only { display: none; }
 .mast { position: sticky; top: 0; z-index: 30; background: var(--ink); color: var(--chalk); border-bottom: 1px solid rgba(246, 242, 236, .12); }
 .mast-in { display: flex; align-items: center; gap: 1rem; min-height: 3.6rem; }
 .brand { font: 400 1.7rem/1 var(--disp); letter-spacing: .03em; text-decoration: none; margin-right: auto; display: inline-flex; align-items: center; gap: .55rem; }
-.brand i { width: .62rem; height: .62rem; border-radius: 50%; background: var(--tone); box-shadow: 0 0 0 2px rgba(246, 242, 236, .5); transition: background-color .8s; }
+.brand i { width: 1.42rem; aspect-ratio: 336 / 370; background: var(--chalk); -webkit-mask: url("assets/img/sb-mono.webp") center / contain no-repeat; mask: url("assets/img/sb-mono.webp") center / contain no-repeat; transform: translateY(-.06em); }
 .lang { display: inline-flex; border-radius: 999px; box-shadow: inset 0 0 0 1px rgba(246, 242, 236, .4); overflow: hidden; }
 .lang button { background: none; border: 0; min-width: 2.75rem; min-height: 2.75rem; padding: 0 .7rem; font: 500 .8rem/1 var(--mono); letter-spacing: .08em; color: var(--mute-d); }
 .lang button[aria-pressed="true"] { background: var(--chalk); color: var(--ink); }
@@ -103,7 +107,7 @@ html:not(.js) .js-only { display: none; }
 /* ---------- hero: her hanging bulbs come on, then the lock of hair takes its colour ---------- */
 .hero { position: relative; background: var(--ink); color: var(--chalk); overflow: hidden; isolation: isolate; }
 .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(60rem 44rem at var(--mx, 82%) var(--my, 4%), rgba(244, 184, 92, .26), rgba(244, 184, 92, .07) 42%, transparent 70%); }
-.hero-in { align-items: end; row-gap: 2.2rem; padding-block: clamp(6.4rem, 17vw, 8.6rem) clamp(3rem, 7vw, 5rem); min-height: min(52rem, calc(100svh - 3.6rem)); position: relative; }
+.hero-in { align-items: start; row-gap: 1.7rem; padding-block: clamp(5.6rem, 15vw, 8.6rem) clamp(3rem, 7vw, 5rem); position: relative; }
 .bulbs { position: absolute; top: 0; right: clamp(.4rem, 5vw, 5rem); width: clamp(8.6rem, 21vw, 15rem); height: auto; z-index: 1; pointer-events: none; }
 .bulb line { stroke: #77706a; stroke-width: 1.4; }
 .bulb .cap { fill: #48433e; }
@@ -114,17 +118,15 @@ html:not(.js) .js-only { display: none; }
 .strands .s-base path { stroke: var(--tone-prev); }
 .strands .s-dye path { stroke: var(--tone); stroke-dasharray: 1; stroke-dashoffset: 0; }
 .strands .s-sheen path { stroke: rgba(255, 255, 255, .2); }
-.st-hero { top: 0; right: -9%; width: min(74%, 47rem); height: 100%; opacity: .96; -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 55%, transparent 97%); mask-image: linear-gradient(180deg, #000 0%, #000 55%, transparent 97%); }
+.st-hero { top: 0; right: -9%; width: min(74%, 47rem); height: min(100%, 46rem); opacity: .96; -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 55%, transparent 97%); mask-image: linear-gradient(180deg, #000 0%, #000 55%, transparent 97%); }
 .scrim { position: absolute; inset: 0; z-index: -1; background: linear-gradient(100deg, var(--ink) 0%, rgba(22, 21, 20, .9) 34%, rgba(22, 21, 20, .3) 62%, rgba(22, 21, 20, 0) 80%), linear-gradient(180deg, rgba(22, 21, 20, 0) 0%, rgba(22, 21, 20, 0) 36%, var(--ink) 64%); }
-.hero-copy { grid-column: 1 / -1; position: relative; }
+.hero-head, .hero-more { grid-column: 1 / -1; position: relative; }
 .salon { font: 600 clamp(1.05rem, 3.4vw, 1.3rem)/1.25 var(--body); color: var(--amber-hi); margin-top: 1rem; text-shadow: 0 1px 14px rgba(22, 21, 20, .8); }
-.salon-what { color: var(--chalk); font-weight: 400; }
-.salon-what::before { content: "· "; color: var(--mute-d); }
 .hero h1 { font-size: clamp(5.6rem, 27.5vw, 17rem); line-height: .8; margin-top: 0; text-shadow: 0 0 2px rgba(22, 21, 20, .9), 0 3px 30px rgba(22, 21, 20, .8); }
 .hero h1 .w { display: block; overflow: hidden; padding-top: .06em; }
 .hero h1 .ltr { display: inline-block; }
 .swash { display: block; width: clamp(9rem, 34vw, 21rem); height: .62rem; margin-top: 1.1rem; border-radius: 999px; background: var(--tone); transform-origin: 0 50%; transition: background-color .8s; box-shadow: 0 0 0 1px rgba(246, 242, 236, .28); }
-.typed-line { font: 400 clamp(1.9rem, 6.4vw, 3rem)/1 var(--disp); letter-spacing: .02em; text-transform: uppercase; margin-top: 1.4rem; min-height: 2.05em; contain: layout; text-shadow: 0 1px 14px rgba(22, 21, 20, .7); }
+.typed-line { font: 400 clamp(1.9rem, 6.4vw, 3rem)/1 var(--disp); letter-spacing: .02em; text-transform: uppercase; margin-top: .4rem; min-height: 2.05em; contain: layout; text-shadow: 0 1px 14px rgba(22, 21, 20, .7); }
 .typed { color: var(--amber-hi); display: block; }
 .caret { display: none; width: .08em; height: .82em; margin-left: .08em; background: var(--amber-hi); vertical-align: -.04em; }
 .motion .caret { display: inline-block; }
@@ -132,30 +134,63 @@ html:not(.js) .js-only { display: none; }
 @keyframes blink { 50% { opacity: 0; } }
 .hero .lede { color: var(--chalk); text-shadow: 0 1px 14px rgba(22, 21, 20, .8); }
 .cta { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.8rem; }
-.card { grid-column: 1 / -1; position: relative; background: rgba(33, 31, 29, .92); border: 1px solid rgba(246, 242, 236, .2); border-radius: 1.2rem; padding: 1.15rem 1.25rem 1.2rem; max-width: 25rem; transform: rotate(-1.4deg); box-shadow: 0 24px 50px -18px rgba(0, 0, 0, .7); }
+.hero .cta { flex-wrap: nowrap; gap: .55rem; margin-top: 1.3rem; }
+.hero .cta .btn { flex: 1 1 auto; min-width: 0; padding-inline: .85rem; white-space: nowrap; }
+@media (min-width: 30rem) { .hero .cta { gap: .8rem; } .hero .cta .btn { flex: 0 1 auto; padding-inline: 1.35rem; } }
+/* the photo card: her salon first, the open/closed panel under it. It is the largest paint of the first screen, so
+   it never fades: it only moves (see the motion layer). */
+.card { grid-column: 1 / -1; position: relative; width: 100%; max-width: 27rem; background: var(--ink-2); border: 1px solid rgba(246, 242, 236, .22); border-radius: 1.2rem; padding: .42rem .42rem 0; transform: rotate(-1.4deg); box-shadow: 0 24px 50px -18px rgba(0, 0, 0, .75); }
+.card-ph { position: relative; border-radius: .85rem; overflow: hidden; aspect-ratio: 16 / 10; background: var(--green); }
+.card-ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.card-ph figcaption, .slot figcaption { position: absolute; left: .6rem; bottom: .6rem; max-width: calc(100% - 1.2rem); font: 500 .68rem/1.25 var(--mono); letter-spacing: .1em; text-transform: uppercase; background: rgba(22, 21, 20, .84); color: var(--chalk); padding: .4rem .65rem .36rem; border-radius: 999px; }
+.card-b { padding: .9rem .8rem 1rem; }
 .flap { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem .7rem; }
 .flap-w { display: inline-flex; gap: 2px; font: 400 1.75rem/1 var(--disp); letter-spacing: .04em; }
 .fl { display: inline-grid; place-items: center; min-width: .86em; padding: .2em .2em .12em; background: #0c0b0b; color: var(--amber-hi); border-radius: 3px; box-shadow: inset 0 -1px 0 rgba(255, 255, 255, .08); }
+.fl.sp { background: none; box-shadow: none; min-width: .3em; padding-inline: 0; }
 .flap.closed .fl { color: var(--mute-d); }
 .flap-d { font: 500 .84rem/1.3 var(--mono); color: var(--chalk); }
-.card ul { margin-top: .95rem; display: grid; gap: .55rem; font-size: .98rem; }
-.card li { display: flex; gap: .6rem; align-items: baseline; }
+.card ul { margin-top: .85rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem .9rem; font-size: .95rem; line-height: 1.3; }
+.card li { display: flex; gap: .5rem; align-items: baseline; }
 .card li .ico { color: var(--amber); transform: translateY(.16em); }
 .card b { font-weight: 700; }
-.card small { font-size: .88em; color: var(--mute-d); }
+.card small { display: block; font-size: .86em; color: var(--mute-d); }
 @media (min-width: 60rem) {
 	.scrim { background: linear-gradient(95deg, var(--ink) 0%, rgba(22, 21, 20, .86) 40%, rgba(22, 21, 20, 0) 66%); }
-	.hero-in { padding-top: 4.6rem; }
+	.hero-in { padding-top: 4.6rem; row-gap: 1.2rem; align-content: center; min-height: min(52rem, calc(100svh - 3.6rem)); }
 	.hero h1 { font-size: clamp(9rem, 16.5vw, 13.4rem); }
-	.hero-copy { grid-column: 1 / span 8; }
-	.card { grid-column: 9 / -1; justify-self: end; align-self: end; margin-bottom: .6rem; }
-	.st-hero { right: -4%; width: 56%; }
+	.hero-head { grid-column: 1 / span 7; grid-row: 1; }
+	.hero-more { grid-column: 1 / span 7; grid-row: 2; }
+	.hero .cta { gap: .8rem; margin-top: 1.6rem; }
+	.hero .cta .btn { flex: 0 0 auto; padding-inline: 1.35rem; }
+	.card { grid-column: 8 / -1; grid-row: 1 / span 2; align-self: center; justify-self: end; max-width: none; margin-top: 3rem; }
+	.st-hero { right: -4%; width: 56%; height: 100%; }
 }
 
 /* ---------- lo que hacemos (chalk) ---------- */
 .s-serv { background: var(--chalk); }
 .s-serv .lede { color: var(--mute-l); }
-.grps { display: grid; gap: 2.6rem 2.2rem; margin-top: clamp(2.2rem, 5vw, 3.6rem); }
+/* «En la puerta del salón pone»: her door-sign highlights. Phones: each list is two rows that slide sideways;
+   wider screens: the pills wrap. */
+.door { margin-top: clamp(2rem, 4.5vw, 3rem); background: #fffdf9; border: 2px solid var(--ink); border-radius: 1.2rem; padding: 1.15rem 1.1rem 1.2rem; --pad: 1.1rem; box-shadow: .35rem .35rem 0 var(--ink); }
+.door-h { font: 400 clamp(1.7rem, 6vw, 2.3rem)/.95 var(--disp); text-transform: uppercase; letter-spacing: .015em; }
+.door-row { margin-top: 1.05rem; }
+.door-row h4 { margin: 0; font: 500 .74rem/1.3 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--mute-l); }
+.pill-scroll { display: grid; gap: .45rem; margin: .6rem calc(var(--pad) * -1) 0; padding: .1rem var(--pad) .3rem; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.pill-scroll::-webkit-scrollbar { display: none; }
+.pills { display: flex; gap: .45rem; width: max-content; }
+.pills li { white-space: nowrap; border: 1.5px solid var(--ink); border-radius: 999px; padding: .42rem .85rem .4rem; font-weight: 600; font-size: .93rem; line-height: 1.15; }
+.pills li.k { background: var(--ink); color: var(--chalk); }
+@media (min-width: 48rem) {
+	.door { padding: 1.5rem 1.6rem 1.6rem; --pad: 1.6rem; }
+	.pill-scroll { display: flex; flex-wrap: wrap; overflow: visible; margin-inline: 0; padding-inline: 0; }
+	.pills { display: contents; }
+}
+@media (min-width: 60rem) {
+	.door { display: grid; grid-template-columns: 7fr 5fr; gap: 0 2.6rem; align-items: start; }
+	.door-h { grid-column: 1 / -1; }
+}
+.grps { display: grid; gap: 2.6rem 2.2rem; margin-top: clamp(2.4rem, 5vw, 3.6rem); }
 .grp-h { font: 500 .82rem/1.2 var(--mono); letter-spacing: .14em; text-transform: uppercase; padding-bottom: .7rem; border-bottom: 2px solid var(--ink); display: flex; gap: .8em; }
 .grp-k { color: var(--mute-l); }
 .svc, .rit { width: 100%; display: flex; align-items: baseline; gap: .9rem; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line); padding: .78rem .5rem .62rem .15rem; min-height: 3.6rem; position: relative; transition: background-color .25s, color .25s, padding .3s var(--out); }
@@ -229,15 +264,35 @@ html:not(.js) .js-only { display: none; }
 .traits { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.6rem; }
 .traits li { border: 1.5px solid rgba(246, 242, 236, .5); border-radius: 999px; padding: .42rem .9rem; font-weight: 600; font-size: .95rem; }
 .slots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin-top: 2.6rem; }
-.slot { position: relative; aspect-ratio: 4 / 5; border-radius: 1.1rem; border: 2px dashed rgba(246, 242, 236, .55); background: repeating-linear-gradient(135deg, rgba(246, 242, 236, .05) 0 14px, transparent 14px 28px), var(--green-2); display: grid; align-content: end; padding: .9rem; overflow: hidden; }
-.slot:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 10; }
-.slot .ico { position: absolute; top: .9rem; left: .9rem; width: 1.9rem; height: 1.9rem; color: var(--amber-hi); }
-.slot small { font: 500 .7rem/1.3 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--leaf); }
-.slot strong { font: 400 clamp(1.6rem, 5vw, 2.2rem)/.95 var(--disp); text-transform: uppercase; letter-spacing: .02em; margin-top: .2rem; }
+.slot { position: relative; aspect-ratio: 4 / 5; border-radius: 1.1rem; background: var(--green-2); overflow: hidden; }
+.slot:first-child { grid-column: 1 / -1; aspect-ratio: 5 / 4; }
+.slot img { display: block; width: 100%; height: 100%; object-fit: cover; }
 @media (min-width: 60rem) {
 	.s-alma .col-a { grid-column: 1 / span 6; }
 	.s-alma .col-b { grid-column: 8 / -1; grid-row: 1; align-self: center; }
 	.slots { margin-top: 0; }
+}
+
+/* ---------- suplementación deportiva (the copper of her lamps) ---------- */
+.s-supl { background: var(--copper); overflow: hidden; }
+.s-supl .kick b { color: var(--copper-ink); }
+.s-supl h2 { font-size: clamp(3.1rem, 12.2vw, 7.4rem); }
+.supl-by { font: 600 clamp(1.1rem, 3.4vw, 1.35rem)/1.2 var(--body); color: var(--copper-ink); margin-top: .7rem; }
+.supl-head, .supl-body { grid-column: 1 / -1; }
+.supl-ph { grid-column: 1 / -1; justify-self: center; width: min(78%, 21rem); margin: 2.2rem 0 .4rem; background: var(--chalk); padding: .5rem .5rem 0; border-radius: .9rem; transform: rotate(2deg); box-shadow: 0 30px 50px -26px rgba(71, 36, 15, .85); }
+.supl-ph img, .spot img { display: block; width: 100%; height: auto; border-radius: .5rem; }
+.supl-ph figcaption, .spot figcaption { font: 500 .7rem/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; padding: .6rem .3rem .62rem; color: var(--ink); }
+.s-supl .lede { color: var(--copper-ink); margin-top: 1.6rem; }
+.sups { margin-top: 1.3rem; border-top: 2px solid var(--ink); }
+.sups li { display: flex; gap: .9rem; align-items: baseline; padding: .8rem 0 .66rem; border-bottom: 1px solid rgba(22, 21, 20, .32); font: 400 clamp(1.7rem, 6.2vw, 2.4rem)/.98 var(--disp); letter-spacing: .015em; text-transform: uppercase; }
+.sup-k { font: 500 .78rem/1 var(--mono); color: var(--copper-ink); flex: none; transform: translateY(-.5em); }
+.supl-q { margin-top: 1.7rem; padding-left: 1rem; border-left: 3px solid var(--ink); max-width: 33rem; }
+.supl-q p { font-size: clamp(1.1rem, 2.2vw, 1.3rem); line-height: 1.4; font-weight: 500; }
+.supl-q footer { font: 500 .8rem/1.3 var(--mono); letter-spacing: .01em; margin-top: .6rem; color: var(--copper-ink); }
+@media (min-width: 60rem) {
+	.supl-head { grid-column: 1 / span 7; grid-row: 1; }
+	.supl-body { grid-column: 1 / span 7; grid-row: 2; }
+	.supl-ph { grid-column: 9 / -1; grid-row: 1 / span 2; align-self: center; justify-self: end; width: 100%; max-width: 24rem; margin: 0; }
 }
 
 /* ---------- opiniones (ink) ---------- */
@@ -316,7 +371,8 @@ html:not(.js) .js-only { display: none; }
 .week li.today .dn::after { content: " ·"; color: var(--teal); }
 .week li.today .hb { background: var(--teal); }
 .week .now { position: absolute; top: -.3rem; bottom: -.3rem; left: calc(var(--now) * 100%); width: 3px; margin-left: -1.5px; border-radius: 2px; background: #b3541e; }
-.week .now::after { content: attr(data-l); position: absolute; left: 50%; bottom: 100%; transform: translateX(-50%); font: 500 .62rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: #8d3f12; padding-bottom: 2px; white-space: nowrap; }
+.week .now::after { content: attr(data-l); position: absolute; left: 50%; top: 100%; transform: translateX(-50%); font: 500 .62rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: #8d3f12; padding-top: 1px; white-space: nowrap; }
+.week li.today { padding-bottom: 1.2rem; }
 .facts { margin-top: 2rem; display: grid; gap: .95rem; }
 .facts li { display: flex; gap: .8rem; align-items: baseline; }
 .facts .ico { color: var(--teal); transform: translateY(.18em); width: 1.25em; height: 1.25em; }
@@ -325,26 +381,32 @@ html:not(.js) .js-only { display: none; }
 .map-art { position: absolute; inset: 0; width: 100%; height: 100%; }
 .map button { position: relative; }
 .map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.spot { position: relative; z-index: 2; width: min(68%, 19rem); margin: 2.2rem 0 -4.2rem auto; background: var(--chalk); padding: .45rem .45rem 0; border-radius: .9rem; transform: rotate(2.2deg); box-shadow: 0 26px 44px -22px rgba(22, 21, 20, .7); }
 .s-llegar .cta { margin-top: 1.6rem; }
 @media (min-width: 60rem) {
 	.s-llegar .col-a { grid-column: 1 / span 6; }
 	.s-llegar .col-b { grid-column: 8 / -1; grid-row: 1; align-self: center; }
+	.spot { margin-top: 0; }
 	.map { margin-top: 0; aspect-ratio: 1 / 1; }
 }
 
 /* ---------- footer + phone bar ---------- */
 .foot { background: var(--ink); color: var(--chalk); padding-block: 2.6rem 6.5rem; }
-.foot .brand { font-size: clamp(3.2rem, 13vw, 6rem); margin: 0; }
+.foot-logo { width: clamp(11rem, 48vw, 15.5rem); aspect-ratio: 1154 / 584; margin: 0; background: var(--chalk); -webkit-mask: url("assets/img/sb-logo.webp") center / contain no-repeat; mask: url("assets/img/sb-logo.webp") center / contain no-repeat; }
+.foot .tag { color: var(--chalk); font-weight: 600; margin-top: 1rem; }
 .foot p { color: var(--mute-d); margin-top: .7rem; font-size: .95rem; }
 .foot .credit { margin-top: 1.6rem; font: 500 .78rem/1.4 var(--mono); letter-spacing: .04em; }
 .foot .credit a { color: var(--chalk); }
-.bar { position: fixed; z-index: 40; left: .7rem; right: .7rem; bottom: max(.7rem, env(safe-area-inset-bottom)); display: none; gap: .5rem; transform: translateY(140%); transition: transform .5s var(--out); }
+/* phones: «Su cita» slides in beside the floating WhatsApp button once the hero has gone by */
+.bar { position: fixed; z-index: 40; left: .7rem; right: calc(.7rem + 3.25rem + .5rem); bottom: max(.7rem, env(safe-area-inset-bottom)); display: none; gap: .5rem; transform: translateY(160%); transition: transform .5s var(--out); }
 .js .bar { display: flex; }
 .bar.show { transform: none; }
 .bar .btn { flex: 1 1 auto; box-shadow: 0 14px 30px -10px rgba(0, 0, 0, .6); }
-.bar .btn-wa { flex: 0 0 3.25rem; padding: 0; }
-.bar .btn-wa .ico { width: 1.5rem; height: 1.5rem; }
-@media (min-width: 48rem) { .bar { display: none !important; } .foot { padding-bottom: 2.6rem; } }
+/* the floating WhatsApp button: always there, on every width. It carries the appointment as written so far. */
+.fab { position: fixed; z-index: 41; right: .7rem; bottom: max(.7rem, env(safe-area-inset-bottom)); width: 3.25rem; height: 3.25rem; border-radius: 50%; display: grid; place-items: center; background: #1a9a4b; color: #fff; box-shadow: 0 14px 30px -10px rgba(0, 0, 0, .65), 0 0 0 2px rgba(246, 242, 236, .92); transition: transform .3s var(--spring), background-color .2s; }
+.fab .ico { width: 1.65rem; height: 1.65rem; }
+.fab:hover { transform: scale(1.07); background: #17853f; }
+@media (min-width: 48rem) { .bar { display: none !important; } .foot { padding-bottom: 2.6rem; } .fab { right: 1.3rem; bottom: 1.3rem; width: 3.7rem; height: 3.7rem; } .fab .ico { width: 1.9rem; height: 1.9rem; } }
 .dot { position: fixed; z-index: 60; left: 0; top: 0; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 3px rgba(244, 184, 92, .35); pointer-events: none; }
 
 /* ---------- motion layer (only with .motion; everything above is the finished state) ---------- */
@@ -368,11 +430,22 @@ html:not(.js) .js-only { display: none; }
 .motion .hero.on h1 .ltr { transform: none; transition: transform .9s var(--out) calc(var(--l) * 48ms + 520ms); }
 .motion .hero .salon, .motion .hero .typed-line, .motion .hero .lede, .motion .hero .cta { opacity: 0; transform: translateY(14px); }
 .motion .hero.on .salon, .motion .hero.on .typed-line, .motion .hero.on .lede, .motion .hero.on .cta { opacity: 1; transform: none; transition: opacity .7s var(--out) var(--d, .3s), transform .8s var(--out) var(--d, .3s); }
-.motion .hero .salon { --d: 1.2s; } .motion .hero .typed-line { --d: 1.3s; } .motion .hero .lede { --d: 1.4s; } .motion .hero .cta { --d: 1.55s; }
+.motion .hero .salon { --d: 1.2s; } .motion .hero .cta { --d: 1.3s; } .motion .hero .typed-line { --d: 1.45s; } .motion .hero .lede { --d: 1.55s; }
 .motion .hero .swash { transform: scaleX(0); }
 .motion .hero.on .swash { transform: none; transition: transform .9s var(--out) 1.15s, background-color .8s; }
-.motion .hero .card { opacity: 0; transform: rotate(4deg) translateY(40px); }
-.motion .hero.on .card { opacity: 1; transform: rotate(-1.4deg); transition: opacity .6s ease 1.5s, transform 1s var(--spring) 1.5s; }
+/* the photo card only moves (transform), it never fades: it is the first screen's largest paint */
+.motion .hero .card { transform: rotate(3.4deg) translateY(34px) scale(.965); }
+.motion .hero.on .card { transform: rotate(-1.4deg); transition: transform 1.15s var(--spring) .35s; }
+.motion .fab { animation: fab-in .55s var(--spring) 1.6s both; }
+@keyframes fab-in { from { transform: scale(0) rotate(-30deg); } to { transform: none; } }
+.motion .pills li { transform: translateX(34px); }
+.motion .door.on .pills li { transform: none; transition: transform .8s var(--out) calc(var(--i) * 38ms + 180ms); }
+.motion .sups li { transform: translateX(-18px); opacity: 0; }
+.motion .supl-body.on .sups li { transform: none; opacity: 1; transition: opacity .55s var(--out), transform .7s var(--out); transition-delay: calc(var(--i) * 90ms + 150ms); }
+.motion .supl-ph[data-rv] { opacity: 1; transform: rotate(-5deg) translateY(46px); }
+.motion .supl-ph[data-rv].on { transform: rotate(2deg); transition: transform 1.1s var(--spring) .1s; }
+.motion .spot { transform: rotate(-4deg) translateY(-26px); }
+.motion .col-b.on .spot { transform: rotate(2.2deg); transition: transform 1s var(--spring) .35s; }
 .motion .fl { animation: flip .55s var(--out) calc(var(--i) * 70ms + var(--fd, 0ms)) both; transform-origin: 50% 0; }
 @keyframes flip { 0% { transform: rotateX(-88deg); opacity: 0; } 60% { opacity: 1; } 100% { transform: none; opacity: 1; } }
 .motion .svcs li { opacity: 0; transform: translateX(-18px); }
@@ -400,9 +473,12 @@ html:not(.js) .js-only { display: none; }
 <body>
 <!-- Sources (read 4 Dec 2026). Google listing: name, address, phone, 5,0 · 22 reseñas and the three reviews, word for
      word. Her own Treatwell page (Alma by Siempre Bella): the service families and how many options each has, the
-     three Alma rituals and their lengths, her story (Ana Lía, más de 23 años), 4,9 · 93 opiniones, payment, the bus
-     stop and the opening hours shown. Section titles, group headings, tone names and the booking flow are ours.
-     No prices and no photos of hers are shown; the dashed frames mark where her photos go. -->
+     three Alma rituals and their lengths, her story (Ana Lía, más de 23 años), 4,9 · 93 opiniones, payment and the
+     bus stop. Her own signs, read from her Google listing photos: «Peluquería, Estética y Nutrición», the opening
+     hours (lunes a viernes 10:30–13:30 y 16:30–19:30, sábados con cita previa), the «destacados» on the door and
+     «Suplementación deportiva by Ana Lía Hernández». Her logo is keyed from that sign, not redrawn. The six photos
+     are from her Google listing. Section titles, group headings, tone names and the booking flow are ours.
+     No prices are shown. -->
 <a class="skip" href="#servicios" data-en="Skip to services">Saltar a los servicios</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
 	<defs>
@@ -441,28 +517,32 @@ html:not(.js) .js-only { display: none; }
 	<svg class="strands st-hero" viewBox="0 0 600 820" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false"><g class="s-base"><path d="M302 -30 C372 168, 359 260, 239 424 S-21 671, 39 850" stroke-width="22.0"/><path d="M332 -30 C397 135, 387 249, 267 402 S13 692, 65 850" stroke-width="23.6"/><path d="M342 -30 C402 167, 379 261, 259 399 S36 702, 80 850" stroke-width="17.1"/><path d="M377 -30 C432 165, 399 238, 279 401 S71 709, 107 850" stroke-width="28.1"/><path d="M397 -30 C447 157, 451 238, 331 424 S139 698, 167 850" stroke-width="29.5"/><path d="M431 -30 C476 137, 463 236, 343 396 S153 682, 173 850" stroke-width="24.0"/><path d="M442 -30 C482 142, 487 263, 367 409 S204 683, 216 850" stroke-width="22.2"/><path d="M478 -30 C513 131, 523 260, 403 421 S220 671, 224 850" stroke-width="26.8"/><path d="M498 -30 C528 132, 528 237, 408 425 S277 678, 273 850" stroke-width="26.3"/><path d="M532 -30 C557 144, 573 251, 453 419 S328 674, 316 850" stroke-width="26.2"/><path d="M555 -30 C575 168, 586 234, 466 405 S363 694, 343 850" stroke-width="28.8"/></g><g class="s-dye"><path d="M302 -30 C372 168, 359 260, 239 424 S-21 671, 39 850" stroke-width="22.0" pathLength="1" style="--i:0"/><path d="M332 -30 C397 135, 387 249, 267 402 S13 692, 65 850" stroke-width="23.6" pathLength="1" style="--i:1"/><path d="M342 -30 C402 167, 379 261, 259 399 S36 702, 80 850" stroke-width="17.1" pathLength="1" style="--i:2"/><path d="M377 -30 C432 165, 399 238, 279 401 S71 709, 107 850" stroke-width="28.1" pathLength="1" style="--i:3"/><path d="M397 -30 C447 157, 451 238, 331 424 S139 698, 167 850" stroke-width="29.5" pathLength="1" style="--i:4"/><path d="M431 -30 C476 137, 463 236, 343 396 S153 682, 173 850" stroke-width="24.0" pathLength="1" style="--i:5"/><path d="M442 -30 C482 142, 487 263, 367 409 S204 683, 216 850" stroke-width="22.2" pathLength="1" style="--i:6"/><path d="M478 -30 C513 131, 523 260, 403 421 S220 671, 224 850" stroke-width="26.8" pathLength="1" style="--i:7"/><path d="M498 -30 C528 132, 528 237, 408 425 S277 678, 273 850" stroke-width="26.3" pathLength="1" style="--i:8"/><path d="M532 -30 C557 144, 573 251, 453 419 S328 674, 316 850" stroke-width="26.2" pathLength="1" style="--i:9"/><path d="M555 -30 C575 168, 586 234, 466 405 S363 694, 343 850" stroke-width="28.8" pathLength="1" style="--i:10"/></g><g class="s-sheen"><path d="M332 -30 C397 135, 387 249, 267 402 S13 692, 65 850" stroke-width="3.8" transform="translate(4.7 0)"/><path d="M397 -30 C447 157, 451 238, 331 424 S139 698, 167 850" stroke-width="4.7" transform="translate(5.9 0)"/><path d="M478 -30 C513 131, 523 260, 403 421 S220 671, 224 850" stroke-width="4.3" transform="translate(5.4 0)"/><path d="M555 -30 C575 168, 586 234, 466 405 S363 694, 343 850" stroke-width="4.6" transform="translate(5.8 0)"/></g></svg>
 	<div class="scrim" aria-hidden="true"></div>
 	<div class="pg hero-in">
-		<div class="hero-copy">
+		<div class="hero-head">
 			<h1 class="disp" aria-label="Siempre Bella"><span class="w"><span class="ltr" style="--l:0">S</span><span class="ltr" style="--l:1">i</span><span class="ltr" style="--l:2">e</span><span class="ltr" style="--l:3">m</span><span class="ltr" style="--l:4">p</span><span class="ltr" style="--l:5">r</span><span class="ltr" style="--l:6">e</span></span> <span class="w"><span class="ltr" style="--l:7">B</span><span class="ltr" style="--l:8">e</span><span class="ltr" style="--l:9">l</span><span class="ltr" style="--l:10">l</span><span class="ltr" style="--l:11">a</span></span></h1>
 			<span class="swash" aria-hidden="true"></span>
-			<p class="salon"><span>Alma by Siempre Bella</span> <span class="salon-what" data-en="hair &amp; beauty salon">peluquería y estética</span></p>
-			<p class="typed-line"><span data-en="People come here for">Aquí se viene a por</span> <span class="typed" data-words="[[&quot;cortes&quot;, &quot;cuts&quot;], [&quot;color&quot;, &quot;colour&quot;], [&quot;mechas&quot;, &quot;highlights&quot;], [&quot;peinados&quot;, &quot;styling&quot;], [&quot;cejas y pestañas&quot;, &quot;brows &amp; lashes&quot;], [&quot;faciales&quot;, &quot;facials&quot;], [&quot;manicura&quot;, &quot;manicure&quot;], [&quot;un masaje relajante&quot;, &quot;a relaxing massage&quot;]]"><span class="typed-w" data-en="cuts">cortes</span><span class="caret" aria-hidden="true"></span></span></p>
-			<p class="lede" data-en="Hair and beauty on Avenida de Buenos Aires, Santa Cruz. Behind it is Ana Lía, beautician and hairdresser with more than 23 years in the trade.">Peluquería y estética en la Avenida de Buenos Aires, en Santa Cruz. Detrás está Ana Lía, esteticista y peluquera con más de 23 años de oficio.</p>
+			<p class="salon" data-en="Hair, beauty &amp; nutrition">Peluquería, estética y nutrición</p>
 			<div class="cta">
-				<a class="btn btn-amber" href="#cita"><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Book by WhatsApp">Pedir cita por WhatsApp</span></a>
+				<a class="btn btn-amber" href="#cita"><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Book a visit">Pedir cita</span></a>
 				<a class="btn btn-line" href="#servicios"><span data-en="What we do">Lo que hacemos</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 			</div>
 		</div>
-		<aside class="card" aria-label="Datos del salón" data-en-label="Salon details">
-			<div class="flap" id="flap">
-				<span class="flap-w" id="flap-w" aria-hidden="true"></span>
-				<span class="flap-d" id="flap-d">Lun–Vie 10:30–18:30 · Sáb 10:30–14:00 · Dom cerrado</span>
+		<aside class="card" aria-label="El salón y su horario" data-en-label="The salon and its hours">
+			<figure class="card-ph"><img src="assets/img/salon-640.webp" srcset="assets/img/salon-640.webp 640w, assets/img/salon-900.webp 900w, assets/img/salon-1200.webp 1200w" sizes="(min-width: 60rem) 33rem, 92vw" width="1200" height="750" alt="El salón de Siempre Bella: la pared verde, los espejos redondos y los sillones de peluquería" data-en-alt="The Siempre Bella salon: the green wall, the round mirrors and the styling chairs" fetchpriority="high" decoding="async"><figcaption data-en="The salon · Av. de Buenos Aires, 94">El salón · Av. de Buenos Aires, 94</figcaption></figure>
+			<div class="card-b">
+				<div class="flap" id="flap">
+					<span class="flap-w" id="flap-w" aria-hidden="true"></span>
+					<span class="flap-d" id="flap-d">Lun–Vie 10:30–13:30 y 16:30–19:30 · Sáb con cita previa · Dom cerrado</span>
+				</div>
+				<ul role="list">
+					<li><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><span><b>5,0</b> <span data-en="on Google">en Google</span><small>22 <span data-en="reviews">reseñas</span></small></span></li>
+					<li><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><span><b>4,9</b> <span data-en="on Treatwell">en Treatwell</span><small>93 <span data-en="reviews">opiniones</span></small></span></li>
+				</ul>
 			</div>
-			<ul>
-				<li><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><span><b>5,0</b> <span data-en="on Google">en Google</span> <small>· 22 <span data-en="reviews">reseñas</span></small></span></li>
-				<li><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><span><b>4,9</b> <span data-en="on Treatwell">en Treatwell</span> <small>· 93 <span data-en="reviews">opiniones</span></small></span></li>
-				<li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span>Av. de Buenos Aires, 94 <small>· Santa Cruz de Tenerife</small></span></li>
-			</ul>
 		</aside>
+		<div class="hero-more">
+			<p class="typed-line"><span data-en="People come here for">Aquí se viene a por</span> <span class="typed" data-words="[[&quot;cortes&quot;, &quot;cuts&quot;], [&quot;color&quot;, &quot;colour&quot;], [&quot;mechas&quot;, &quot;highlights&quot;], [&quot;peinados&quot;, &quot;styling&quot;], [&quot;cejas y pestañas&quot;, &quot;brows &amp; lashes&quot;], [&quot;faciales&quot;, &quot;facials&quot;], [&quot;manicura&quot;, &quot;manicure&quot;], [&quot;un masaje relajante&quot;, &quot;a relaxing massage&quot;]]"><span class="typed-w" data-en="cuts">cortes</span><span class="caret" aria-hidden="true"></span></span></p>
+			<p class="lede" data-en="Hair, beauty and nutrition on Avenida de Buenos Aires, Santa Cruz. Behind it is Ana Lía, beautician and hairdresser with more than 23 years in the trade.">Peluquería, estética y nutrición en la Avenida de Buenos Aires, en Santa Cruz. Detrás está Ana Lía, esteticista y peluquera con más de 23 años de oficio.</p>
+		</div>
 	</div>
 </section>
 
@@ -472,6 +552,10 @@ html:not(.js) .js-only { display: none; }
 			<p class="kick"><b>01</b><span data-en="What we do">Lo que hacemos</span></p>
 			<h2 class="disp" data-en="From roots to ends. And the rest of you.">De la raíz a las puntas. Y todo lo demás.</h2>
 			<p class="lede" data-en="17 families of services, as listed on the salon's own menu. Tap the ones you're interested in and they go straight onto your appointment.">17 familias de servicios, tal como están en la carta del salón. Toque las que le interesen y se apuntan solas en su cita.</p>
+		</div>
+		<div class="door" data-rv>
+			<h3 class="door-h" data-en="On the salon door it says">En la puerta del salón pone</h3>
+			<div class="door-row"><h4 id="door-0" data-en="Women&#x27;s hair">Peluquería femenina</h4><div class="pill-scroll" role="group" aria-labelledby="door-0"><ul class="pills" role="list"><li class="k" style="--i:0" data-en="Organic keratin">Keratina orgánica</li><li style="--i:1" data-en="Japanese straightening">Alisado japonés</li><li style="--i:2" data-en="Perm">Permanente</li><li class="k" style="--i:3" data-en="Hydration treatment">Tratamiento de hidratación</li><li style="--i:4" data-en="Nourishing treatment">Tratamiento nutritivo</li><li style="--i:5" data-en="Anti-dandruff">Anticaspa</li><li class="k" style="--i:6" data-en="Oil control">Antigrasa</li></ul><ul class="pills" role="list"><li style="--i:7">No frizz</li><li style="--i:8" data-en="Curly method">Método curly</li><li class="k" style="--i:9" data-en="Every kind of highlights">Todo tipo de mechas</li><li style="--i:10" data-en="Organic dyes, 0% ammonia and 0% PPD">Tintes orgánicos 0 % amoniaco y 0 % PPD</li><li style="--i:11" data-en="Extensions">Extensiones</li><li class="k" style="--i:12" data-en="Wash + scalp massage">Lavado + masaje capilar</li></ul></div></div><div class="door-row"><h4 id="door-1" data-en="Unisex beauty">Estética unisex</h4><div class="pill-scroll" role="group" aria-labelledby="door-1"><ul class="pills" role="list"><li style="--i:0" data-en="Brow design and shaping">Diseño y depilación de cejas</li><li style="--i:1" data-en="Electric and wax hair removal">Depilación eléctrica y con cera</li><li class="k" style="--i:2" data-en="Photoepilation">Fotodepilación</li><li style="--i:3" data-en="Facial cleansing">Higiene facial</li><li style="--i:4" data-en="Dark-spot treatment">Tratamiento antimanchas</li></ul><ul class="pills" role="list"><li class="k" style="--i:5" data-en="Acne-prone skin">Pieles con acné</li><li style="--i:6" data-en="Sensitive skin">Pieles sensibles</li><li style="--i:7" data-en="Mature skin">Pieles maduras</li><li class="k" style="--i:8" data-en="Lash tint and perm">Tinte y permanente de pestañas</li><li style="--i:9" data-en="Manicure and pedicure, regular and semi-permanent">Manicura y pedicura normal y semipermanente</li></ul></div></div>
 		</div>
 		<div class="grps"><div class="grp" data-rv><h3 class="grp-h"><span class="grp-k">01</span> <span data-en="Hair">Pelo</span></h3><ul class="svcs" role="list"><li style="--i:0"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="cortes" data-n="Cortes"><span class="svc-n" data-en="Cuts">Cortes</span><span class="svc-c"><span class="odo" data-v="8">8</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:1"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="color" data-n="Color"><span class="svc-n" data-en="Colour">Color</span><span class="svc-c"><span class="odo" data-v="7">7</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:2"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="mechas" data-n="Mechas"><span class="svc-n" data-en="Highlights">Mechas</span><span class="svc-c"><span class="odo" data-v="8">8</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:3"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="peinados" data-n="Peinados"><span class="svc-n" data-en="Styling">Peinados</span><span class="svc-c"><span class="odo" data-v="5">5</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:4"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="ccp" data-n="Color, cortar, peinar"><span class="svc-n" data-en="Colour, cut &amp; style">Color, cortar, peinar</span><span class="svc-c"><span class="odo" data-v="3">3</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:5"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="alma-capilar" data-n="Alma Capilar"><span class="svc-n" data-en="Alma Capilar hair care">Alma Capilar</span><span class="svc-c"><span class="odo" data-v="4">4</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:6"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="k89-scalp" data-n="K89 Scalp Care"><span class="svc-n">K89 Scalp Care</span><span class="svc-c"><span class="odo" data-v="6">6</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:7"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="k89-curly" data-n="K89 Método Curly"><span class="svc-n" data-en="K89 Curly Method">K89 Método Curly</span><span class="svc-c"><span class="odo" data-v="4">4</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:8"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="k89-global" data-n="K89 Línea global de tratamientos"><span class="svc-n" data-en="K89 full treatment line">K89 Línea global de tratamientos</span><span class="svc-c"><span class="odo" data-v="3">3</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:9"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="medios-puntas" data-n="Tratamientos de medios a puntas"><span class="svc-n" data-en="Mid-lengths to ends treatments">Tratamientos de medios a puntas</span><span class="svc-c"><span class="odo" data-v="1">1</span> <span data-en="option">opción</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li></ul></div><div class="grp" data-rv><h3 class="grp-h"><span class="grp-k">02</span> <span data-en="Face &amp; eyes">Rostro y mirada</span></h3><ul class="svcs" role="list"><li style="--i:0"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="faciales" data-n="Tratamientos faciales"><span class="svc-n" data-en="Facials">Tratamientos faciales</span><span class="svc-c"><span class="odo" data-v="5">5</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:1"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="cejas" data-n="Cejas y pestañas"><span class="svc-n" data-en="Brows &amp; lashes">Cejas y pestañas</span><span class="svc-c"><span class="odo" data-v="5">5</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:2"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="maquillaje" data-n="Maquillaje"><span class="svc-n" data-en="Make-up">Maquillaje</span><span class="svc-c"><span class="odo" data-v="2">2</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li></ul></div><div class="grp" data-rv><h3 class="grp-h"><span class="grp-k">03</span> <span data-en="Hands, feet &amp; body">Manos, pies y cuerpo</span></h3><ul class="svcs" role="list"><li style="--i:0"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="manicura" data-n="Manicura"><span class="svc-n" data-en="Manicure">Manicura</span><span class="svc-c"><span class="odo" data-v="1">1</span> <span data-en="option">opción</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:1"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="pedicura" data-n="Pedicura"><span class="svc-n" data-en="Pedicure">Pedicura</span><span class="svc-c"><span class="odo" data-v="3">3</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:2"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="cera" data-n="Depilación con cera"><span class="svc-n" data-en="Waxing">Depilación con cera</span><span class="svc-c"><span class="odo" data-v="2">2</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li><li style="--i:3"><button class="svc" type="button" aria-pressed="false" data-kind="s" data-id="masaje" data-n="Masaje relajante"><span class="svc-n" data-en="Relaxing massage">Masaje relajante</span><span class="svc-c"><span class="odo" data-v="3">3</span> <span data-en="options">opciones</span></span><span class="svc-ck" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></button></li></ul></div></div>
 		<div class="rits" data-rv>
@@ -521,9 +605,31 @@ html:not(.js) .js-only { display: none; }
 		</div>
 		<div class="col-b">
 			<div class="slots" data-rv>
-				<figure class="slot" style="--i:0"><svg class="ico" aria-hidden="true"><use href="#i-cam"/></svg><small data-en="Your photo goes here">Aquí va su foto</small><strong data-en="The salon">El salón</strong></figure>
-				<figure class="slot" style="--i:1"><svg class="ico" aria-hidden="true"><use href="#i-cam"/></svg><small data-en="Your photo goes here">Aquí va su foto</small><strong>Ana Lía</strong></figure>
-				<figure class="slot" style="--i:2"><svg class="ico" aria-hidden="true"><use href="#i-cam"/></svg><small data-en="Your photo goes here">Aquí va su foto</small><strong data-en="The treatment room">La cabina</strong></figure>
+				<figure class="slot" style="--i:0"><img src="assets/img/entrada-640.webp" srcset="assets/img/entrada-640.webp 640w, assets/img/entrada-1200.webp 1200w" sizes="(min-width: 60rem) 33rem, 92vw" width="1200" height="960" alt="La entrada del local, con las lámparas de cobre y la tienda" data-en-alt="The entrance, with the copper lamps and the shop" loading="lazy" decoding="async"><figcaption data-en="The entrance">La entrada</figcaption></figure>
+				<figure class="slot" style="--i:1"><img src="assets/img/tocador-400.webp" srcset="assets/img/tocador-400.webp 400w, assets/img/tocador-780.webp 780w" sizes="(min-width: 60rem) 16rem, 45vw" width="780" height="975" alt="Un tocador del salón, con su espejo redondo" data-en-alt="One of the styling stations, with its round mirror" loading="lazy" decoding="async"><figcaption data-en="The styling station">El tocador</figcaption></figure>
+				<figure class="slot" style="--i:2"><img src="assets/img/cabina-400.webp" srcset="assets/img/cabina-400.webp 400w, assets/img/cabina-546.webp 546w" sizes="(min-width: 60rem) 16rem, 45vw" width="546" height="683" alt="La cabina de estética, con la camilla preparada" data-en-alt="The treatment room, with the bed made up" loading="lazy" decoding="async"><figcaption data-en="The treatment room">La cabina</figcaption></figure>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="sec s-supl" id="suplementos">
+	<div class="pg">
+		<div class="supl-head" data-rv>
+			<p class="kick"><b>04</b><span data-en="The shop">La tienda</span></p>
+			<h2 class="disp" data-en="Sports supplements.">Suplementación deportiva.</h2>
+			<p class="supl-by">by Ana Lía Hernández</p>
+		</div>
+		<figure class="supl-ph" data-rv><img src="assets/img/tienda-400.webp" srcset="assets/img/tienda-400.webp 400w, assets/img/tienda-570.webp 570w" sizes="(min-width: 60rem) 24rem, 80vw" width="570" height="713" alt="La estantería de suplementos bajo una de las lámparas de cobre" data-en-alt="The supplements shelf under one of the copper lamps" loading="lazy" decoding="async"><figcaption data-en="The shop, at the entrance">La tienda, en la entrada</figcaption></figure>
+		<div class="supl-body" data-rv>
+			<p class="lede" data-en="The shop is the first thing you see when you walk in. The door puts it like this:">La tienda es lo primero que se ve al entrar. En la puerta lo pone así:</p>
+			<ol class="sups" role="list"><li style="--i:0"><span class="sup-k" aria-hidden="true">1</span><span data-en="Sports and nutritional supplements">Suplementación deportiva y nutricional</span></li><li style="--i:1"><span class="sup-k" aria-hidden="true">2</span><span data-en="Personal training">Entrenamientos personales</span></li><li style="--i:2"><span class="sup-k" aria-hidden="true">3</span><span data-en="Personalised diets and exercise routines">Dietas y rutinas de ejercicios personalizadas</span></li></ol>
+			<blockquote class="supl-q">
+				<p>«…también una gran tienda de suplementos y calidad de precios y calidad de productos»</p>
+				<footer>Christian O. · <span data-en="on Google (in Spanish)">en Google</span></footer>
+			</blockquote>
+			<div class="cta">
+				<a class="btn btn-ink wa-supl" href="https://wa.me/34616480171" target="_blank" rel="noopener"><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask on WhatsApp">Preguntar por WhatsApp</span></a>
 			</div>
 		</div>
 	</div>
@@ -532,7 +638,7 @@ html:not(.js) .js-only { display: none; }
 <section class="sec s-opin" id="opiniones">
 	<div class="pg">
 		<div class="head" data-rv>
-			<p class="kick"><b>04</b><span data-en="What people say">Lo que dicen</span></p>
+			<p class="kick"><b>05</b><span data-en="What people say">Lo que dicen</span></p>
 			<h2 class="disp" data-en="Always with her.">Siempre con ella.</h2>
 		</div>
 		<div class="scores" data-rv>
@@ -547,18 +653,17 @@ html:not(.js) .js-only { display: none; }
 	<div class="pg">
 		<div class="col-a">
 			<div data-rv>
-				<p class="kick"><b>05</b><span data-en="Your appointment">Su cita</span></p>
+				<p class="kick"><b>06</b><span data-en="Your appointment">Su cita</span></p>
 				<h2 class="disp" data-en="Your appointment, in one message.">Su cita, en un mensaje.</h2>
 				<p class="lede" data-en="Choose what you'd like and when suits you. The message writes itself and reaches the salon by WhatsApp; the salon confirms the time.">Elija qué le apetece y cuándo le viene bien. El mensaje se escribe solo y le llega al salón por WhatsApp; desde allí le confirman el hueco.</p>
 			</div>
-			<p class="lede nojs-only"><a class="txt-link" href="https://wa.me/34616480171">WhatsApp 616 48 01 71</a> · Lun–Vie 10:30–18:30 · Sáb 10:30–14:00 · Dom cerrado</p>
+			<p class="lede nojs-only"><a class="txt-link" href="https://wa.me/34616480171">WhatsApp 616 48 01 71</a> · Lun–Vie 10:30–13:30 y 16:30–19:30 · Sáb con cita previa · Dom cerrado</p>
 			<div class="js-only">
 				<div class="step" data-rv><h3><b>1</b><span data-en="What are you interested in?">¿Qué le interesa?</span></h3><div class="chips" id="pick-chips"></div></div>
 				<div class="step" data-rv><h3><b>2</b><span data-en="A tone in mind? (optional)">¿Algún tono en mente? (opcional)</span></h3><div id="tone-slot"><p class="empty"><a class="txt-link" href="#color" data-en="Choose it on the colour chart">Elíjalo en la carta de color</a></p></div></div>
 				<div class="step" data-rv><h3><b>3</b><span data-en="Which day?">¿Qué día?</span></h3><div class="chips" id="day-chips"></div></div>
 				<div class="step" data-rv><h3><b>4</b><span data-en="What time of day?">¿A qué hora le viene mejor?</span></h3><div class="chips" id="time-chips">
 					<button class="chip" type="button" aria-pressed="false" data-v="por la mañana"><span data-en="Morning">Por la mañana</span></button>
-					<button class="chip" type="button" aria-pressed="false" data-v="a mediodía"><span data-en="Midday">A mediodía</span></button>
 					<button class="chip" type="button" aria-pressed="false" data-v="por la tarde"><span data-en="Afternoon">Por la tarde</span></button>
 				</div></div>
 				<div class="step" data-rv><h3><b>5</b><label for="who" data-en="Your name (optional)">Su nombre (opcional)</label></h3><span class="field"><input id="who" type="text" autocomplete="given-name" maxlength="40" placeholder="Nombre" data-en-ph="Name"></span></div>
@@ -586,10 +691,10 @@ html:not(.js) .js-only { display: none; }
 	<div class="pg">
 		<div class="col-a">
 			<div data-rv>
-				<p class="kick"><b>06</b><span data-en="Hours and how to get here">Horario y cómo llegar</span></p>
+				<p class="kick"><b>07</b><span data-en="Hours and how to get here">Horario y cómo llegar</span></p>
 				<h2 class="disp" data-en="Avenida de Buenos Aires, 94.">Avenida de Buenos Aires, 94.</h2>
 			</div>
-			<ul class="week" id="week" role="list" data-rv><li data-d="1"><span class="dn" data-en="Monday">Lunes</span><span class="track"><span class="hb" style="--a:0.1364;--w:0.7273;--i:0"></span></span><span class="t">10:30–18:30</span></li><li data-d="2"><span class="dn" data-en="Tuesday">Martes</span><span class="track"><span class="hb" style="--a:0.1364;--w:0.7273;--i:1"></span></span><span class="t">10:30–18:30</span></li><li data-d="3"><span class="dn" data-en="Wednesday">Miércoles</span><span class="track"><span class="hb" style="--a:0.1364;--w:0.7273;--i:2"></span></span><span class="t">10:30–18:30</span></li><li data-d="4"><span class="dn" data-en="Thursday">Jueves</span><span class="track"><span class="hb" style="--a:0.1364;--w:0.7273;--i:3"></span></span><span class="t">10:30–18:30</span></li><li data-d="5"><span class="dn" data-en="Friday">Viernes</span><span class="track"><span class="hb" style="--a:0.1364;--w:0.7273;--i:4"></span></span><span class="t">10:30–18:30</span></li><li data-d="6"><span class="dn" data-en="Saturday">Sábado</span><span class="track"><span class="hb" style="--a:0.1364;--w:0.3182;--i:5"></span></span><span class="t">10:30–14:00</span></li><li data-d="0"><span class="dn" data-en="Sunday">Domingo</span><span class="track"><span class="hb off"></span></span><span class="t" data-en="Closed">Cerrado</span></li></ul>
+			<ul class="week" id="week" role="list" data-rv><li data-d="1"><span class="dn" data-en="Monday">Lunes</span><span class="track"><span class="hb" style="--a:0.1364;--w:0.2727;--i:0"></span><span class="hb" style="--a:0.6818;--w:0.2727;--i:0"></span></span><span class="t">10:30–13:30 · 16:30–19:30</span></li><li data-d="2"><span class="dn" data-en="Tuesday">Martes</span><span class="track"><span class="hb" style="--a:0.1364;--w:0.2727;--i:1"></span><span class="hb" style="--a:0.6818;--w:0.2727;--i:1"></span></span><span class="t">10:30–13:30 · 16:30–19:30</span></li><li data-d="3"><span class="dn" data-en="Wednesday">Miércoles</span><span class="track"><span class="hb" style="--a:0.1364;--w:0.2727;--i:2"></span><span class="hb" style="--a:0.6818;--w:0.2727;--i:2"></span></span><span class="t">10:30–13:30 · 16:30–19:30</span></li><li data-d="4"><span class="dn" data-en="Thursday">Jueves</span><span class="track"><span class="hb" style="--a:0.1364;--w:0.2727;--i:3"></span><span class="hb" style="--a:0.6818;--w:0.2727;--i:3"></span></span><span class="t">10:30–13:30 · 16:30–19:30</span></li><li data-d="5"><span class="dn" data-en="Friday">Viernes</span><span class="track"><span class="hb" style="--a:0.1364;--w:0.2727;--i:4"></span><span class="hb" style="--a:0.6818;--w:0.2727;--i:4"></span></span><span class="t">10:30–13:30 · 16:30–19:30</span></li><li data-d="6"><span class="dn" data-en="Saturday">Sábado</span><span class="track"><span class="hb off"></span></span><span class="t" data-en="By appointment">Con cita previa</span></li><li data-d="0"><span class="dn" data-en="Sunday">Domingo</span><span class="track"><span class="hb off"></span></span><span class="t" data-en="Closed">Cerrado</span></li></ul>
 			<ul class="facts" role="list" data-rv>
 				<li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span><a class="txt-link" href="https://maps.google.com/?cid=11752936574810343160" target="_blank" rel="noopener">Av. de Buenos Aires, 94</a><small>38005 Santa Cruz de Tenerife</small></span></li>
 				<li><svg class="ico" aria-hidden="true"><use href="#i-bus"/></svg><span><span data-en="Bus stop «Buenos Aires»">Parada de guagua «Buenos Aires»</span><small data-en="2 minutes on foot">a 2 minutos a pie</small></span></li>
@@ -602,6 +707,7 @@ html:not(.js) .js-only { display: none; }
 			</div>
 		</div>
 		<div class="col-b" data-rv>
+			<figure class="spot"><img src="assets/img/fachada-480.webp" srcset="assets/img/fachada-480.webp 480w, assets/img/fachada-820.webp 820w" sizes="(min-width: 60rem) 19rem, 62vw" width="820" height="1025" alt="La fachada de Siempre Bella, con el toldo, en el número 94" data-en-alt="The Siempre Bella shopfront and its awning, at number 94" loading="lazy" decoding="async"><figcaption data-en="Look for the awning at number 94">Busque el toldo en el número 94</figcaption></figure>
 			<div class="map" id="map">
 				<svg class="map-art" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
 					<rect width="400" height="400" fill="#ddd5c8"/>
@@ -618,7 +724,8 @@ html:not(.js) .js-only { display: none; }
 
 <footer class="foot">
 	<div class="pg">
-		<p class="brand disp">Siempre Bella</p>
+		<p class="foot-logo" role="img" aria-label="Siempre Bella"></p>
+		<p class="tag" data-en="Hair, beauty &amp; nutrition">Peluquería, estética y nutrición</p>
 		<p>Alma by Siempre Bella · Av. de Buenos Aires, 94, 38005 Santa Cruz de Tenerife · <a href="tel:+34616480171">616 48 01 71</a></p>
 		<p class="credit"><span data-en="Website by">Diseño web:</span> <a href="https://teide-digital.com/" style="white-space:nowrap">Teide Digital</a></p>
 	</div>
@@ -626,8 +733,8 @@ html:not(.js) .js-only { display: none; }
 
 <div class="bar" id="bar">
 	<a class="btn btn-amber" href="#cita"><span data-en="Your appointment">Su cita</span> <span class="count" data-n="0" aria-hidden="true">0</span></a>
-	<a class="btn btn-wa wa-cita" href="https://wa.me/34616480171" target="_blank" rel="noopener" aria-label="Enviar por WhatsApp" data-en-label="Send by WhatsApp"><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg></a>
 </div>
+<a class="fab wa-cita" href="https://wa.me/34616480171" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" data-en-label="Write on WhatsApp"><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg></a>
 
 <script>
 (function () {
@@ -636,12 +743,15 @@ html:not(.js) .js-only { display: none; }
 	var $ = function (s, c) { return (c || d).querySelector(s); };
 	var $$ = function (s, c) { return [].slice.call((c || d).querySelectorAll(s)); };
 	var motion = root.classList.contains('motion');
-	var HOURS = {"1": [[630, 1110]], "2": [[630, 1110]], "3": [[630, 1110]], "4": [[630, 1110]], "5": [[630, 1110]], "6": [[630, 840]], "0": []}, LO = 540, HI = 1200, WA = '34616480171';
+	var HOURS = {"1": [[630, 810], [990, 1170]], "2": [[630, 810], [990, 1170]], "3": [[630, 810], [990, 1170]], "4": [[630, 810], [990, 1170]], "5": [[630, 810], [990, 1170]], "6": [], "0": []}, APPT = [6], LO = 540, HI = 1200, WA = '34616480171';
+	var isAppt = function (dw) { return APPT.indexOf(dw) > -1; };
 	var lang = 'es';
 	var T = {
-		es: { open: 'ABIERTO', closed: 'CERRADO', closes: 'cierra a las ', opensToday: 'abre hoy a las ', opensOn: 'abre el ', at: ' a las ', now: 'ahora',
+		es: { open: 'ABIERTO', closed: 'CERRADO', appt: 'CON CITA', closes: 'cierra a las ', opensToday: 'abre hoy a las ', opensOn: 'abre el ', at: ' a las ', now: 'ahora',
+			apptToday: 'Hoy, solo con cita previa', apptOn: ' con cita previa; ', el: 'el ',
 			days: ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'], tone: 'Tono', remove: 'Quitar' },
-		en: { open: 'OPEN', closed: 'CLOSED', closes: 'closes at ', opensToday: 'opens today at ', opensOn: 'opens ', at: ' at ', now: 'now',
+		en: { open: 'OPEN', closed: 'CLOSED', appt: 'BY APPT', closes: 'closes at ', opensToday: 'opens today at ', opensOn: 'opens ', at: ' at ', now: 'now',
+			apptToday: 'Today by appointment only', apptOn: ' by appointment; ', el: '',
 			days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], tone: 'Tone', remove: 'Remove' }
 	};
 	var hm = function (m) { return Math.floor(m / 60) + ':' + ('0' + (m % 60)).slice(-2); };
@@ -654,23 +764,29 @@ html:not(.js) .js-only { display: none; }
 		return { dow: { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[p.weekday], min: (+p.hour % 24) * 60 + (+p.minute) };
 	}
 	function status() {
-		var n = canary(), today = HOURS[n.dow] || [], i, k;
+		var n = canary(), today = HOURS[n.dow] || [], i, k, via = null;
 		for (i = 0; i < today.length; i++) if (n.min >= today[i][0] && n.min < today[i][1]) return { open: true, until: today[i][1] };
 		for (i = 0; i < today.length; i++) if (n.min < today[i][0]) return { open: false, today: true, at: today[i][0] };
-		for (k = 1; k <= 7; k++) { var dw = (n.dow + k) % 7; if ((HOURS[dw] || []).length) return { open: false, day: dw, at: HOURS[dw][0][0] }; }
+		if (isAppt(n.dow)) return { open: false, appt: true };
+		/* closed for the day: the next day with fixed hours, and any by-appointment day that comes before it */
+		for (k = 1; k <= 7; k++) {
+			var dw = (n.dow + k) % 7;
+			if ((HOURS[dw] || []).length) return { open: false, day: dw, at: HOURS[dw][0][0], via: via };
+			if (isAppt(dw) && via == null) via = dw;
+		}
 		return { open: false };
 	}
 	var lastWord = '';
 	function renderStatus() {
-		var s = status(), t = T[lang], word = s.open ? t.open : t.closed;
-		var detail = s.open ? t.closes + hm(s.until) : s.today ? t.opensToday + hm(s.at) : s.day != null ? t.opensOn + t.days[s.day] + t.at + hm(s.at) : '';
+		var s = status(), t = T[lang], word = s.open ? t.open : s.appt ? t.appt : t.closed;
+		var detail = s.open ? t.closes + hm(s.until) : s.today ? t.opensToday + hm(s.at) : s.day != null ? (s.via != null ? t.el + t.days[s.via] + t.apptOn : '') + t.opensOn + t.days[s.day] + t.at + hm(s.at) : '';
 		var w = $('#flap-w'), box = $('#flap');
-		box.classList.toggle('closed', !s.open);
+		box.classList.toggle('closed', !s.open && !s.appt);
 		if (word !== lastWord) {
-			w.innerHTML = word.split('').map(function (c, i) { return '<span class="fl" style="--i:' + i + '">' + c + '</span>'; }).join('');
+			w.innerHTML = word.split('').map(function (c, i) { return c === ' ' ? '<span class="fl sp"></span>' : '<span class="fl" style="--i:' + i + '">' + c + '</span>'; }).join('');
 			lastWord = word;
 		}
-		$('#flap-d').textContent = (s.open ? t.open : t.closed).charAt(0) + (s.open ? t.open : t.closed).slice(1).toLowerCase() + ' · ' + detail;
+		$('#flap-d').textContent = s.appt ? t.apptToday : word.charAt(0) + word.slice(1).toLowerCase() + ' · ' + detail;
 		var n = canary();
 		$$('#week li').forEach(function (li) {
 			var on = +li.getAttribute('data-d') === n.dow, tr = $('.track', li), old = $('.now', li);
@@ -732,7 +848,7 @@ html:not(.js) .js-only { display: none; }
 		while (out.length < 6 && k < 14) {
 			k++;
 			var dt = new Date(base + k * 864e5), c = canary(dt);
-			if (!(HOURS[c.dow] || []).length) continue;
+			if (!(HOURS[c.dow] || []).length && !isAppt(c.dow)) continue;      /* by-appointment days (Saturdays) can be asked for */
 			var f = function (l, o) { o.timeZone = 'Atlantic/Canary'; return new Intl.DateTimeFormat(l, o).format(dt); };
 			out.push({ es: f('es-ES', { weekday: 'short', day: 'numeric', month: 'short' }).replace(/\./g, ''), en: f('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }),
 				full: f('es-ES', { weekday: 'long', day: 'numeric', month: 'long' }) });
@@ -785,6 +901,7 @@ html:not(.js) .js-only { display: none; }
 		var href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(lines.join('\n'));
 		$$('.wa-cita').forEach(function (a) { a.href = href; });
 	}
+	$$('a.wa-supl').forEach(function (a) { a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Hola, les escribo desde su web. Quería preguntar por la suplementación deportiva.'); });
 	$$('a.wa').forEach(function (a) { a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Hola, les escribo desde su web. Quería hacerles una consulta.'); });
 
 	/* ---- a dot flies from the tap into the appointment button ---- */
@@ -807,6 +924,7 @@ html:not(.js) .js-only { display: none; }
 		lang = l; root.lang = l;
 		$$('[data-en]').forEach(function (el) { if (el.dataset.es == null) el.dataset.es = el.textContent; el.textContent = l === 'en' ? el.getAttribute('data-en') : el.dataset.es; });
 		$$('[data-en-label]').forEach(function (el) { if (el.dataset.esLabel == null) el.dataset.esLabel = el.getAttribute('aria-label'); el.setAttribute('aria-label', l === 'en' ? el.getAttribute('data-en-label') : el.dataset.esLabel); });
+		$$('[data-en-alt]').forEach(function (el) { if (el.dataset.esAlt == null) el.dataset.esAlt = el.alt; el.alt = l === 'en' ? el.getAttribute('data-en-alt') : el.dataset.esAlt; });
 		$$('[data-en-ph]').forEach(function (el) { if (el.dataset.esPh == null) el.dataset.esPh = el.placeholder; el.placeholder = l === 'en' ? el.getAttribute('data-en-ph') : el.dataset.esPh; });
 		$$('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lang') === l ? 'true' : 'false'); });
 		try { var u = new URL(location.href); if (l === 'en') u.searchParams.set('lang', 'en'); else u.searchParams.delete('lang'); history.replaceState(null, '', u); } catch (e) {}
@@ -879,6 +997,11 @@ html:not(.js) .js-only { display: none; }
 	if ('IntersectionObserver' in window) {
 		new IntersectionObserver(function (es) { $('#bar').classList.toggle('show', !es[0].isIntersecting); }, { threshold: .12 }).observe(hero);
 	} else $('#bar').classList.add('show');
+
+	/* ---- the door-sign rows: where they slide sideways (phones) they can be reached and scrolled from the keyboard ---- */
+	function pillRows() { $$('.pill-scroll').forEach(function (u) { if (u.scrollWidth > u.clientWidth + 4) u.setAttribute('tabindex', '0'); else u.removeAttribute('tabindex'); }); }
+	pillRows();
+	var prT = 0; addEventListener('resize', function () { clearTimeout(prT); prT = setTimeout(pillRows, 200); }, { passive: true });
 
 	/* ---- the map loads Google only when asked ---- */
 	$('#map-btn').addEventListener('click', function () {
@@ -953,7 +1076,7 @@ html:not(.js) .js-only { display: none; }
 </style>
 <script>
 (function () {
-	var C = {"name": "Siempre Bella", "short": "Siempre Bella", "register": "tu", "includes": false, "avoid": [".bar"], "colors": {"bg": "#f6f2ec", "fg": "#161514", "mute": "#57514a", "line": "rgba(22,21,20,.22)", "btn_bg": "#161514", "btn_fg": "#f6f2ec"}, "end_after": "footer.foot"};
+	var C = {"name": "Siempre Bella", "short": "Siempre Bella", "register": "tu", "includes": false, "avoid": [".bar", ".fab"], "colors": {"bg": "#f6f2ec", "fg": "#161514", "mute": "#57514a", "line": "rgba(22,21,20,.22)", "btn_bg": "#161514", "btn_fg": "#f6f2ec"}, "end_after": "footer.foot"};
 	var ENDPOINT = 'https://teide-demo-views.pages.dev/v', PHONE = '34643514240';
 	var d = document, root = d.documentElement;
 	var R = { ustedes: ['¿Qué les parece? Escríbanme', 'hemos visto', "we've seen"],
