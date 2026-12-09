@@ -78,7 +78,7 @@ input, textarea { font: inherit; color: inherit; }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .ico { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .ico.fill { fill: currentColor; stroke: none; }
-.wrap { width: min(100% - 2 * var(--pad), var(--max)); margin-inline: auto; }
+.wrap { width: 100%; max-width: var(--max); margin-inline: auto; }
 .skip { position: absolute; left: -99rem; top: .5rem; z-index: 100; background: var(--bronze); color: #fff; padding: .6rem 1rem; border-radius: .4rem; }
 .skip:focus { left: .5rem; }
 
@@ -95,7 +95,7 @@ input, textarea { font: inherit; color: inherit; }
 .btn-sm { min-height: 2.75rem; padding: .45rem .95rem; font-size: .95rem; }
 
 /* ---------- masthead (banded skeleton: sticky bar, full-width bands) ---------- */
-.mast { position: sticky; top: 0; z-index: 40; height: var(--mast); background: var(--plaster); border-bottom: 1px solid rgba(42, 28, 20, .14); }
+.mast { position: sticky; top: 0; z-index: 40; height: var(--mast); padding-inline: var(--pad); background: var(--plaster); border-bottom: 1px solid rgba(42, 28, 20, .14); }
 .mast .wrap { height: 100%; display: flex; align-items: center; gap: .75rem; }
 .brand { display: flex; align-items: baseline; gap: .55rem; text-decoration: none; margin-right: auto; min-width: 0; }
 .brand b { font: 700 1.45rem/1 var(--f-d); letter-spacing: .04em; }
@@ -111,11 +111,11 @@ html:not(.js) .lang { display: none; }
 .mast .btn { white-space: nowrap; }
 @media (max-width: 430px) { .brand span { display: none; } .mast .wrap { gap: .4rem; } .lang button { min-width: 1.85rem; padding: 0 .15rem; } .mast .btn { padding: .45rem .7rem; font-size: .9rem; gap: .45rem; } }
 @media (max-width: 340px) { .hero .cta .btn-wa { white-space: nowrap; font-size: 1rem; padding-inline: .8rem; } }
-@media (max-width: 380px) { .mast .wrap { width: calc(100% - 1.6rem); } .mast .btn { padding: .45rem .55rem; font-size: .84rem; } .brand b { font-size: 1.3rem; } }
+@media (max-width: 380px) { .mast { padding-inline: .8rem; } .mast .btn { padding: .45rem .55rem; font-size: .84rem; } .brand b { font-size: 1.3rem; } }
 @media (min-width: 960px) { .nav { display: flex; margin-right: .5rem; } }
 
 /* ---------- section basics ---------- */
-.band { position: relative; padding: clamp(3.5rem, 9vw, 6.5rem) 0; overflow: clip; }
+.band { position: relative; padding: clamp(3.5rem, 9vw, 6.5rem) var(--pad); overflow: clip; }
 .kick { display: flex; align-items: center; gap: .7rem; font: 400 .78rem/1.2 var(--f-m); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
 .kick::before { content: ""; width: 2rem; height: .55rem; background: repeating-linear-gradient(90deg, var(--sun) 0 5px, transparent 5px 8px); transform: skewX(-24deg); }
 .dark .kick { color: #d9c9b6; }
@@ -135,7 +135,7 @@ html:not(.js) .lang { display: none; }
 .motion [data-rv].in { opacity: 1; transform: none; }
 
 /* ---------- hero: a wall of stone slabs, the sun, their name set into it ---------- */
-.hero { position: relative; background: var(--screed); padding: clamp(1.4rem, 4.5vw, 3.5rem) 0 clamp(2.5rem, 7vw, 5rem); overflow: clip; isolation: isolate; }
+.hero { position: relative; background: var(--screed); padding: clamp(1.4rem, 4.5vw, 3.5rem) var(--pad) clamp(2.5rem, 7vw, 5rem); overflow: clip; isolation: isolate; }
 .wall { position: absolute; inset: 0; z-index: -1; display: grid; grid-template-rows: repeat(6, 1fr); }
 .wall i { --j: 37%; display: block;
 	background:
@@ -156,8 +156,7 @@ html:not(.js) .lang { display: none; }
 .motion .sun { animation: sun 1.9s var(--ease) 1s both; }
 @keyframes sun { from { transform: translateX(-150%) skewX(-30deg); opacity: 0; } to { transform: translateX(var(--sx)) skewX(-30deg); opacity: 1; } }
 .hero-grid { display: grid; gap: 1.6rem; }
-.hero .kick { color: var(--ink); }
-.name { margin-top: .55rem; font: 700 clamp(6.2rem, 35.5vw, 13.5rem)/.8 var(--f-d); letter-spacing: -.035em; color: var(--bronze); position: relative; }
+.name { font: 700 clamp(6.2rem, 35.5vw, 13.5rem)/.8 var(--f-d); letter-spacing: -.035em; color: var(--bronze); position: relative; }
 .name .set { display: inline-block; margin-left: -.045em; }
 /* one pass of low sun across the bronze letters (a copy of the letters, clipped to their shape) */
 .name .shine { display: none; }
@@ -174,7 +173,7 @@ html:not(.js) .lang { display: none; }
 .lede em { font-style: normal; background: linear-gradient(transparent 62%, var(--sun) 62% 92%, transparent 92%); }
 .hero-p { margin-top: .8rem; max-width: 30rem; font-size: 1.04rem; color: #3b2b20; text-wrap: pretty; }
 .typed { margin-top: 1.1rem; font: 400 .82rem/1.3 var(--f-m); letter-spacing: .02em; min-height: 1.3em; }
-.typed b { font-weight: 400; background: var(--bronze); color: var(--stone-hi); padding: .1em .45em; border-radius: 3px; }
+.typed b { display: inline-block; font-weight: 400; background: var(--bronze); color: var(--stone-hi); padding: .32em .6em; border-radius: 3px; }
 .motion .typed b::after { content: ""; display: inline-block; width: 1px; height: 1em; margin-left: 2px; vertical-align: -.15em; background: currentColor; animation: caret 1s steps(2) 12; }
 @keyframes caret { 50% { opacity: 0; } }
 .cta { margin-top: .7rem; display: flex; gap: .65rem; align-items: center; }
@@ -299,11 +298,11 @@ textarea.field { min-height: 5rem; resize: vertical; margin-top: .7rem; }
 .strip-w { position: relative; margin-top: 1.6rem; }
 .strip { display: flex; gap: .9rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .8rem var(--pad) 1.4rem; margin-inline: calc(var(--pad) * -1); scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .strip::-webkit-scrollbar { display: none; }
-.shot { flex: none; width: 74%; max-width: 21rem; scroll-snap-align: center; background: #fff; padding: .4rem .4rem .1rem; border-radius: .35rem; box-shadow: 0 18px 30px -18px rgba(42, 28, 20, .55), 0 2px 5px rgba(42, 28, 20, .14); }
+.shot { flex: none; width: 74%; max-width: 21rem; scroll-snap-align: center; background: #fff; padding: .4rem .4rem .75rem; border-radius: .35rem; box-shadow: 0 18px 30px -18px rgba(42, 28, 20, .55), 0 2px 5px rgba(42, 28, 20, .14); }
 .shot:nth-child(odd) { transform: rotate(-1.2deg); } .shot:nth-child(even) { transform: rotate(1.4deg); }
 .shot button { display: block; width: 100%; cursor: zoom-in; }
 .shot img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: .2rem; background: var(--stone-lo); }
-.shot figcaption { padding: .6rem .3rem .7rem; font-size: .92rem; line-height: 1.3; }
+.shot figcaption { padding: .65rem .45rem 0; font-size: .92rem; line-height: 1.3; }
 .shot.soon { background: none; box-shadow: none; padding: .4rem; }
 .soon div { height: 100%; min-height: 15rem; aspect-ratio: 4 / 5.6; width: 100%; border: 2px dashed rgba(42, 28, 20, .4); border-radius: .35rem; display: grid; place-content: center; justify-items: center; gap: .6rem; text-align: center; padding: 1rem; color: var(--ink-2); }
 .soon .ico { width: 2rem; height: 2rem; }
@@ -351,7 +350,7 @@ textarea.field { min-height: 5rem; resize: vertical; margin-top: .7rem; }
 .motion .odo .col { transform: translateY(calc(var(--n) * -.8em)); }
 .motion .in .odo .col { animation: odo 1.4s var(--ease) both; animation-delay: calc(var(--k) * 140ms); }
 @keyframes odo { from { transform: translateY(0); } to { transform: translateY(calc(var(--n) * -.8em)); } }
-.score .stars { display: flex; gap: .2rem; color: #d99a1c; font-size: 1.5rem; }
+.score .stars { display: flex; gap: .2rem; color: #b47800; font-size: 1.5rem; }
 .motion .score .stars .ico { transform: scale(0) rotate(-40deg); }
 .motion .in .score .stars .ico { animation: star .5s var(--ease) both; animation-delay: calc(700ms + var(--i) * 110ms); }
 @keyframes star { from { transform: scale(0) rotate(-40deg); } to { transform: none; } }
@@ -362,7 +361,7 @@ textarea.field { min-height: 5rem; resize: vertical; margin-top: .7rem; }
 .pull + footer { margin-top: .8rem; font: 400 .8rem var(--f-m); color: var(--ink-2); }
 .revs { display: grid; gap: .9rem; }
 .rev { padding: 1.15rem 1.15rem 1rem; border-radius: .6rem; background: #fff; border: 1px solid rgba(42, 28, 20, .12); box-shadow: 0 14px 26px -22px rgba(42, 28, 20, .5); }
-.rev .stars { display: flex; gap: 2px; color: #d99a1c; font-size: .85rem; }
+.rev .stars { display: flex; gap: 2px; color: #b47800; font-size: .85rem; }
 .rev p { margin-top: .55rem; font-size: 1rem; line-height: 1.5; }
 .rev footer { margin-top: .75rem; display: flex; flex-wrap: wrap; gap: .2rem .7rem; align-items: baseline; font: 400 .78rem var(--f-m); color: var(--ink-2); }
 .rev footer b { font: 600 .95rem var(--f-d); color: var(--ink); }
@@ -407,7 +406,7 @@ textarea.field { min-height: 5rem; resize: vertical; margin-top: .7rem; }
 .b-c .cta { margin-top: 1.8rem; flex-wrap: wrap; }
 .b-c .cta .btn-round { color: #fff; background: transparent; }
 .b-c .tel { font: 500 1.05rem var(--f-d); text-decoration: none; padding: .8rem .2rem; }
-.foot { background: #1d130d; color: #cdbfae; padding: 2.2rem 0 3.5rem; font-size: .9rem; }
+.foot { background: #1d130d; color: #cdbfae; padding: 2.2rem var(--pad) 3.5rem; font-size: .9rem; }
 .foot .wrap { display: grid; gap: .9rem; }
 .foot b { font: 700 1.5rem/1 var(--f-d); letter-spacing: .04em; color: #fff; }
 .foot b + span { display: block; font: 400 .76rem var(--f-m); letter-spacing: .05em; text-transform: uppercase; margin-top: .35rem; }
@@ -470,8 +469,7 @@ dialog.zoom::backdrop { background: rgba(20, 12, 8, .92); }
 	<div class="sun" aria-hidden="true"></div>
 	<div class="wrap hero-grid">
 		<div class="hero-tx">
-			<p class="kick"><span data-en="Building &amp; renovations · Tenerife">Construcción y reformas · Tenerife</span></p>
-			<h1 class="name" id="h-name"><span class="vh">CIMA Construcción &amp; Reformas</span><span class="set" aria-hidden="true"><span class="ltr" style="--l:0">C</span><span class="ltr" style="--l:1">I</span><span class="ltr" style="--l:2">M</span><span class="ltr" style="--l:3">A</span></span><span class="shine" aria-hidden="true">CIMA</span><small aria-hidden="true">Construcción &amp; Reformas</small></h1>
+			<h1 class="name" id="h-name"><span class="vh">CIMA Construcción &amp; Reformas</span><span class="set" aria-hidden="true"><span class="ltr" style="--l:0">C</span><span class="ltr" style="--l:1">I</span><span class="ltr" style="--l:2">M</span><span class="ltr" style="--l:3">A</span></span><span class="shine" aria-hidden="true">CIMA</span><small aria-hidden="true">Construcción &amp; Reformas · Tenerife</small></h1>
 			<p class="lede" data-en-html="Your quote starts with &lt;em&gt;a few photos&lt;/em&gt;.">Para su presupuesto, empezamos por <em>las fotos</em>.</p>
 			<p class="hero-p" data-en="Tell us the area and the job, and send us a few photos on WhatsApp. Then we take it from there.">Díganos la zona y el trabajo, y mándenos unas fotos por WhatsApp. Después lo vemos.</p>
 			<p class="typed"><span data-en="A quote for">Presupuesto para</span> <b data-typed="[[&quot;su baño&quot;, &quot;your bathroom&quot;], [&quot;su suelo&quot;, &quot;your floor&quot;], [&quot;su techo&quot;, &quot;your ceiling&quot;], [&quot;su apartamento&quot;, &quot;your apartment&quot;], [&quot;su reforma&quot;, &quot;your renovation&quot;]]"><span data-en="your bathroom">su baño</span></b></p>
