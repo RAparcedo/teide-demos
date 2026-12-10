@@ -433,6 +433,77 @@ dialog.zoom::backdrop { background: rgba(20, 12, 8, .92); }
 .motion dialog.zoom[open] img { animation: zin .35s var(--ease); }
 @keyframes zin { from { transform: scale(.94); opacity: 0; } to { transform: none; opacity: 1; } }
 
+/* ================= wow layer (html.wow, set by the second script) ================= */
+/* hero: the name is built course by course, like a wall; when it reaches the top, the flag goes up (cubrir aguas) */
+.name .set { position: relative; }
+.wow .name .ltr { animation: course 1.05s steps(6, end) both; animation-delay: calc(420ms + var(--l) * 190ms); }
+@keyframes course { from { clip-path: inset(100% -12% -12% -12%); } to { clip-path: inset(-12% -12% -12% -12%); } }
+.wow .name .shine { animation-delay: 2.5s; }
+.flag { display: none; }
+.wow .flag { display: block; position: absolute; right: .318em; bottom: calc(100% - .075em); width: .15em; height: .17em; pointer-events: none; transform-origin: 0 100%; animation: flag-up .45s var(--ease) 2.05s both; }
+.flag::before { content: ""; position: absolute; left: 0; bottom: 0; width: max(2px, .014em); height: 100%; background: var(--bronze); border-radius: 1px; }
+.flag::after { content: ""; position: absolute; left: max(2px, .014em); top: 0; width: .125em; height: .085em; background: var(--leaf); clip-path: polygon(0 0, 100% 50%, 0 100%); transform-origin: 0 50%; animation: wave 1.05s ease-in-out 2.5s 5 both; }
+@keyframes flag-up { from { transform: scaleY(0); } to { transform: none; } }
+@keyframes wave { 0%, 100% { transform: none; } 50% { transform: skewY(-11deg) scaleX(.86); } }
+/* a pass of light over the first button */
+.btn-wa { position: relative; overflow: hidden; }
+.wow .hero .cta .btn-wa::after { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 38%, rgba(255, 255, 255, .38) 50%, transparent 62%); transform: translateX(-120%); animation: sweep 1.1s ease-out 3.1s 1 both; }
+@keyframes sweep { to { transform: translateX(120%); } }
+/* split-flap status */
+.fw { display: inline-block; white-space: nowrap; }
+.wow .fl { display: inline-block; transform-origin: 50% 60%; animation: flap .5s cubic-bezier(.3, 1.4, .5, 1) both; animation-delay: calc(var(--b, 0ms) + var(--i) * 26ms); }
+@keyframes flap { from { transform: rotateX(-95deg); opacity: 0; } to { transform: none; opacity: 1; } }
+/* review ribbon */
+.ribbon { position: relative; z-index: 2; overflow: hidden; background: var(--sun); color: var(--bronze); border-block: 2px solid var(--bronze); font: 600 1.02rem/1 var(--f-d); letter-spacing: -.01em; }
+.ribbon-t { display: flex; width: max-content; }
+.ribbon-t > span { display: flex; align-items: center; flex: none; padding: .78rem 0; }
+.ribbon b { font-weight: 600; white-space: nowrap; }
+.ribbon i { width: .5rem; height: .5rem; margin: 0 1.1rem; background: var(--bronze); transform: rotate(45deg); flex: none; }
+.wow .ribbon-t { animation: marquee 46s linear infinite; }
+.wow .ribbon.paused .ribbon-t { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+/* their bathroom is laid tile by tile, from the floor up */
+.tiles { position: absolute; inset: 0; z-index: 1; display: grid; grid-template: repeat(4, 1fr) / repeat(3, 1fr); background: var(--screed); border-radius: .25rem; overflow: hidden; pointer-events: none; }
+.tiles i { background-image: var(--ph); background-size: 300% 400%; background-position: calc(var(--c) * 50%) calc(var(--r) * 33.3333%); opacity: 0; box-shadow: 0 0 0 .5px rgba(74, 52, 30, .4); }
+.tiles.go i { animation: tile .6s var(--ease) both; animation-delay: calc(var(--t) * 90ms); }
+.tiles.go { animation: tiles-out .45s linear 1.85s both; }
+@keyframes tile { 0% { opacity: 0; transform: translateY(-26px) scale(1.07); } 55% { opacity: 1; } 100% { opacity: 1; transform: none; } }
+@keyframes tiles-out { to { opacity: 0; visibility: hidden; } }
+.wow .spot.tiled.in .pin i { animation-delay: calc(1900ms + var(--i) * 130ms); }
+/* photos drift inside their frames as the page moves */
+.shot button, .card button { overflow: clip; border-radius: .2rem; }
+@supports (animation-timeline: view()) {
+	.wow .shot img, .wow .card-b img { animation: drift linear both; animation-timeline: view(); animation-range: entry 0% exit 100%; }
+	@keyframes drift { from { transform: scale(1.16) translateY(-5%); } to { transform: scale(1.16) translateY(5%); } }
+	.wow .big { animation: bgdrift linear both; animation-timeline: view(); animation-range: entry 0% exit 100%; }
+	@keyframes bgdrift { from { background-position: 50% 12%; } to { background-position: 50% 88%; } }
+}
+/* quote flow: a tile flies to the message, the bar counts, a stamp when the three are in */
+.flytile { position: fixed; left: 0; top: 0; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 3px; z-index: 70; pointer-events: none; background: linear-gradient(90deg, #e3d4ba, #d3c0a1); box-shadow: 0 6px 12px -4px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .7); }
+.cnt { margin-left: .2rem; padding: .16rem .5rem; border-radius: 99px; background: #fff; color: var(--leaf); font: 700 .8rem/1.2 var(--f-d); }
+.cnt[hidden] { display: none; }
+.wow .hit { animation: hit .4s var(--ease); }
+@keyframes hit { 40% { transform: scale(1.05); } }
+.chat-b { position: relative; }
+.stamp { position: absolute; left: .9rem; bottom: 1rem; padding: .3rem .6rem; border: 2.5px solid var(--leaf); border-radius: .3rem; color: var(--leaf); font: 700 .95rem/1 var(--f-d); letter-spacing: .08em; text-transform: uppercase; opacity: 0; transform: rotate(-9deg) scale(1.7); pointer-events: none; }
+.chat.ready .stamp { opacity: .92; transform: rotate(-9deg); }
+.wow .stamp { transition: opacity .18s, transform .32s cubic-bezier(.3, 1.6, .5, 1); }
+/* opiniones: a committed field of afternoon sun instead of another pale band */
+.b-o { background: var(--sun); }
+.b-o .rays { background: repeating-linear-gradient(90deg, rgba(255, 250, 235, 0) 0 1.2%, rgba(255, 250, 235, .36) 1.2% 7.4%, rgba(255, 250, 235, 0) 7.4% 8.4%); }
+.b-o .kick, .b-o .score div p, .b-o .pull + footer { color: #3b2b20; }
+.b-o .kick::before { background: repeating-linear-gradient(90deg, var(--bronze) 0 5px, transparent 5px 8px); }
+.b-o .score .stars { color: var(--bronze); }
+.b-o .rev { border-color: rgba(42, 28, 20, .2); box-shadow: 0 16px 28px -20px rgba(42, 28, 20, .7); }
+.pull span { background: linear-gradient(transparent 58%, #fff7de 58% 93%, transparent 93%) no-repeat 0 0 / 100% 100%; }
+.wow .pull span { background-size: 0% 100%; transition: background-size 1.2s var(--ease) .55s; }
+.wow .in .pull span { background-size: 100% 100%; }
+/* close: their name cut out of their own sunlit floor */
+.big { margin: 2.8rem 0 -1.2rem -.04em; font: 700 clamp(7rem, 39vw, 23rem)/.8 var(--f-d); letter-spacing: -.04em; white-space: nowrap; color: #8a7360; user-select: none; }
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+	.big { background: #8a7360 url("assets/img/salon-760.webp") 50% 60% / cover no-repeat; -webkit-background-clip: text; background-clip: text; color: transparent; }
+}
+
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
 </head>
@@ -469,7 +540,7 @@ dialog.zoom::backdrop { background: rgba(20, 12, 8, .92); }
 	<div class="sun" aria-hidden="true"></div>
 	<div class="wrap hero-grid">
 		<div class="hero-tx">
-			<h1 class="name" id="h-name"><span class="vh">CIMA Construcción &amp; Reformas</span><span class="set" aria-hidden="true"><span class="ltr" style="--l:0">C</span><span class="ltr" style="--l:1">I</span><span class="ltr" style="--l:2">M</span><span class="ltr" style="--l:3">A</span></span><span class="shine" aria-hidden="true">CIMA</span><small aria-hidden="true">Construcción &amp; Reformas · Tenerife</small></h1>
+			<h1 class="name" id="h-name"><span class="vh">CIMA Construcción &amp; Reformas</span><span class="set" aria-hidden="true"><span class="ltr" style="--l:0">C</span><span class="ltr" style="--l:1">I</span><span class="ltr" style="--l:2">M</span><span class="ltr" style="--l:3">A</span><i class="flag"></i></span><span class="shine" aria-hidden="true">CIMA</span><small aria-hidden="true">Construcción &amp; Reformas · Tenerife</small></h1>
 			<p class="lede" data-en-html="Your quote starts with &lt;em&gt;a few photos&lt;/em&gt;.">Para su presupuesto, empezamos por <em>las fotos</em>.</p>
 			<p class="hero-p" data-en="Tell us the area and the job, and send us a few photos on WhatsApp. Then we take it from there.">Díganos la zona y el trabajo, y mándenos unas fotos por WhatsApp. Después lo vemos.</p>
 			<p class="typed"><span data-en="A quote for">Presupuesto para</span> <b data-typed="[[&quot;su baño&quot;, &quot;your bathroom&quot;], [&quot;su suelo&quot;, &quot;your floor&quot;], [&quot;su techo&quot;, &quot;your ceiling&quot;], [&quot;su apartamento&quot;, &quot;your apartment&quot;], [&quot;su reforma&quot;, &quot;your renovation&quot;]]"><span data-en="your bathroom">su baño</span></b></p>
@@ -497,6 +568,8 @@ dialog.zoom::backdrop { background: rgba(20, 12, 8, .92); }
 		</div>
 	</div>
 </section>
+
+<div class="ribbon" aria-hidden="true"><div class="ribbon-t"><span><b data-en="“Everything was completed on time”">«Todo se completó a tiempo»</b><i></i><b data-en="“The team was professional, punctual”">«El equipo fue profesional, puntual»</b><i></i><b data-en="“Great attention to detail”">«Gran atención a los detalles»</b><i></i><b data-en="“Excellent service from start to finish”">«Excelente servicio de principio a fin»</b><i></i><b data-en="“Highly recommended!”">«¡Muy recomendable!»</b><i></i><b data-en="5.0 ★ on Google">5,0 ★ en Google</b><i></i></span><span><b data-en="“Everything was completed on time”">«Todo se completó a tiempo»</b><i></i><b data-en="“The team was professional, punctual”">«El equipo fue profesional, puntual»</b><i></i><b data-en="“Great attention to detail”">«Gran atención a los detalles»</b><i></i><b data-en="“Excellent service from start to finish”">«Excelente servicio de principio a fin»</b><i></i><b data-en="“Highly recommended!”">«¡Muy recomendable!»</b><i></i><b data-en="5.0 ★ on Google">5,0 ★ en Google</b><i></i></span></div></div>
 
 <section class="band b-q dark" id="presupuesto" aria-labelledby="h-q">
 	<div class="wrap">
@@ -547,6 +620,7 @@ Gracias.</p>
 					</div>
 					<div class="att" aria-hidden="true"><i><svg class="ico"><use href="#i-cam"/></svg></i><i><svg class="ico"><use href="#i-cam"/></svg></i><i><svg class="ico"><use href="#i-cam"/></svg></i></div>
 					<p class="att-l" data-en="+ your photos, in this chat">+ sus fotos, en este chat</p>
+					<span class="stamp" aria-hidden="true" data-en="Ready">Listo</span>
 				</div>
 				<div class="chat-f">
 					<a class="btn btn-wa" id="send" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="send"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Send on WhatsApp">Enviar por WhatsApp</span></a>
@@ -651,6 +725,7 @@ Gracias.</p>
 			<a class="btn btn-wa" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="quote"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Get a quote">Pedir presupuesto</span></a>
 			<a class="tel" href="tel:+34742091368"><span data-en="or call">o llame al</span> <b>742 09 13 68</b></a>
 		</div>
+		<p class="big" aria-hidden="true">CIMA</p>
 	</div>
 </section>
 </main>
@@ -722,7 +797,7 @@ Gracias.</p>
 			var when = k === 0 ? (lang === 'en' ? 'today' : 'hoy') : k === 1 ? (lang === 'en' ? 'tomorrow' : 'mañana') : DAYS[lang][d];
 			txt = s ? (lang === 'en' ? 'Closed now · back ' + when + ' at ' + hm(s[0]) : 'Ahora cerrado · volvemos ' + when + ' a las ' + hm(s[0])) : '';
 		}
-		$$('[data-status], [data-now]').forEach(function (el) { el.classList.toggle('open', !!open); var sp = $('span', el); if (sp && txt) { sp.textContent = txt; } });
+		$$('[data-status], [data-now]').forEach(function (el) { el.classList.toggle('open', !!open); var sp = $('span', el); if (sp && txt && sp.dataset.t !== txt) { sp.dataset.t = txt; sp.textContent = txt; document.dispatchEvent(new CustomEvent('cima:status', { detail: sp })); } });
 		var wk = $('[data-week]');
 		if (wk) {
 			$$('li', wk).forEach(function (li) { li.classList.toggle('today', +li.dataset.d === t.d); });
@@ -769,6 +844,7 @@ Gracias.</p>
 		$$('.att i').forEach(function (i, k) { i.classList.toggle('on', k < st.shot.length); });
 		var pt = $('#prog-t');
 		if (pt) pt.textContent = n === 3 ? (lang === 'en' ? 'Ready to send' : 'Listo para enviar') : (lang === 'en' ? n + ' of 3 · you can send it at any point' : n + ' de 3 · puede enviarlo cuando quiera');
+		document.dispatchEvent(new CustomEvent('cima:quote', { detail: { n: n, touched: touched } }));
 	}
 	[fZona, fDet, fNom].forEach(function (f) { if (f) f.addEventListener('input', compose); });
 	function pick(group, id, on) {
@@ -866,6 +942,94 @@ Gracias.</p>
 	var q = /[?&]lang=en\b/.test(location.search);
 	if (q) setLang('en'); else { status(); compose(); stripCount(); }
 	if (window.__safe) clearTimeout(window.__safe);
+})();
+</script>
+<script>
+/* Wow layer. Runs only with motion on; if anything here fails the page stays as the calm version. */
+(function () {
+	'use strict';
+	var root = document.documentElement;
+	if (!root.classList.contains('motion') || !('IntersectionObserver' in window) || !window.CustomEvent) return;
+	var $ = function (s, c) { return (c || document).querySelector(s); }, $$ = function (s, c) { return [].slice.call((c || document).querySelectorAll(s)); };
+	root.classList.add('wow');
+
+	/* split-flap: the «attending now» line flips in, letter by letter (screen readers get the plain line) */
+	function flap(sp, base) {
+		var t = sp.dataset.t; if (!t) return;
+		sp.textContent = '';
+		var plain = document.createElement('span'); plain.className = 'vh'; plain.textContent = t;
+		var vis = document.createElement('span'); vis.setAttribute('aria-hidden', 'true'); vis.style.setProperty('--b', (base || 0) + 'ms');
+		var i = 0;
+		t.split(' ').forEach(function (w, k) {
+			if (k) vis.appendChild(document.createTextNode(' '));
+			var ws = document.createElement('span'); ws.className = 'fw';
+			w.split('').forEach(function (c) { var f = document.createElement('span'); f.className = 'fl'; f.style.setProperty('--i', i++); f.textContent = c; ws.appendChild(f); });
+			i++; vis.appendChild(ws);
+		});
+		sp.appendChild(plain); sp.appendChild(vis);
+	}
+	document.addEventListener('cima:status', function (e) { flap(e.detail, 0); });
+	$$('[data-status] > span, [data-now] > span').forEach(function (sp) { flap(sp, sp.parentNode.hasAttribute('data-status') ? 2300 : 300); });
+
+	/* review ribbon: runs only on screen and while someone is there (12 s without a touch: it rests) */
+	var rib = $('.ribbon');
+	if (rib) {
+		var ribOn = false, last = Date.now(), idleT = 0;
+		var ribUpd = function () { rib.classList.toggle('paused', !ribOn || document.hidden || Date.now() - last > 12000); };
+		new IntersectionObserver(function (es) { ribOn = es[0].isIntersecting; ribUpd(); }).observe(rib);
+		var act = function () { last = Date.now(); ribUpd(); clearTimeout(idleT); idleT = setTimeout(ribUpd, 12100); };
+		['pointerdown', 'keydown', 'scroll', 'pointermove'].forEach(function (ev) { addEventListener(ev, act, { passive: true }); });
+		document.addEventListener('visibilitychange', ribUpd);
+		idleT = setTimeout(ribUpd, 12100); ribUpd();
+	}
+
+	/* the bathroom photo is laid in twelve tiles, bottom row first; the real photo is underneath all along */
+	var spot = $('.spot'), ph = spot && $('.spot-ph', spot), img = ph && $('img', ph);
+	if (img) {
+		var lay = function () {
+			if (spot.classList.contains('in') || img.getBoundingClientRect().top < innerHeight) return;   /* already seen: leave it */
+			var g = document.createElement('div'); g.className = 'tiles'; g.setAttribute('aria-hidden', 'true');
+			g.style.setProperty('--ph', 'url("' + (img.currentSrc || img.src) + '")');
+			for (var r = 0; r < 4; r++) for (var c = 0; c < 3; c++) { var t = document.createElement('i'); t.style.cssText = '--r:' + r + ';--c:' + c + ';--t:' + ((3 - r) * 3 + c); g.appendChild(t); }
+			ph.insertBefore(g, img.nextSibling); spot.classList.add('tiled');
+			var io = new IntersectionObserver(function (es) {
+				if (!es[0].isIntersecting) return; io.disconnect();
+				g.classList.add('go'); setTimeout(function () { g.remove(); }, 2600);
+			}, { rootMargin: '0px 0px -8% 0px', threshold: .08 });
+			io.observe(spot);
+		};
+		if (img.complete && img.naturalWidth) lay(); else img.addEventListener('load', lay, { once: true });
+	}
+
+	/* quote flow: a stone tile flies from the answer to the message; the phone bar keeps count */
+	var bar = $('#bar'), barBtn = bar && $('.btn-wa', bar), cnt = null;
+	if (barBtn) { cnt = document.createElement('b'); cnt.className = 'cnt'; cnt.hidden = true; barBtn.appendChild(cnt); }
+	document.addEventListener('cima:quote', function (e) { if (cnt && e.detail.touched) { cnt.hidden = false; cnt.textContent = e.detail.n + '/3'; } });
+	function seen(el) { var r = el.getBoundingClientRect(); return r.width && r.top > 60 && r.bottom < innerHeight - 20; }
+	function fly(from) {
+		var bub = $('.bub'), to = bub && seen(bub) ? bub : (bar && bar.classList.contains('on') && barBtn && barBtn.offsetParent ? barBtn : $('.mast .btn'));
+		if (!to || !from.animate) return;
+		var a = from.getBoundingClientRect(), b = to.getBoundingClientRect();
+		var x0 = a.left + a.width / 2, y0 = a.top + a.height / 2, x1 = b.left + b.width / 2, y1 = b.top + b.height / 2;
+		var f = document.createElement('span'); f.className = 'flytile'; f.setAttribute('aria-hidden', 'true'); document.body.appendChild(f);
+		var tr = function (x, y, r, s) { return 'translate(' + x + 'px,' + y + 'px) rotate(' + r + 'deg) scale(' + s + ')'; };
+		f.animate([{ transform: tr(x0, y0, 0, .6), opacity: .2 }, { transform: tr((x0 + x1) / 2, Math.min(y0, y1) - 70, 160, 1.15), opacity: 1, offset: .5 }, { transform: tr(x1, y1, 320, .5), opacity: .9 }],
+			{ duration: 640, easing: 'cubic-bezier(.4,0,.2,1)' }).onfinish = function () {
+			f.remove(); to.classList.remove('hit'); void to.offsetWidth; to.classList.add('hit'); setTimeout(function () { to.classList.remove('hit'); }, 450);
+		};
+	}
+	$$('[data-group] .chip, .nm .add').forEach(function (b) { b.addEventListener('click', function () { if (b.getAttribute('aria-pressed') === 'true') fly(b); }); });
+
+	/* hero photos: the two prints part slightly as the page moves (transform stays with their own tilt) */
+	var ca = $('.card-a'), cb = $('.card-b'), hero = $('.hero');
+	if (ca && cb && hero && 'translate' in document.documentElement.style) {
+		var hOn = true, q = 0;
+		new IntersectionObserver(function (es) { hOn = es[0].isIntersecting; }).observe(hero);
+		addEventListener('scroll', function () {
+			if (!hOn || q) return;
+			q = requestAnimationFrame(function () { q = 0; var y = Math.min(scrollY, 1200); ca.style.translate = '0 ' + (y * .045).toFixed(1) + 'px'; cb.style.translate = '0 ' + (y * -.085).toFixed(1) + 'px'; });
+		}, { passive: true });
+	}
 })();
 </script>
 <!-- teide-reply-strip:start (29 Nov 2026). A small «¿Qué les parece? Escríbanme» strip so a business can answer Rodolfo in
