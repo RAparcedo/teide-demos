@@ -1,0 +1,1800 @@
+<!doctype html>
+<html lang="es" data-demo="crispypan">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Crispypan Coffee &amp; Brunch · El Porís de Abona</title>
+<meta name="description" content="Crispypan Coffee &amp; Brunch: café, desayunos y brunch en el Centro Comercial El Faro, El Porís de Abona. Miércoles a domingo, 9:00–17:00 · lunes y martes cerrado. 4,5 ★ en Google.">
+<meta property="og:title" content="Crispypan Coffee &amp; Brunch · El Porís">
+<meta property="og:description" content="Donde el pan cruje y el café enciende tus sueños. Café, desayunos y brunch en El Porís de Abona.">
+<meta property="og:image" content="https://raparcedo.github.io/teide-demos/crispypan/assets/og-v1.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://raparcedo.github.io/teide-demos/crispypan/">
+<meta name="theme-color" content="#1f1c1b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e2504a'/%3E%3Cpath d='M21 9c-4-2-11 0-11 7s6 9 11 6' fill='none' stroke='%23ffd93b' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/body.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/n-pan.webp" fetchpriority="high">
+<script>
+/* Motion is opt-in: without this class every element sits in its finished state (JS off, reduced motion).
+   If the main script never finishes, the class comes off again after 3 s and everything shows. */
+(function () {
+	var r = document.documentElement;
+	r.classList.add('js');
+	if (window.matchMedia && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+		r.classList.add('motion');
+		window.__safe = setTimeout(function () { r.classList.remove('motion'); r.classList.add('done'); }, 3000);
+	}
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CafeOrCoffeeShop", "name": "Crispypan Coffee & Brunch", "address": {"@type": "PostalAddress", "streetAddress": "Centro Comercial El Faro, C. José Alberto", "postalCode": "38588", "addressLocality": "Porís de Abona", "addressRegion": "Santa Cruz de Tenerife", "addressCountry": "ES"}, "geo": {"@type": "GeoCoordinates", "latitude": 28.1660991, "longitude": -16.4290522}, "telephone": "+34822019912", "url": "https://raparcedo.github.io/teide-demos/crispypan/", "servesCuisine": ["Brunch", "Desayunos", "Café"], "priceRange": "10–20 €", "sameAs": ["https://www.instagram.com/crispypan25/"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "09:00", "closes": "17:00"}], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.5", "reviewCount": 68}}</script>
+<!--
+  Sources (all read 11 Dec 2026): their Google listing read by place id ChIJ6W_Jol8lQAwR0dUWweIamck (name, address, phone,
+  hours, 4,5 · 68 reviews, takeaway / dogs / children / card + phone pay, four reviews word for word); their Instagram
+  @crispypan25 (bio, the Truffi Chicken post and its ingredients, the avocado toast and mango matcha posts, their neon sign,
+  keyed from their own photo); their two chalkboards (photos). Photos: 6 from their Instagram, 3 posted on Google by
+  the owner, 7 posted on Google by customers (see STATE.md). The full menu and its prices are NOT known: only 8,95 €
+  (Cerdito Deluxe + caña) from their board.
+-->
+<style>
+@font-face { font-family: "Sora"; src: url("assets/fonts/display.woff2") format("woff2"); font-weight: 100 800; font-display: swap; }
+@font-face { font-family: "Figtree"; src: url("assets/fonts/body.woff2") format("woff2"); font-weight: 300 900; font-display: swap; }
+@font-face { font-family: "DM Mono"; src: url("assets/fonts/mono.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+
+:root {
+	--pared: #1f1c1b; --pared-2: #2a2624; --pared-3: #37312e;
+	--coral: #d0413b; --coral-2: #b63530; --coral-l: #ffb3a8;
+	--amarillo: #ffd93b; --mostaza: #d4a919; --mostaza-2: #a98411;
+	--teal: #45d3bf; --teal-p: #4f9a8e;
+	--magenta: #ff3d9e; --frambuesa: #d0245e;
+	--trigo: #f08a3c; --miga: #f7ead3; --miga-2: #ecd6b0; --corteza: #b9722f;
+	--matcha: #a9c47f; --matcha-2: #6f8f45; --matcha-3: #3f5a26; --mango: #f7b32b;
+	--pizarra: #232826; --tiza: #f3f1ea;
+	--cielo: #cfe8f4; --cielo-2: #9ccbe3; --arena: #f1e6d3;
+	--ciruela: #2a0f22; --ciruela-2: #3d1631;
+	--tinta: #1c1817; --tinta-2: #514743; --cal: #fffaf1;
+	--wa: #157a42;
+	--disp: "Sora", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	--sans: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	--mono: "DM Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+	--ease: cubic-bezier(.16, 1, .3, 1);
+	--boing: cubic-bezier(.34, 1.56, .64, 1);
+	--bar: 58px;
+	color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--pared); color: var(--tinta); font: 400 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+h1, h2, h3 { margin: 0; font-weight: 700; }
+p { margin: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+.sr { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:focus-visible { outline: 3px solid var(--amarillo); outline-offset: 3px; border-radius: 4px; }
+.ico { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ico.fill { fill: currentColor; stroke: none; }
+
+/* ---------- the page grid (pagegrid skeleton): one 12-column grid every chapter shares ---------- */
+.g { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; width: min(100% - 32px, 1240px); margin-inline: auto; }
+.g > * { grid-column: 1 / -1; min-width: 0; }
+@media (min-width: 900px) { .g { column-gap: 24px; width: min(100% - 96px, 1240px); } }
+
+.kick { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; font: 500 13px/1.2 var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+.kick::before { content: ""; width: 26px; height: 2px; background: currentColor; opacity: .6; }
+.ch { position: relative; padding: calc(var(--bar) + 40px) 0 80px; overflow: hidden; }
+.ch h2 { font: 800 clamp(44px, 12.4vw, 112px)/.9 var(--disp); letter-spacing: -.035em; }
+.ch .txt { max-width: 34em; margin-top: 18px; font-size: 18.5px; line-height: 1.55; }
+.ch .txt + .txt { margin-top: 12px; }
+
+/* titles: on dark walls they switch on like a neon tube, on light fields they pop up like toast */
+.motion [data-rv] .neon-t { opacity: 0; text-shadow: none; }
+.motion [data-rv].in .neon-t { animation: tube 1.1s steps(1) .15s both; }
+@keyframes tube { 0% { opacity: 0; } 12% { opacity: 1; } 18% { opacity: .2; } 30% { opacity: 1; } 36% { opacity: .35; } 46%, 100% { opacity: 1; } }
+.motion [data-rv] .pop-t { clip-path: inset(0 0 0 0); }
+.motion [data-rv] .pop-t > span { display: inline-block; transform: translateY(105%); }
+.pop-t > span { display: inline-block; }
+.motion [data-rv].in .pop-t > span { transform: none; transition: transform .9s var(--boing); transition-delay: calc(.1s + var(--k, 0) * 120ms); }
+.motion [data-rv] .up { opacity: 0; transform: translateY(26px); }
+.motion [data-rv].in .up { opacity: 1; transform: none; transition: opacity .8s ease, transform 1s var(--ease); transition-delay: calc(.25s + var(--d, 0) * 110ms); }
+
+/* ---------- buttons: every press drops a few crumbs ---------- */
+.btn { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 52px; padding: 0 22px; border-radius: 999px; border: 0; font: 700 16px/1 var(--sans); text-decoration: none; cursor: pointer; transition: transform .35s var(--ease), background .25s, box-shadow .25s; -webkit-tap-highlight-color: transparent; }
+.btn svg { width: 20px; height: 20px; flex: none; }
+.btn:active { transform: scale(.96); }
+.btn-main { background: var(--amarillo); color: var(--tinta); box-shadow: 0 12px 26px -14px rgba(255, 217, 59, .8); }
+.btn-main:hover { background: #ffe466; }
+.btn-coral { background: var(--coral); color: #fff; }
+.btn-coral:hover { background: var(--coral-2); }
+.btn-ink { background: var(--tinta); color: var(--cal); }
+.btn-line { background: transparent; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.btn-wa { background: var(--wa); color: #fff; }
+.btn-wa:hover { background: #106636; }
+.btn-cal { background: var(--cal); color: var(--tinta); }
+.crumb { position: fixed; z-index: 70; left: 0; top: 0; width: 7px; height: 6px; border-radius: 45% 55% 40% 60%; background: var(--corteza); pointer-events: none; }
+
+/* ---------- top bar ---------- */
+.topbar { position: fixed; z-index: 40; inset: 0 0 auto; height: var(--bar); display: flex; align-items: center; gap: 10px; padding: 0 16px; color: var(--cal); transition: background .4s, box-shadow .4s; }
+.topbar.solid { background: rgba(31, 28, 27, .94); box-shadow: 0 1px 0 rgba(255, 255, 255, .06); }
+.brand { display: flex; align-items: center; gap: 8px; text-decoration: none; font: 800 20px/1 var(--disp); letter-spacing: -.03em; }
+.brand i { display: grid; place-items: center; width: 34px; height: 26px; border-radius: 8px; background: var(--coral); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .85); }
+.brand i svg { width: 22px; height: 16px; }
+.st { display: inline-flex; align-items: center; gap: 7px; font: 500 12px/1 var(--mono); letter-spacing: .06em; padding: 7px 10px; border-radius: 99px; background: rgba(255, 255, 255, .08); }
+.st i { width: 8px; height: 8px; border-radius: 50%; background: #ff6b5e; }
+.st.open i { background: var(--teal); box-shadow: 0 0 0 3px rgba(69, 211, 191, .25), 0 0 10px var(--teal); }
+.tb-sp { flex: 1; }
+.lang { display: inline-flex; border-radius: 99px; background: rgba(255, 255, 255, .08); padding: 3px; }
+.lang button { min-width: 40px; min-height: 38px; border: 0; border-radius: 99px; background: none; font: 500 13px/1 var(--mono); cursor: pointer; color: #d8cfc8; }
+.lang button[aria-pressed="true"] { background: var(--cal); color: var(--tinta); }
+.tb-cta { display: none; min-height: 42px; padding: 0 18px; font-size: 15px; }
+/* the progress line is a neon tube: yellow, teal, pink, like their sign */
+.tb-prog { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; transform-origin: 0 50%; transform: scaleX(var(--p, 0)); background: linear-gradient(90deg, var(--amarillo), var(--teal) 50%, var(--magenta)); box-shadow: 0 0 8px rgba(255, 61, 158, .6); opacity: 0; transition: opacity .3s; }
+.topbar.solid .tb-prog { opacity: 1; }
+@supports (animation-timeline: scroll()) { .tb-prog { animation: grow linear both; animation-timeline: scroll(root); } @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } } }
+@media (max-width: 400px) { .brand span { font-size: 18px; } .st b { display: none; } }
+@media (min-width: 900px) { .topbar { padding: 0 28px; } .tb-cta { display: inline-flex; } }
+
+/* the warm light that follows the mouse (and a finger on the hero) over the dark walls */
+.glow { position: fixed; z-index: 2; left: 0; top: 0; width: 520px; height: 520px; margin: -260px 0 0 -260px; border-radius: 50%; pointer-events: none; background: radial-gradient(closest-side, rgba(255, 217, 59, .13), rgba(255, 61, 158, .06) 55%, rgba(255, 61, 158, 0)); opacity: 0; transition: opacity .5s; }
+.glow.on { opacity: 1; }
+
+/* ---------- 0 · hero: their sign switches on ---------- */
+.hero { position: relative; min-height: 0; padding: calc(var(--bar) + 18px) 0 30px; color: var(--cal); background:
+	radial-gradient(70% 50% at 50% 18%, rgba(255, 255, 255, .045), transparent 70%),
+	repeating-linear-gradient(90deg, rgba(255, 255, 255, .012) 0 2px, transparent 2px 5px), var(--pared); overflow: hidden; isolation: isolate; touch-action: pan-y; }
+/* the light each tube throws on the wall */
+.spill { position: absolute; z-index: -1; inset: 0; pointer-events: none; opacity: 0; background:
+	radial-gradient(34% 24% at 56% 15%, rgba(255, 217, 59, .2), transparent 70%),
+	radial-gradient(32% 22% at 34% 33%, rgba(69, 211, 191, .16), transparent 70%),
+	radial-gradient(38% 22% at 52% 50%, rgba(255, 61, 158, .16), transparent 70%); }
+.sign { position: relative; font: 800 clamp(29px, 8.7vw, 88px)/1 var(--disp); letter-spacing: -.035em; margin-top: 6px; }
+.sign .ln { display: flex; align-items: center; flex-wrap: nowrap; white-space: nowrap; gap: 0 .22em; }
+.sign .ln + .ln { margin-top: .2em; }
+.pt { display: inline-block; text-shadow: .03em .05em 0 rgba(0, 0, 0, .55), .05em .09em .12em rgba(0, 0, 0, .45); }
+.l1 .pt { color: var(--mostaza); }
+.l2 .pt { color: var(--teal-p); }
+.l3 .pt { color: var(--frambuesa); }
+.l3 { padding-left: 1.35em; }
+.tube { position: relative; display: inline-block; height: 1.92em; margin: -.36em -.08em -.3em; border: 0; padding: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.tube img { height: 100%; width: auto; max-width: none; }
+.tube .off { position: absolute; inset: 0; filter: brightness(.34) saturate(.35); }
+.tube .on { position: relative; }
+.tube.t-pan { height: 1.7em; margin-top: -.5em; }
+.tube.t-cafe { height: 1.5em; margin-inline: -.1em -.12em; }
+.tube.t-suenos { height: 1.3em; margin-left: -.06em; }
+.tube .halo { position: absolute; inset: 10% -6%; border-radius: 50%; pointer-events: none; background: radial-gradient(closest-side, var(--c), transparent); opacity: .35; }
+.t-pan { --c: rgba(255, 217, 59, .45); }
+.t-cafe { --c: rgba(69, 211, 191, .4); }
+.t-suenos { --c: rgba(255, 61, 158, .42); }
+.tube:hover .halo, .tube.buzz .halo { opacity: .7; }
+.motion .pt { opacity: 0; transform: translateY(-.25em); }
+.motion .tube .on, .motion .tube .halo { opacity: 0; }
+.motion.go .pt { opacity: 1; transform: none; transition: opacity .45s ease, transform .6s var(--boing); transition-delay: calc(80ms + var(--k) * 70ms); }
+.motion.go .tube .on { animation: ignite .9s steps(1) both; animation-delay: var(--at); }
+.motion.go .tube .halo { opacity: .35; transition: opacity .6s ease; transition-delay: calc(var(--at) + .55s); }
+.motion.go .spill { opacity: 1; transition: opacity 1.6s ease 1.9s; }
+@keyframes ignite { 0% { opacity: 0; } 10% { opacity: 1; } 16% { opacity: .1; } 26% { opacity: .9; } 31% { opacity: .2; } 44%, 100% { opacity: 1; } }
+.tube.buzz .on { animation: buzz .5s steps(1) !important; }
+@keyframes buzz { 0% { opacity: 1; } 20% { opacity: .25; } 35% { opacity: 1; } 55% { opacity: .5; } 70%, 100% { opacity: 1; } }
+.hint { display: none; align-items: center; gap: 8px; width: max-content; margin-top: 12px; padding: 8px 13px; border-radius: 99px; background: rgba(255, 255, 255, .08); color: #e9e0d8; font: 500 12.5px/1 var(--mono); letter-spacing: .03em; }
+.motion .hint { display: inline-flex; }
+.hint i { width: 8px; height: 8px; border-radius: 50%; background: var(--amarillo); box-shadow: 0 0 8px var(--amarillo); }
+.hint .fine { display: none; }
+@media (hover: hover) and (pointer: fine) { .hint .fine { display: inline; } .hint .touch { display: none; } }
+.motion .hint { opacity: 0; }
+.motion.go .hint { opacity: 1; transition: opacity .6s ease 2.7s; }
+.hint.gone { opacity: 0 !important; transition: opacity .5s !important; }
+
+/* their red plaque, letters pop up like toast */
+.hero-mid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 12px; align-items: center; margin-top: 18px; }
+.plaque { position: relative; justify-self: start; display: inline-flex; flex-direction: column; align-items: flex-start; padding: 12px 18px 10px 16px; border-radius: 18px 18px 26px 26px / 18px 18px 30px 30px; background: var(--coral); box-shadow: inset 0 0 0 3px #fff, inset 0 0 0 5px var(--coral), 0 18px 30px -18px rgba(0, 0, 0, .8); }
+.plaque h1 { font: 800 clamp(30px, 9vw, 74px)/1 var(--disp); letter-spacing: -.045em; color: var(--amarillo); text-shadow: .03em .04em 0 #a8302b; display: flex; overflow: hidden; padding-bottom: .04em; }
+.plaque h1 .lt { display: inline-block; }
+.plaque .sub { display: flex; align-items: center; gap: 8px; margin-top: 2px; font: 700 13px/1 var(--sans); letter-spacing: .02em; color: #fff; }
+.plaque .ears { position: absolute; right: -6px; top: -26px; width: 40px; height: 64px; color: #fff; }
+.motion .plaque { transform: scale(.86); opacity: 0; }
+.motion.go .plaque { transform: none; opacity: 1; transition: opacity .4s ease 1.2s, transform .7s var(--boing) 1.2s; }
+.motion .plaque h1 .lt { transform: translateY(110%); }
+.motion.go .plaque h1 .lt { transform: none; transition: transform .55s var(--boing); transition-delay: calc(1.35s + var(--l) * 45ms); }
+.motion.go .plaque.toast h1 .lt { animation: toast .7s var(--boing); animation-delay: calc(var(--l) * 35ms); }
+@keyframes toast { 0% { transform: none; } 30% { transform: translateY(-38%); } 60% { transform: translateY(6%); } 100% { transform: none; } }
+.ears svg { width: 100%; height: 100%; overflow: visible; }
+
+/* tilted photo card with its glass panel */
+.pcard { position: relative; justify-self: end; width: 100%; max-width: 230px; transform: rotate(4deg); }
+.pcard .ph { overflow: hidden; border-radius: 14px; border: 5px solid var(--cal); box-shadow: 0 30px 40px -24px rgba(0, 0, 0, .9); aspect-ratio: 4 / 5; background: #3a3330; }
+.pcard .ph img { width: 100%; height: 100%; object-fit: cover; }
+.panel { position: absolute; left: -26px; bottom: -18px; width: 158px; padding: 10px 12px; border-radius: 14px; color: var(--tinta); background: rgba(255, 250, 241, .84); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); box-shadow: 0 18px 30px -18px rgba(0, 0, 0, .8), inset 0 0 0 1px rgba(255, 255, 255, .7); transform: rotate(-6deg); font-size: 12.5px; line-height: 1.3; }
+.panel .stl { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; font: 500 12px/1.2 var(--mono); letter-spacing: .04em; text-transform: uppercase; }
+.panel .stl i { width: 8px; height: 8px; border-radius: 50%; background: #d23b30; }
+.panel .stl.open i { background: #12a08b; box-shadow: 0 0 0 3px rgba(18, 160, 139, .2); }
+.panel .stl span { flex-basis: 100%; font: 500 12px/1.25 var(--sans); text-transform: none; letter-spacing: 0; color: var(--tinta-2); }
+.panel .rt { display: flex; align-items: baseline; gap: 5px; margin-top: 7px; }
+.panel .rt b { font: 800 24px/1 var(--disp); letter-spacing: -.03em; }
+.panel .rt span { font-size: 11.5px; color: var(--tinta-2); }
+.panel address { display: none; font-style: normal; margin-top: 7px; padding-top: 7px; border-top: 1px solid rgba(28, 24, 23, .12); color: var(--tinta-2); }
+.motion .pcard { opacity: 0; transform: translate(40px, -30px) rotate(16deg); }
+.motion.go .pcard { opacity: 1; transform: rotate(4deg); transition: opacity .5s ease 1.55s, transform 1.1s var(--boing) 1.55s; }
+.motion .panel { opacity: 0; transform: translateY(14px) rotate(-6deg); }
+.motion.go .panel { opacity: 1; transform: rotate(-6deg); transition: opacity .5s ease 2.05s, transform .8s var(--boing) 2.05s; }
+.typed { margin-top: 24px; font: 700 clamp(22px, 6vw, 34px)/1.1 var(--disp); letter-spacing: -.025em; color: #efe6de; }
+.typed-w { color: var(--amarillo); text-shadow: 0 0 14px rgba(255, 217, 59, .45); }
+.typed-w::after { content: ""; display: inline-block; width: 3px; height: .85em; margin-left: 3px; background: currentColor; vertical-align: -.08em; animation: blink 1s steps(1) infinite; }
+.idle .typed-w::after, .hero.off .typed-w::after { animation: none; }
+@keyframes blink { 50% { opacity: 0; } }
+.lead { margin-top: 10px; max-width: 32em; color: #d9cfc7; font-size: 16.5px; }
+.ctas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.ctas .btn { flex: 1 1 auto; }
+.motion .typed, .motion .lead, .motion .ctas { opacity: 0; transform: translateY(14px); }
+.motion.go .typed { opacity: 1; transform: none; transition: .8s var(--ease) 1.8s; }
+.motion.go .lead { opacity: 1; transform: none; transition: .8s var(--ease) 1.95s; }
+.motion.go .ctas { opacity: 1; transform: none; transition: .8s var(--ease) 2.1s; }
+.spark { position: absolute; z-index: 5; left: 0; top: 0; pointer-events: none; }
+.spark.cr { width: 8px; height: 7px; border-radius: 45% 55% 40% 60%; background: #e3a653; box-shadow: inset -1px -1px 0 rgba(120, 60, 10, .45); }
+.spark.st { width: 3px; height: 26px; margin-left: -1.5px; border-radius: 3px; background: linear-gradient(rgba(180, 255, 245, 0), rgba(180, 255, 245, .8), rgba(180, 255, 245, 0)); }
+.spark.sp { width: 12px; height: 12px; margin: -6px 0 0 -6px; background: var(--magenta); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); filter: drop-shadow(0 0 4px var(--magenta)); }
+@media (min-width: 900px) {
+	.hero { min-height: 100svh; display: flex; align-items: center; padding-bottom: 56px; }
+	.hero .g { align-items: center; row-gap: 0; }
+	.hero-sign { grid-column: 1 / span 8; }
+	.hero-side { grid-column: 9 / span 4; grid-row: 1 / span 2; justify-self: center; width: 100%; max-width: 330px; }
+	.hero-copy { grid-column: 1 / span 7; }
+	.hero-mid { display: block; margin-top: 30px; }
+	.pcard { max-width: 330px; }
+	.panel { width: 210px; left: -46px; bottom: -26px; padding: 14px 16px; font-size: 13.5px; }
+	.plaque { margin-bottom: 26px; }
+	.plaque h1 { font-size: clamp(40px, 4.2vw, 62px); }
+	.panel .rt b { font-size: 30px; }
+	.panel address { display: block; }
+	.sign { font-size: clamp(50px, 5.8vw, 86px); }
+	.ctas .btn { flex: 0 0 auto; }
+}
+
+/* ---------- 1 · en El Porís (their red, their wheat) ---------- */
+.ch-casa { background: var(--coral); color: #fff; padding-bottom: 0; }
+.ch-casa h2 { color: #fff; }
+.ch-casa h2 em { font-style: normal; color: var(--amarillo); }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 30px; }
+.stat { padding: 16px 16px 14px; border-radius: 18px; background: rgba(0, 0, 0, .14); }
+.stat b { display: flex; align-items: baseline; gap: 4px; font: 800 clamp(40px, 11vw, 62px)/1 var(--disp); letter-spacing: -.04em; color: var(--amarillo); }
+.stat b small { font-size: .45em; letter-spacing: 0; }
+.stat > span { display: block; margin-top: 6px; font: 500 12.5px/1.3 var(--mono); letter-spacing: .05em; text-transform: uppercase; color: #ffe7e2; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.chip { display: inline-flex; align-items: center; gap: 10px; min-height: 50px; padding: 6px 16px 6px 7px; border-radius: 99px; border: 0; background: var(--cal); color: var(--tinta); font: 700 15px/1.1 var(--sans); cursor: pointer; box-shadow: 0 10px 20px -14px rgba(0, 0, 0, .6); -webkit-tap-highlight-color: transparent; }
+.chip svg { width: 38px; height: 38px; flex: none; overflow: visible; }
+.motion [data-rv] .chip { transform: scale(0) rotate(-12deg); }
+.motion [data-rv].in .chip { transform: none; transition: transform .6s var(--boing); transition-delay: calc(.7s + var(--i) * 110ms); }
+.chip .tail { transform-origin: 30px 24px; }
+.chip.wag .tail { animation: wag .18s ease-in-out 6 alternate; }
+@keyframes wag { from { transform: rotate(-24deg); } to { transform: rotate(24deg); } }
+.chip.wag .bal { animation: bob .5s ease-in-out 2 alternate; }
+@keyframes bob { to { transform: translateY(-5px) rotate(6deg); } }
+.chip.wag .steam1 { animation: rise .8s ease-out 2; }
+@keyframes rise { from { transform: translateY(2px); opacity: .2; } to { transform: translateY(-5px); opacity: 1; } }
+.chip.wag .ph-s { animation: wag .15s ease-in-out 4 alternate; transform-origin: 28px 30px; }
+/* the wheat field from their logo: every ear is a damped pendulum, and the hand (or finger) is the wind */
+.field { position: relative; height: 170px; margin-top: 34px; display: flex; align-items: flex-end; justify-content: space-between; padding: 0 4px; touch-action: pan-y; cursor: grab; }
+.ear { flex: none; width: 26px; height: var(--h, 140px); color: #fff; transform-origin: 50% 100%; opacity: var(--o, 1); }
+.ear svg { width: 100%; height: 100%; overflow: visible; }
+.motion .field .ear { transform: scaleY(0); }
+.motion .field.in .ear { transform: rotate(var(--r0, 0deg)); transition: transform 1.2s var(--boing); transition-delay: calc(.3s + var(--i) * 40ms); }
+.motion .field.in .ear.moving { transition: none; }
+.field-note { position: absolute; left: 50%; top: 4px; transform: translateX(-50%); padding: 7px 12px; border-radius: 99px; background: rgba(0, 0, 0, .18); font: 500 12.5px/1 var(--mono); white-space: nowrap; pointer-events: none; }
+@media (min-width: 900px) {
+	.casa-a { grid-column: 1 / span 7; }
+	.casa-b { grid-column: 8 / span 5; align-self: end; }
+	.stats { grid-template-columns: 1fr 1fr; margin-top: 0; }
+	.field { height: 200px; }
+}
+
+/* ---------- 2 · la mesa (their black tables with the orange wheat print) ---------- */
+.table-bg { background-color: #191615; background-image:
+	url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Cg fill='none' stroke='%23f08a3c' stroke-width='1.6' stroke-linecap='round' opacity='.22'%3E%3Cpath d='M20 200C70 150 120 120 200 100'/%3E%3Cpath d='M60 168q8-14 22-12M86 150q8-14 22-12M112 134q8-14 22-12M138 120q8-14 22-12M74 162q4 14-6 24M100 146q4 14-6 24M126 130q4 14-6 24M152 117q4 14-6 24'/%3E%3C/g%3E%3C/svg%3E"),
+	radial-gradient(120% 70% at 30% 0%, #2a2523, #191615 70%); background-size: 240px 240px, auto; }
+.ch-mesa { color: var(--cal); }
+.ch-mesa .kick { color: var(--trigo); }
+.ch-mesa .txt { color: #ddd2ca; }
+.mesa-top { align-items: center; row-gap: 26px; }
+.plato-w { position: relative; justify-self: center; width: min(86vw, 460px); aspect-ratio: 1; touch-action: none; cursor: grab; }
+.plato-w:active { cursor: grabbing; }
+.plato-w::before { content: ""; position: absolute; inset: 6%; border-radius: 50%; box-shadow: 0 40px 60px -20px rgba(0, 0, 0, .9); }
+.plato { position: relative; width: 100%; height: 100%; border-radius: 50%; will-change: transform; }
+.plato img { width: 100%; height: 100%; border-radius: 50%; -webkit-user-drag: none; user-select: none; pointer-events: none; }
+.plato-n { margin-top: 10px; font: 500 12.5px/1.3 var(--mono); color: #d7c9be; text-align: center; }
+.spin-hint { position: absolute; left: 50%; bottom: -6px; transform: translateX(-50%); padding: 7px 13px; border-radius: 99px; background: var(--trigo); color: var(--tinta); font: 500 12.5px/1 var(--mono); white-space: nowrap; pointer-events: none; }
+.motion .plato-w { transform: translateY(60px) scale(.85) rotate(-40deg); opacity: 0; }
+.motion .plato-w.in { transform: none; opacity: 1; transition: opacity .6s ease .2s, transform 1.4s var(--ease) .2s; }
+.dishes { display: flex; gap: 14px; margin-top: 40px; padding: 4px 16px 18px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.dishes::-webkit-scrollbar { display: none; }
+.dish { flex: 0 0 70%; scroll-snap-align: center; }
+.dish button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 16px; overflow: hidden; box-shadow: 0 24px 34px -24px rgba(0, 0, 0, .9); transform: rotate(var(--rot, 0deg)); transition: transform .5s var(--ease); }
+.dish button:hover { transform: rotate(0) translateY(-6px); }
+.dish img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.dish h3 { margin-top: 12px; font: 700 19px/1.2 var(--disp); letter-spacing: -.02em; }
+.motion .dishes .dish { opacity: 0; transform: translateX(60px) rotate(8deg); }
+.motion .dishes.in .dish { opacity: 1; transform: none; transition: opacity .6s ease, transform 1s var(--boing); transition-delay: calc(.4s + var(--i) * 90ms); }
+.dish-dots { display: flex; justify-content: center; gap: 8px; }
+.dish-dots i { width: 8px; height: 8px; border-radius: 99px; background: rgba(255, 255, 255, .25); transition: .3s; }
+.dish-dots i.on { width: 26px; background: var(--trigo); }
+@media (min-width: 900px) {
+	.mesa-a { grid-column: 1 / span 5; }
+	.mesa-b { grid-column: 6 / span 7; }
+	.dishes { width: min(100% - 96px, 1240px); margin: 56px auto 0; padding: 0; overflow: visible; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+	.dish:nth-child(4n+2) { margin-top: 60px; } .dish:nth-child(4n+4) { margin-top: 30px; }
+	.dish-dots { display: none; }
+}
+
+/* ---------- 3 · Truffi Chicken (mustard) ---------- */
+.ch-truffi { background: var(--amarillo); color: var(--tinta); }
+.truffi-g { row-gap: 28px; align-items: center; }
+.stack-w { position: relative; justify-self: center; width: min(84vw, 360px); }
+.stack { position: relative; height: 300px; cursor: pointer; }
+.lay { position: absolute; left: 50%; bottom: var(--b); width: var(--w, 84%); height: var(--h); transform: translateX(-50%); border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.lay.l-pan-b { --w: 80%; border-radius: 12px 12px 46px 46px / 12px 12px 26px 26px; background: linear-gradient(180deg, #f3c77a, #d68a35 60%, #a9601f); box-shadow: inset 0 3px 0 rgba(255, 255, 255, .35); }
+.lay.l-pollo { --w: 88%; border-radius: 22px 30px 18px 26px / 18px 20px 14px 16px; background: repeating-linear-gradient(104deg, rgba(255, 246, 225, .85) 0 5px, transparent 5px 9px, rgba(196, 150, 90, .35) 9px 11px, transparent 11px 15px), linear-gradient(180deg, #f6deae, #dcb57a); }
+.lay.l-cebolla { --w: 82%; border-radius: 999px; background: radial-gradient(ellipse 12% 70% at 15% 50%, transparent 55%, #8e2f7c 58% 74%, transparent 77%), radial-gradient(ellipse 12% 70% at 42% 50%, transparent 55%, #a8408f 58% 74%, transparent 77%), radial-gradient(ellipse 12% 70% at 70% 50%, transparent 55%, #8e2f7c 58% 74%, transparent 77%), radial-gradient(ellipse 10% 70% at 90% 50%, transparent 55%, #a8408f 58% 74%, transparent 77%); }
+.lay.l-trufa { --w: 88%; border-radius: 999px; background: linear-gradient(180deg, #4b3427, #2e1f17); }
+.lay.l-trufa::after { content: ""; position: absolute; left: 14%; right: 18%; top: 70%; height: 14px; background: radial-gradient(circle at 10% 0, #2e1f17 0 6px, transparent 7px), radial-gradient(circle at 46% 0, #2e1f17 0 5px, transparent 6px), radial-gradient(circle at 88% 0, #2e1f17 0 7px, transparent 8px); }
+.lay.l-bacon { --w: 84%; border-radius: 30% 36% 40% 32% / 70% 60% 70% 60%; background: linear-gradient(180deg, #a23b23, #6d2312); box-shadow: inset 0 2px 0 rgba(255, 160, 120, .4); }
+.lay.l-pepinillo { --w: 82%; background: radial-gradient(ellipse 50% 50% at 50% 50%, #b4d67c 0 38%, #7fae45 40% 62%, #44691d 64% 82%, transparent 85%) 0 0 / 20% 100% repeat-x; }
+.lay.l-frita { --w: 86%; background: radial-gradient(ellipse 34% 30% at 30% 40%, #f4c25a 0 60%, transparent 66%) 0 0 / 9% 100% repeat-x, radial-gradient(ellipse 30% 34% at 70% 65%, #c9791a 0 60%, transparent 66%) 3px 0 / 7% 100% repeat-x, radial-gradient(ellipse 26% 26% at 50% 30%, #e09a2c 0 60%, transparent 66%) 6px 0 / 11% 100% repeat-x; }
+.lay.l-pan-t { --w: 82%; border-radius: 50% 50% 12px 12px / 92% 92% 12px 12px; background: radial-gradient(40% 30% at 34% 28%, rgba(255, 255, 255, .55), transparent 70%), linear-gradient(180deg, #e7a24c, #c97a2c 70%, #b4681f); box-shadow: inset 0 -4px 0 rgba(120, 60, 10, .25); }
+.motion .stack-w .lay { transform: translate(-50%, -420px); opacity: 0; }
+.motion .stack-w.in .lay { transform: translate(-50%, 0); opacity: 1; transition: transform .75s var(--boing), opacity .2s ease; transition-delay: calc(.4s + var(--i) * 230ms); }
+.stack.re .lay { transition-delay: calc(var(--i) * 120ms) !important; }
+.stack.apart .lay { transform: translate(-50%, calc(-460px + var(--i) * 10px)) rotate(calc((var(--i) - 3) * 6deg)) !important; opacity: 0 !important; transition: transform .5s ease-in, opacity .35s ease .15s !important; transition-delay: calc((7 - var(--i)) * 50ms) !important; }
+.lay.wob { animation: wob .5s ease; }
+@keyframes wob { 30% { transform: translate(-46%, -6px) rotate(-3deg); } 60% { transform: translate(-53%, 2px) rotate(2deg); } }
+.plate-sh { position: absolute; left: 6%; right: 6%; bottom: -10px; height: 26px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0, 0, 0, .25), transparent); }
+.ingr { counter-reset: n; display: grid; gap: 2px; margin-top: 22px; }
+.ingr li { display: flex; align-items: center; gap: 12px; padding: 8px 10px; border-radius: 12px; font: 600 17px/1.25 var(--sans); transition: background .3s; }
+.ingr li::before { counter-increment: n; content: counter(n); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; flex: none; background: var(--tinta); color: var(--amarillo); font: 500 13px/1 var(--mono); }
+.ingr li.hl { background: rgba(28, 24, 23, .1); }
+.motion .ingr li { opacity: 0; transform: translateX(-14px); }
+.motion .ingr.in li { opacity: 1; transform: none; transition: opacity .4s ease, transform .5s var(--boing); transition-delay: calc(.55s + var(--i) * 230ms); }
+.truffi-acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.polaroid { position: relative; display: block; width: 100%; max-width: 420px; padding: 10px 10px 44px; border: 0; background: #fff; box-shadow: 0 24px 44px -26px rgba(0, 0, 0, .6); transform: rotate(var(--rot, 2deg)); cursor: zoom-in; }
+.polaroid img { width: 100%; }
+.polaroid .cap { position: absolute; left: 14px; right: 14px; bottom: 13px; font: 500 12.5px/1.3 var(--mono); color: var(--tinta-2); text-align: left; }
+@media (min-width: 900px) {
+	.tr-a { grid-column: 1 / span 4; grid-row: 1; }
+	.tr-d { grid-column: 1 / span 4; grid-row: 2; align-self: start; }
+	.tr-b { grid-column: 5 / span 4; grid-row: 1 / span 2; }
+	.tr-c { grid-column: 9 / span 4; grid-row: 1 / span 2; }
+	.stack { height: 340px; }
+}
+
+/* ---------- 4 · ¿team matcha? ---------- */
+.ch-matcha { background: radial-gradient(90% 60% at 85% 100%, rgba(247, 179, 43, .55), transparent 70%), linear-gradient(170deg, #c5d99f, var(--matcha) 60%, #93b265); color: var(--matcha-3); }
+.ch-matcha h2 { color: #20300f; }
+.matcha-g { row-gap: 30px; align-items: center; }
+.vaso-w { position: relative; justify-self: center; width: 230px; height: 400px; cursor: pointer; -webkit-tap-highlight-color: transparent; border: 0; padding: 0; background: none; }
+.jug { position: absolute; left: 118px; top: 0; width: 84px; height: 70px; transform-origin: 14px 60px; transform: rotate(0); opacity: 0; }
+.jug svg { width: 100%; height: 100%; overflow: visible; }
+.stream { position: absolute; left: 117px; top: 58px; width: 7px; height: 150px; border-radius: 4px; background: linear-gradient(180deg, #8fb05c, #a9c47f); transform-origin: 50% 0; transform: scaleY(0); }
+.vaso { position: absolute; left: 25px; bottom: 0; width: 180px; height: 290px; clip-path: polygon(0 0, 100% 0, 90% 100%, 10% 100%); background: rgba(255, 255, 255, .18); }
+.vaso::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255, 255, 255, .4) 0 6%, transparent 14% 80%, rgba(255, 255, 255, .25) 90%); pointer-events: none; }
+.liq { position: absolute; left: 0; right: 0; bottom: 0; transform-origin: 50% 100%; }
+.l-mango { height: 30%; background: radial-gradient(circle at 20% 30%, #ffd36a 0 6%, transparent 7%), radial-gradient(circle at 70% 60%, #ffd36a 0 5%, transparent 6%), linear-gradient(180deg, #fbbd3a, #f2a019); }
+.l-leche { bottom: 30%; height: 38%; background: linear-gradient(180deg, #f3f0dd 0%, #fbf8ec 100%); }
+.l-matcha { bottom: 60%; height: 34%; background: linear-gradient(180deg, #7f9f45, #94b25a 55%, rgba(206, 222, 170, .9) 80%, rgba(243, 240, 221, 0)); }
+.cloud { position: absolute; left: 10%; right: 10%; bottom: 52%; height: 24%; border-radius: 50%; background: radial-gradient(closest-side, rgba(169, 196, 127, .85), rgba(169, 196, 127, 0)); opacity: 0; }
+.ice { position: absolute; width: 44px; height: 40px; border-radius: 9px; background: linear-gradient(135deg, rgba(255, 255, 255, .75), rgba(255, 255, 255, .25)); box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .8); }
+.ice.i0 { left: 22px; bottom: 214px; rotate: -12deg; }
+.ice.i1 { left: 70px; bottom: 224px; rotate: 9deg; }
+.ice.i2 { left: 114px; bottom: 210px; rotate: -4deg; }
+.ice.i3 { left: 50px; bottom: 178px; rotate: 18deg; }
+.straw { position: absolute; left: 140px; bottom: 60px; width: 10px; height: 330px; border-radius: 6px; background: linear-gradient(90deg, #2f8fd0, #63b6ee 50%, #2f8fd0); transform-origin: 50% 100%; transform: rotate(12deg); }
+.motion .vaso-w .l-mango, .motion .vaso-w .l-leche, .motion .vaso-w .l-matcha { transform: scaleY(0); }
+.motion .vaso-w .ice { opacity: 0; translate: 0 -220px; }
+.motion .vaso-w .straw { translate: 0 -380px; }
+.motion .vaso-w.in .l-mango { transform: none; transition: transform .9s var(--ease) .3s; }
+.motion .vaso-w.in .l-leche { transform: none; transition: transform 1s var(--ease) 1s; }
+.motion .vaso-w.in .ice { opacity: 1; translate: 0 0; transition: translate .7s var(--boing), opacity .2s; transition-delay: calc(1.7s + var(--i) * 120ms); }
+.motion .vaso-w.in .jug { animation: pour 2.2s var(--ease) 2.3s both; }
+.motion .vaso-w.in .stream { animation: stream 2.2s ease 2.3s both; }
+.motion .vaso-w.in .l-matcha { transform: none; transition: transform 1.4s var(--ease) 2.8s; }
+.motion .vaso-w.in .cloud { animation: cloud 2.6s ease 2.9s both; }
+.motion .vaso-w.in .straw { translate: 0 0; transition: translate .8s var(--boing) 4.4s; }
+@keyframes pour { 0% { transform: translateY(-20px) rotate(0); opacity: 0; } 10% { transform: rotate(0); opacity: 1; } 22%, 75% { transform: rotate(-52deg); opacity: 1; } 90% { transform: rotate(0); opacity: 1; } 100% { transform: translateY(-20px); opacity: 0; } }
+@keyframes stream { 0%, 18% { transform: scaleY(0); transform-origin: 50% 0; } 30%, 72% { transform: scaleY(1); transform-origin: 50% 0; } 73% { transform-origin: 50% 100%; } 100% { transform: scaleY(0); transform-origin: 50% 100%; } }
+@keyframes cloud { 0% { opacity: 0; transform: translateY(-30px) scale(.6); } 40% { opacity: 1; } 100% { opacity: .55; transform: translateY(16px) scale(1.2); } }
+.vaso-w.stir .straw { animation: stir 1.6s ease-in-out; }
+.vaso-w.stir .liq { animation: slosh 1.6s ease-in-out; }
+.vaso-w.stir .cloud { animation: mix 2.4s ease both; }
+.vaso-w.stir .ice { animation: bobice .8s ease-in-out 2 alternate; }
+@keyframes stir { 0%, 100% { transform: rotate(12deg); } 20% { transform: rotate(-8deg) translateX(-30px); } 45% { transform: rotate(16deg) translateX(10px); } 70% { transform: rotate(-4deg) translateX(-18px); } }
+@keyframes slosh { 25% { transform: skewY(-3deg); } 55% { transform: skewY(2.4deg); } 80% { transform: skewY(-1deg); } }
+@keyframes mix { 0% { opacity: .55; transform: none; } 40% { opacity: 1; transform: scale(1.6, 2.4) translateY(10px); } 100% { opacity: .55; transform: none; } }
+@keyframes bobice { to { translate: 0 -10px; } }
+.layers { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.layers > span { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px 8px 8px; border-radius: 99px; background: rgba(255, 255, 255, .45); font: 700 15px/1 var(--sans); color: #20300f; }
+.layers i { width: 20px; height: 20px; border-radius: 50%; }
+.stir-n { margin-top: 14px; font: 500 13px/1.3 var(--mono); color: #2c4114; }
+.matcha-ph { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.matcha-ph .polaroid { --rot: -3deg; }
+.matcha-ph .polaroid + .polaroid { --rot: 3deg; margin-top: 36px; }
+@media (min-width: 900px) {
+	.mt-a { grid-column: 1 / span 5; }
+	.mt-b { grid-column: 6 / span 3; }
+	.mt-c { grid-column: 9 / span 4; }
+}
+
+/* ---------- 5 · la pizarra ---------- */
+.ch-pizarra { background: #151817; color: var(--tiza); }
+.ch-pizarra .kick { color: #cfd7d2; }
+.ch-pizarra .txt { color: #c4ccc7; }
+.piz-g { row-gap: 30px; align-items: start; }
+.board { position: relative; padding: 26px 22px 30px; border: 12px solid #5b3a24; border-radius: 6px; background: radial-gradient(80% 60% at 30% 20%, #2f3533, var(--pizarra) 70%); box-shadow: 0 30px 50px -30px rgba(0, 0, 0, .9), inset 0 0 40px rgba(0, 0, 0, .5); color: var(--tiza); text-shadow: 0 0 1px rgba(255, 255, 255, .55); }
+.board::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .18; background: repeating-linear-gradient(-28deg, rgba(255, 255, 255, .25) 0 1px, transparent 1px 9px); }
+.b-name { position: relative; font: 300 clamp(40px, 11vw, 60px)/1 var(--disp); letter-spacing: -.02em; font-style: italic; text-align: center; }
+.b-sub { margin-top: 6px; text-align: center; font: 600 13px/1 var(--sans); letter-spacing: .18em; }
+.beans { position: absolute; inset: 14px 12px auto; height: 70px; pointer-events: none; color: rgba(243, 241, 234, .7); }
+.beans svg { width: 100%; height: 100%; }
+.b-lines { position: relative; display: grid; gap: 10px; margin-top: 26px; }
+.b-line { position: relative; display: block; width: 100%; min-height: 50px; padding: 6px 4px; border: 0; background: none; color: inherit; text-align: left; font: 600 clamp(22px, 6.2vw, 30px)/1.1 var(--disp); letter-spacing: .01em; text-transform: uppercase; cursor: pointer; -webkit-tap-highlight-color: transparent; text-shadow: inherit; }
+.b-line small { display: block; margin-top: 4px; font: italic 500 17px/1.2 var(--sans); text-transform: none; letter-spacing: 0; color: #dfe6e1; }
+.b-line .novedad { display: inline-block; margin-bottom: 6px; padding: 3px 10px; border: 2px solid currentColor; transform: rotate(-6deg); font: 700 13px/1 var(--sans); letter-spacing: .14em; }
+.b-line .price { display: inline-flex; align-items: baseline; gap: 6px; margin-left: 8px; font: 700 clamp(30px, 8vw, 42px)/1 var(--disp); color: #fff; }
+.b-line .price small { display: inline; font: 500 14px/1 var(--sans); }
+.arrow { display: inline-block; width: 70px; height: 30px; vertical-align: middle; margin-left: 6px; }
+.arrow path { fill: none; stroke: var(--tiza); stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 120; stroke-dashoffset: 0; }
+.ring { position: absolute; inset: -6px -8px; pointer-events: none; overflow: visible; }
+.ring path { fill: none; stroke: var(--amarillo); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 900; stroke-dashoffset: 900; opacity: .95; }
+.b-line.circled .ring path { stroke-dashoffset: 0; transition: stroke-dashoffset .8s ease; }
+.take { display: flex; justify-content: space-between; align-items: center; margin-top: 18px; padding-top: 14px; border-top: 2px dashed rgba(243, 241, 234, .4); font: 700 18px/1.2 var(--sans); letter-spacing: .2em; }
+.take svg { width: 54px; height: 40px; color: var(--tiza); }
+.motion .board .wr { clip-path: inset(0 100% 0 0); }
+.motion .board.in .wr { clip-path: inset(-20% -10% -20% -2%); transition: clip-path .9s cubic-bezier(.5, .1, .4, 1); transition-delay: calc(.4s + var(--i) * 380ms); }
+.motion .board .arrow path { stroke-dashoffset: 120; }
+.motion .board.in .arrow path { stroke-dashoffset: 0; transition: stroke-dashoffset .8s ease 1.4s; }
+.motion .board .price { transform: scale(0) rotate(-20deg); }
+.motion .board.in .price { transform: none; transition: transform .6s var(--boing) 2s; }
+.dust { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: rgba(243, 241, 234, .8); pointer-events: none; }
+.board.sug { border-color: #3a3a3a; border-width: 8px; border-radius: 14px; }
+.sug-t { font: italic 300 clamp(30px, 8vw, 40px)/1 var(--disp); }
+.bunting { display: flex; gap: 4px; margin: 14px 0 4px; height: 24px; }
+.bunting i { flex: 1; clip-path: polygon(0 0, 100% 0, 50% 100%); background: rgba(243, 241, 234, .75); }
+.bunting i:nth-child(3n+2) { background: var(--coral-l); }
+.bunting i:nth-child(3n) { background: var(--amarillo); }
+.piz-note { margin-top: 18px; display: inline-block; padding: 10px 14px; border-radius: 14px; background: rgba(255, 255, 255, .06); font: 500 13px/1.4 var(--mono); color: #cfd7d2; }
+.piz-note b { color: var(--amarillo); font-weight: 500; }
+.added { position: fixed; z-index: 65; left: 50%; bottom: 90px; transform: translate(-50%, 30px); padding: 11px 16px; border-radius: 99px; background: var(--amarillo); color: var(--tinta); font: 700 14.5px/1.2 var(--sans); box-shadow: 0 16px 30px -14px rgba(0, 0, 0, .7); opacity: 0; pointer-events: none; transition: .35s var(--ease); white-space: nowrap; }
+.added.on { opacity: 1; transform: translate(-50%, 0); }
+@media (min-width: 900px) {
+	.pz-a { grid-column: 1 / span 4; }
+	.pz-a h2, .tr-a h2, .lc-a h2 { font-size: clamp(48px, 5.2vw, 80px); }
+	.sug-t { font-size: clamp(26px, 2.4vw, 36px); }
+	.pz-b { grid-column: 5 / span 5; }
+	.pz-c { grid-column: 10 / span 3; }
+}
+
+/* ---------- 6 · el local (the glass room: sky, sand, wind turbines) ---------- */
+.ch-local { background: linear-gradient(180deg, var(--cielo) 0%, #e6f2f6 46%, var(--arena) 46.2%, #f6eedf 100%); color: var(--tinta); }
+.turbines { position: relative; display: flex; align-items: flex-end; justify-content: space-around; height: 150px; margin-top: 26px; padding: 0 10px; pointer-events: none; }
+.turbines::before { content: ""; position: absolute; left: -16px; right: -16px; bottom: 0; height: 64px; background: #b9a68c; clip-path: polygon(0 100%, 0 70%, 14% 52%, 30% 30%, 44% 8%, 52% 0, 62% 14%, 78% 40%, 92% 56%, 100% 64%, 100% 100%); opacity: .55; }
+.tb { position: relative; z-index: 1; width: 4px; height: var(--h); background: linear-gradient(90deg, #fff, #dfe8ec); border-radius: 2px; }
+.tb .rotor { position: absolute; left: 50%; top: 0; width: var(--r); height: var(--r); margin: calc(var(--r) / -2) 0 0 calc(var(--r) / -2); color: #fff; filter: drop-shadow(0 1px 1px rgba(60, 80, 90, .35)); }
+.tb .rotor svg { width: 100%; height: 100%; overflow: visible; }
+.local-g { row-gap: 26px; align-items: start; }
+.ph-pins { position: relative; margin: 0; }
+.ph-pins img { width: 100%; border-radius: 10px; }
+.ph-pins .frame { box-shadow: 0 34px 60px -34px rgba(28, 24, 23, .7); border-radius: 10px; }
+.pin { position: absolute; left: var(--x); top: var(--y); width: 36px; height: 36px; margin: -18px 0 0 -18px; padding: 0; border: 0; border-radius: 50%; background: var(--amarillo); color: var(--tinta); font: 500 14px/1 var(--mono); cursor: pointer; box-shadow: 0 6px 16px -6px rgba(0, 0, 0, .6); display: grid; place-items: center; }
+.pin::before { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--amarillo); opacity: 0; }
+.motion .in .pin::before { animation: ping 2.4s ease-out calc(1.2s + var(--i) * .25s) 2; }
+@keyframes ping { 0% { transform: scale(.6); opacity: .9; } 100% { transform: scale(1.7); opacity: 0; } }
+.pin i { font-style: normal; }
+.pin .tag { position: absolute; left: 50%; bottom: calc(100% + 10px); transform: translate(-50%, 6px); white-space: nowrap; padding: 8px 12px; border-radius: 10px; background: var(--tinta); color: var(--cal); font: 600 14px/1.2 var(--sans); opacity: 0; pointer-events: none; transition: .3s var(--ease); }
+.pin[aria-pressed="true"] { background: var(--tinta); color: var(--amarillo); }
+.pin[aria-pressed="true"] .tag { opacity: 1; transform: translate(-50%, 0); }
+.pin.r .tag { left: auto; right: -6px; transform: translate(0, 6px); }
+.pin.r[aria-pressed="true"] .tag { transform: none; }
+.pin.l .tag { left: -6px; transform: translate(0, 6px); }
+.pin.l[aria-pressed="true"] .tag { transform: none; }
+.motion .ph-pins .pin { transform: scale(0); }
+.motion .ph-pins.in .pin { transform: none; transition: transform .6s var(--boing) calc(.6s + var(--i) * .12s); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.legend button { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 14px 0 6px; border-radius: 99px; border: 0; cursor: pointer; font: 600 15px/1 var(--sans); background: rgba(28, 24, 23, .08); }
+.legend i { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font: 500 13px/1 var(--mono); font-style: normal; background: var(--amarillo); color: var(--tinta); }
+.legend button[aria-pressed="true"] { background: var(--tinta); color: var(--cal); }
+.sun { position: absolute; inset: 0; pointer-events: none; border-radius: 10px; background: linear-gradient(100deg, transparent 30%, rgba(255, 240, 200, .38) 44%, transparent 58%); background-size: 260% 100%; background-position: 100% 0; }
+.motion .ph-pins.in .sun { animation: sun 3.2s ease-in-out .8s 1 both; }
+@keyframes sun { to { background-position: -60% 0; } }
+.local-ph2 .polaroid { --rot: -2deg; max-width: 560px; margin-left: auto; }
+.addr-chip { display: inline-flex; align-items: center; gap: 10px; margin-top: 20px; padding: 12px 16px; border-radius: 16px; background: #fff; box-shadow: 0 10px 24px -16px rgba(0, 0, 0, .5); font: 600 16px/1.3 var(--sans); }
+.addr-chip svg { width: 22px; height: 22px; color: var(--coral); flex: none; }
+.wind-n { margin-top: 12px; font: 500 13px/1.3 var(--mono); color: var(--tinta-2); }
+@media (min-width: 900px) {
+	.lc-a { grid-column: 1 / span 5; grid-row: 1 / span 2; }
+	.lc-b { grid-column: 6 / span 7; }
+	.lc-c { grid-column: 6 / span 7; }
+}
+
+/* ---------- 7 · opiniones (plum, the quote lights up word by word) ---------- */
+.ch-ops { background: radial-gradient(90% 70% at 10% 0%, var(--ciruela-2), var(--ciruela) 70%); color: var(--cal); }
+.ch-ops .kick { color: #ff9ccc; }
+.score { display: flex; align-items: flex-end; gap: 18px; flex-wrap: wrap; }
+.score .big { font: 800 clamp(100px, 28vw, 190px)/.8 var(--disp); letter-spacing: -.05em; color: var(--amarillo); text-shadow: 0 0 30px rgba(255, 217, 59, .35); }
+.score .stars { display: flex; gap: 6px; color: var(--amarillo); }
+.score .stars svg { width: 30px; height: 30px; }
+.motion .score .stars svg { transform: scale(0) rotate(-120deg); }
+.motion .score.in .stars svg { transform: none; transition: transform .7s var(--boing); transition-delay: calc(.6s + var(--i) * 110ms); }
+.score .cnt { margin-top: 6px; font: 500 14px/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: #ffc3df; }
+.half { position: relative; display: inline-block; width: 30px; height: 30px; }
+.half svg { position: absolute; inset: 0; }
+.half .h-bg { color: rgba(255, 255, 255, .22); }
+.half .h-fg { clip-path: inset(0 50% 0 0); }
+.bigq { margin: 34px 0 0; font: 800 clamp(36px, 9.4vw, 80px)/1.02 var(--disp); letter-spacing: -.035em; }
+.bigq .wd { display: inline-block; }
+.bigq .hl { color: var(--magenta); text-shadow: 0 0 18px rgba(255, 61, 158, .55); }
+.motion .bigq .wd { opacity: 0; }
+.motion .bigq.in .wd { animation: tube .9s steps(1) both; animation-delay: calc(.3s + var(--w) * 90ms); }
+.bigq-by { margin-top: 14px; font: 500 13px/1.4 var(--mono); letter-spacing: .05em; color: #ffc3df; }
+.revs { display: grid; gap: 14px; margin-top: 40px; }
+.rev { margin: 0; padding: 20px; border-radius: 18px; background: rgba(255, 255, 255, .06); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .1); }
+.rev .stars { display: flex; gap: 3px; color: var(--amarillo); }
+.rev .stars svg { width: 16px; height: 16px; }
+.rev p { margin-top: 10px; font-size: 18.5px; line-height: 1.45; white-space: pre-line; }
+.rev footer { display: flex; justify-content: space-between; gap: 10px; margin-top: 12px; font: 500 13px/1.3 var(--mono); color: #f2bcd5; }
+.rev footer b { color: var(--cal); font-weight: 500; }
+.motion .revs .rev { opacity: 0; transform: translateY(30px) rotate(-1.5deg); }
+.motion .revs.in .rev { opacity: 1; transform: none; transition: opacity .7s ease, transform .9s var(--boing); transition-delay: calc(.2s + var(--i) * 140ms); }
+.tr-note { margin-top: 14px; font: 500 12.5px/1.4 var(--mono); color: #f2bcd5; }
+.tr-note[hidden] { display: none; }
+@media (min-width: 900px) {
+	.op-a { grid-column: 1 / span 4; align-self: end; }
+	.op-b { grid-column: 5 / span 8; }
+	.bigq { margin-top: 0; }
+	.revs { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ---------- 8 · el pedido: the working action (crumb paper, a toaster prints the ticket) ---------- */
+.ch-pedido { background: var(--miga); color: var(--tinta); }
+.ch-pedido .kick { color: #8a4f1c; }
+.ped-g { row-gap: 34px; align-items: start; margin-top: 26px; }
+.mode { display: inline-flex; padding: 4px; border-radius: 99px; background: #fff; box-shadow: inset 0 0 0 1px var(--miga-2); }
+.mode button { min-height: 46px; padding: 0 18px; border: 0; border-radius: 99px; background: none; font: 700 15.5px/1 var(--sans); cursor: pointer; }
+.mode button[aria-pressed="true"] { background: var(--tinta); color: var(--amarillo); }
+.q { margin: 26px 0 0; padding: 0; border: 0; }
+.q legend, .q .flab { display: block; margin-bottom: 10px; font: 700 16px/1.3 var(--sans); }
+.q legend span, .q .flab span { font-weight: 400; color: var(--tinta-2); }
+.cat { margin-top: 18px; }
+.cat h3 { font: 700 13px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: #8a4f1c; margin-bottom: 6px; }
+.item { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; padding: 10px 0; border-top: 1px dashed rgba(185, 114, 47, .35); }
+.item .nm { font: 700 17px/1.25 var(--sans); }
+.item .nm small { display: block; font: 400 14px/1.3 var(--sans); color: var(--tinta-2); }
+.item .pr { font: 500 13px/1 var(--mono); color: #8a4f1c; white-space: nowrap; }
+.step { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border-radius: 99px; background: #fff; box-shadow: inset 0 0 0 1px var(--miga-2); }
+.step button { width: 40px; height: 40px; border: 0; border-radius: 50%; background: none; font: 700 20px/1 var(--sans); cursor: pointer; }
+.step button.pl { background: var(--amarillo); }
+.step button:disabled { opacity: .3; cursor: default; }
+.step output { min-width: 22px; text-align: center; font: 500 15px/1 var(--mono); }
+.item.has .nm { color: #000; }
+.opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.opt { min-height: 46px; padding: 6px 14px; border-radius: 14px; border: 0; background: #fff; box-shadow: inset 0 0 0 1px var(--miga-2); cursor: pointer; font: 600 15px/1.15 var(--sans); text-align: left; transition: background .2s, color .2s; }
+.opt small { display: block; font: 500 12px/1.2 var(--mono); color: var(--tinta-2); }
+.opt[aria-pressed="true"] { background: var(--tinta); color: var(--amarillo); box-shadow: none; }
+.opt[aria-pressed="true"] small { color: #e8dccd; }
+.opt:disabled { opacity: .35; cursor: default; }
+.people { display: inline-flex; align-items: center; gap: 12px; }
+.people .step output { min-width: 36px; font-size: 18px; }
+.inp { width: 100%; min-height: 50px; padding: 12px 15px; border-radius: 14px; border: 0; background: #fff; box-shadow: inset 0 0 0 1px var(--miga-2); font: 400 17px/1.3 var(--sans); color: var(--tinta); }
+.inp:focus { outline: 3px solid var(--corteza); outline-offset: 1px; }
+[data-only="mesa"], [data-only="llevar"] { }
+.ch-pedido[data-mode="llevar"] [data-only="mesa"], .ch-pedido[data-mode="mesa"] [data-only="llevar"] { display: none; }
+/* the toaster + ticket */
+.tost-w { position: relative; padding-top: 30px; }
+.ticket-w { position: relative; z-index: 1; margin: 0 26px; perspective: 900px; }
+.ticket { position: relative; padding: 18px 18px 26px; background: #fffdf8; color: #2a2522; font: 500 13.5px/1.45 var(--mono); box-shadow: 0 10px 30px -18px rgba(0, 0, 0, .5); transform: rotateX(var(--tx, 0deg)) rotateY(var(--ty, 0deg)); transition: transform .5s var(--ease); -webkit-mask: linear-gradient(#000 calc(100% - 10px), transparent 0), conic-gradient(from 135deg at 50% calc(100% - 10px), #000 90deg, transparent 0) 0 100% / 16px 10px repeat-x; mask: linear-gradient(#000 calc(100% - 10px), transparent 0), conic-gradient(from 135deg at 50% calc(100% - 10px), #000 90deg, transparent 0) 0 100% / 16px 10px repeat-x; }
+.ticket.pop { animation: tpop .9s var(--boing); }
+@keyframes tpop { 0% { translate: 0 0; } 35% { translate: 0 -46px; } 70% { translate: 0 6px; } 100% { translate: 0 0; } }
+.tk-h { text-align: center; border-bottom: 1px dashed #b9aca2; padding-bottom: 10px; }
+.tk-h b { display: block; font: 800 24px/1 var(--disp); letter-spacing: -.04em; color: var(--coral); }
+.tk-h span { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+.tk-mode { margin-top: 10px; text-align: center; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; }
+.tk-lines { margin: 10px 0 0; padding: 8px 0; border-top: 1px dashed #b9aca2; border-bottom: 1px dashed #b9aca2; min-height: 44px; }
+.tk-lines li { display: flex; justify-content: space-between; gap: 10px; animation: print .35s ease; }
+.tk-lines li span:last-child { white-space: nowrap; }
+@keyframes print { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+.tk-lines li.dim { color: #7a6e67; animation: none; }
+.tk-rows { margin: 8px 0 0; }
+.tk-rows div { display: flex; justify-content: space-between; gap: 10px; }
+.tk-rows dt { color: #7a6e67; }
+.tk-rows dd { margin: 0; text-align: right; font-weight: 500; overflow-wrap: anywhere; }
+.tk-rows dd.dim { color: #7a6e67; }
+.tk-tot { margin-top: 8px; padding-top: 8px; border-top: 1px dashed #b9aca2; display: flex; justify-content: space-between; font-weight: 500; }
+.tk-tot.dim span:last-child { color: #6f645e; font-size: 12.5px; text-align: right; max-width: 60%; }
+.stamp { position: absolute; left: 6px; top: 8px; padding: 5px 10px; border: 3px solid var(--wa); border-radius: 8px; color: var(--wa); font: 800 17px/1 var(--disp); background: rgba(255, 253, 248, .85); letter-spacing: .02em; opacity: 0; transform: scale(1.8) rotate(-30deg); pointer-events: none; }
+.stamp.on { opacity: .9; transform: rotate(-12deg); transition: opacity .25s, transform .5s var(--boing); }
+.toaster { position: relative; z-index: 2; margin-top: -10px; height: 96px; border-radius: 26px 26px 18px 18px; background: linear-gradient(180deg, #f7f4f0, #c9c3bd 60%, #a7a09a); box-shadow: inset 0 3px 0 #fff, 0 24px 30px -18px rgba(0, 0, 0, .55); }
+.toaster::before { content: ""; position: absolute; left: 22px; right: 22px; top: 8px; height: 12px; border-radius: 8px; background: #3a3431; box-shadow: inset 0 3px 4px rgba(0, 0, 0, .7); }
+.toaster .lever { position: absolute; right: -14px; top: 30px; width: 22px; height: 12px; border-radius: 4px; background: var(--coral); transition: transform .3s var(--boing); }
+.toaster.down .lever { transform: translateY(30px); }
+.toaster .dial { position: absolute; left: 22px; bottom: 18px; width: 26px; height: 26px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #fff, #bdb6b0); box-shadow: 0 2px 4px rgba(0, 0, 0, .3); }
+.toaster .brand-t { position: absolute; left: 0; right: 0; bottom: 24px; text-align: center; font: 800 18px/1 var(--disp); letter-spacing: -.03em; color: var(--coral); }
+.tj-msg { margin-top: 18px; padding: 12px 14px; border-radius: 12px; background: #fff; font-size: 14.5px; line-height: 1.45; color: var(--tinta-2); max-height: 9.5em; overflow: auto; }
+.send { margin-top: 14px; width: 100%; min-height: 58px; font-size: 17px; }
+.privacy { margin-top: 12px; font: 500 12.5px/1.5 var(--mono); color: var(--tinta-2); }
+.fly { position: fixed; z-index: 66; left: 0; top: 0; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: var(--amarillo); box-shadow: 0 0 0 3px var(--tinta); pointer-events: none; }
+.bag { position: sticky; z-index: 5; bottom: 14px; display: none; justify-content: center; margin-top: 18px; pointer-events: none; }
+.bag a { pointer-events: auto; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 18px; border-radius: 99px; background: var(--tinta); color: var(--amarillo); font: 700 15px/1 var(--sans); text-decoration: none; box-shadow: 0 14px 30px -12px rgba(0, 0, 0, .6); }
+.bag b { display: grid; place-items: center; min-width: 26px; height: 26px; border-radius: 99px; background: var(--amarillo); color: var(--tinta); font: 500 14px/1 var(--mono); }
+.bag.on { display: flex; }
+@media (min-width: 900px) {
+	.pd-a { grid-column: 1 / span 7; }
+	.pd-b { grid-column: 8 / span 5; position: sticky; top: calc(var(--bar) + 20px); }
+	.bag.on { display: none; }
+}
+
+/* ---------- 9 · horario (their table again, a neon clock) ---------- */
+.ch-hora { color: var(--cal); }
+.ch-hora .kick { color: var(--trigo); }
+.hora-g { row-gap: 36px; margin-top: 10px; }
+.clock { font: 800 clamp(90px, 26vw, 170px)/.85 var(--disp); letter-spacing: -.05em; font-variant-numeric: tabular-nums; color: var(--amarillo); text-shadow: 0 0 24px rgba(255, 217, 59, .45), 0 0 2px #fff; }
+.clock .cl-c { animation: blink 2s steps(1) infinite; }
+.idle .clock .cl-c, .ch.off .clock .cl-c { animation: none; }
+.clock-st { margin-top: 12px; font: 500 15px/1.4 var(--mono); letter-spacing: .03em; }
+.clock-st b { display: inline-block; margin-right: 8px; padding: 4px 10px; border-radius: 99px; background: #d23b30; color: #fff; font-weight: 500; }
+.clock-st.open b { background: #12a08b; }
+.week { display: grid; gap: 10px; margin-top: 30px; }
+.week li { display: grid; grid-template-columns: 3em 1fr 6.6em; align-items: center; gap: 12px; font: 500 15px/1 var(--mono); }
+.week .dname { color: #d7c9be; }
+.week .hrs { text-align: right; }
+.week .track { position: relative; height: 14px; border-radius: 99px; background: rgba(255, 255, 255, .08); }
+.week .track i { position: absolute; top: 0; bottom: 0; left: calc(var(--a) * 100%); width: calc(var(--w) * 100%); border-radius: 99px; background: linear-gradient(90deg, var(--trigo), var(--amarillo)); transform-origin: 0 50%; }
+.motion .week .track i { transform: scaleX(0); }
+.motion .week.in .track i { transform: none; transition: transform 1.1s var(--ease); transition-delay: calc(.3s + var(--i) * 90ms); }
+.week li.shut .hrs { color: #a99d94; }
+.week li.today .dname, .week li.today .hrs { color: #fff; font-weight: 500; }
+.week li.today .track { box-shadow: 0 0 0 2px rgba(255, 217, 59, .55); }
+.week .now { position: absolute; top: -6px; bottom: -6px; left: calc(var(--now) * 100%); width: 3px; margin-left: -1.5px; border-radius: 3px; background: var(--magenta); box-shadow: 0 0 8px var(--magenta); }
+.week .now::after { content: attr(data-l); position: absolute; bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%); font: 500 10.5px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--magenta); }
+.wk-scale { display: grid; grid-template-columns: 3em 1fr 6.6em; gap: 12px; margin-top: 6px; font: 500 12px/1 var(--mono); color: #a99d94; }
+.wk-scale span:nth-child(2) { display: flex; justify-content: space-between; }
+.wk-scale i { font-style: normal; }
+.where { padding: 22px; border-radius: 22px; background: rgba(255, 255, 255, .05); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .1); }
+.where address { font-style: normal; font-size: 18.5px; line-height: 1.5; }
+.where address b { display: block; margin-bottom: 6px; font: 800 28px/1.05 var(--disp); letter-spacing: -.03em; color: var(--amarillo); }
+.where .btns { display: grid; gap: 10px; margin-top: 18px; }
+.mapbox { margin-top: 14px; border-radius: 14px; overflow: hidden; background: rgba(255, 255, 255, .05); }
+.mapbox iframe { display: block; width: 100%; height: 300px; border: 0; }
+.map-load { width: 100%; min-height: 52px; border: 0; background: none; color: var(--amarillo); font: 700 15px/1 var(--sans); cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+.map-note { padding: 0 14px 12px; font: 500 12px/1.4 var(--mono); color: #a99d94; text-align: center; }
+.hours-plain { font: 700 clamp(24px, 5vw, 36px)/1.2 var(--disp); letter-spacing: -.02em; }
+@media (min-width: 900px) {
+	.hr-a { grid-column: 1 / span 7; }
+	.hr-b { grid-column: 8 / span 5; }
+	.where .btns { grid-template-columns: 1fr 1fr; }
+	.where .btns .btn:first-child { grid-column: 1 / -1; }
+}
+
+/* ---------- footer ---------- */
+.foot { background: #141110; color: #d8cec6; padding: 48px 0 40px; font-size: 15px; }
+.foot .g { row-gap: 22px; }
+.foot .fb { display: inline-flex; align-items: center; gap: 12px; font: 800 30px/1 var(--disp); letter-spacing: -.04em; color: var(--amarillo); }
+.foot .fb i { display: grid; place-items: center; width: 46px; height: 34px; border-radius: 10px; background: var(--coral); box-shadow: inset 0 0 0 2px #fff; }
+.foot .fb i svg { width: 30px; height: 22px; }
+.foot .slog { margin-top: 10px; color: #b7aca4; font-size: 15px; }
+.foot address { font-style: normal; line-height: 1.6; }
+.foot a { color: var(--cal); }
+.foot .credit { font: 500 12.5px/1.5 var(--mono); color: #9b8f87; }
+.foot .credit a { color: #d8cec6; }
+@media (min-width: 900px) { .ft-a { grid-column: 1 / span 5; } .ft-b { grid-column: 6 / span 4; } .ft-c { grid-column: 10 / span 3; align-self: end; } }
+
+/* ---------- floating WhatsApp ---------- */
+.fab { position: fixed; z-index: 35; right: 16px; bottom: 16px; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; background: var(--wa); color: #fff; box-shadow: 0 14px 30px -12px rgba(0, 0, 0, .5); transform: scale(0); transition: transform .5s var(--boing); }
+.fab svg { width: 28px; height: 28px; }
+.fab.on { transform: none; }
+html:not(.js) .fab { transform: none; }
+
+/* ---------- lightbox ---------- */
+.lb { position: fixed; z-index: 80; inset: 0; display: none; place-items: center; padding: 16px; background: rgba(20, 17, 16, .94); }
+.lb.open { display: grid; }
+.lb img { max-height: 82svh; width: auto; border-radius: 8px; }
+.lb p { margin-top: 12px; color: #fff; font: 500 14px/1.4 var(--mono); text-align: center; }
+.lb-x { position: absolute; right: 12px; top: 12px; width: 48px; height: 48px; border-radius: 50%; border: 0; background: #fff; color: var(--tinta); font: 600 24px/1 var(--sans); cursor: pointer; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+html:not(.js) .js-only { display: none !important; }
+.nojs-only { display: none; }
+html:not(.js) .nojs-only { display: block; }
+html:not(.js) .topbar { background: rgba(31, 28, 27, .94); }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+	<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+	<symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
+	<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+	<symbol id="i-tel" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+	<symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></symbol>
+	<symbol id="i-ear" viewBox="0 0 26 160"><path d="M13 160V40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><g fill="currentColor"><ellipse cx="13" cy="8" rx="3.4" ry="7"/><ellipse cx="8.6" cy="20" rx="3.4" ry="7" transform="rotate(-24 8.6 20)"/><ellipse cx="17.4" cy="20" rx="3.4" ry="7" transform="rotate(24 17.4 20)"/><ellipse cx="8.6" cy="33" rx="3.4" ry="7" transform="rotate(-24 8.6 33)"/><ellipse cx="17.4" cy="33" rx="3.4" ry="7" transform="rotate(24 17.4 33)"/><ellipse cx="8.6" cy="46" rx="3.4" ry="7" transform="rotate(-24 8.6 46)"/><ellipse cx="17.4" cy="46" rx="3.4" ry="7" transform="rotate(24 17.4 46)"/><ellipse cx="9" cy="59" rx="3.2" ry="6.4" transform="rotate(-24 9 59)"/><ellipse cx="17" cy="59" rx="3.2" ry="6.4" transform="rotate(24 17 59)"/></g><path d="M13 1V-14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></symbol>
+	<symbol id="i-c" viewBox="0 0 22 16"><path d="M15 3.4C12.5 1.6 5 1.8 5 8s6.4 7.2 10 4.8" fill="none" stroke="#ffd93b" stroke-width="3" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="topbar" id="topbar">
+	<a class="brand" href="#inicio" aria-label="Crispypan, inicio" data-en-label="Crispypan, top"><i aria-hidden="true"><svg><use href="#i-c"/></svg></i><span>Crispypan</span></a>
+	<span class="st js-only" data-st><i></i><b data-st-w>…</b></span>
+	<span class="tb-sp"></span>
+	<div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+	<a class="btn btn-main tb-cta" href="#pedido" data-en="Order">Pedir</a>
+	<i class="tb-prog" aria-hidden="true"></i>
+</div>
+<div class="glow" id="glow" aria-hidden="true"></div>
+
+<main>
+<header class="hero" id="inicio">
+	<div class="spill" aria-hidden="true"></div>
+	<div class="g">
+		<div class="hero-sign">
+			<p class="sign" lang="es"><span class="sr">Donde el pan cruje y el café enciende tus sueños</span>
+				<span class="ln l1" aria-hidden="true"><span class="pt" style="--k:0">Donde el</span><button type="button" class="tube t-pan" style="--at:.75s" tabindex="-1" data-tube="pan"><i class="halo"></i><img class="off" src="assets/img/n-pan.webp" width="374" height="235" alt=""><img class="on" src="assets/img/n-pan.webp" width="374" height="235" alt="" fetchpriority="high"></button><span class="pt" style="--k:1">cruje</span></span>
+				<span class="ln l2" aria-hidden="true"><span class="pt" style="--k:2">y el</span><button type="button" class="tube t-cafe" style="--at:1.25s" tabindex="-1" data-tube="cafe"><i class="halo"></i><img class="off" src="assets/img/n-cafe.webp" width="405" height="230" alt=""><img class="on" src="assets/img/n-cafe.webp" width="405" height="230" alt=""></button><span class="pt" style="--k:3">enciende</span></span>
+				<span class="ln l3" aria-hidden="true"><span class="pt" style="--k:4">tus</span><button type="button" class="tube t-suenos" style="--at:1.75s" tabindex="-1" data-tube="suenos"><i class="halo"></i><img class="off" src="assets/img/n-suenos.webp" width="565" height="190" alt=""><img class="on" src="assets/img/n-suenos.webp" width="565" height="190" alt=""></button></span>
+			</p>
+			<p class="hint" aria-hidden="true"><i></i><span class="fine" data-en="Hover and click the neon">Pasa el ratón por el neón y haz clic</span><span class="touch" data-en="Tap the neon words">Toca las palabras de neón</span></p>
+		</div>
+		<div class="hero-side">
+			<div class="hero-mid">
+				<div class="plaque" id="plaque">
+					<h1 aria-label="Crispypan Coffee &amp; Brunch"><span class="lt" style="--l:0" aria-hidden="true">C</span><span class="lt" style="--l:1" aria-hidden="true">r</span><span class="lt" style="--l:2" aria-hidden="true">i</span><span class="lt" style="--l:3" aria-hidden="true">s</span><span class="lt" style="--l:4" aria-hidden="true">p</span><span class="lt" style="--l:5" aria-hidden="true">y</span><span class="lt" style="--l:6" aria-hidden="true">p</span><span class="lt" style="--l:7" aria-hidden="true">a</span><span class="lt" style="--l:8" aria-hidden="true">n</span></h1>
+					<p class="sub" aria-hidden="true">coffee &amp; brunch</p>
+					<span class="ears" aria-hidden="true"><svg viewBox="0 0 40 64"><use href="#i-ear" x="2" y="4" width="14" height="60" transform="rotate(-14 9 60)"/><use href="#i-ear" x="18" y="0" width="14" height="62" transform="rotate(12 25 60)"/></svg></span>
+				</div>
+				<figure class="pcard" style="margin:0">
+					<div class="ph"><img src="assets/img/tosta-560.webp" srcset="assets/img/tosta-560.webp 560w, assets/img/tosta-900.webp 900w" sizes="(min-width: 900px) 330px, 40vw" width="560" height="700" decoding="async" alt="Tostada de pan artesanal con aguacate, huevo, rúcula y granada" data-en-alt="Artisan bread toast with avocado, egg, rocket and pomegranate"></div>
+					<aside class="panel" aria-label="Estado y valoración" data-en-label="Status and rating">
+						<p class="stl js-only" data-card-st><i></i>…</p>
+						<div class="rt"><b>4,5</b><span>★ · <span data-en="68 reviews">68 reseñas</span></span></div>
+						<address>C. C. El Faro<br>El Porís de Abona</address>
+					</aside>
+				</figure>
+			</div>
+		</div>
+		<div class="hero-copy">
+			<p class="typed" data-words="[[&quot;tostadas&quot;, &quot;toast&quot;], [&quot;pancakes&quot;, &quot;pancakes&quot;], [&quot;bowls&quot;, &quot;bowls&quot;], [&quot;matcha con mango&quot;, &quot;mango matcha&quot;], [&quot;brunch&quot;, &quot;brunch&quot;]]"><span data-en="Craving">Hoy apetece:</span> <span class="typed-w" data-en="toast">tostadas</span></p>
+			<p class="lead" data-en="Coffee, breakfast and brunch at the El Faro shopping centre in El Porís. Wednesday to Sunday, 9:00 to 17:00.">Café, desayunos y brunch en el Centro Comercial El Faro, en El Porís. De miércoles a domingo, de 9:00 a 17:00.</p>
+			<div class="ctas">
+				<a class="btn btn-main" href="#pedido"><span data-en="Order or book">Haz tu pedido</span></a>
+				<a class="btn btn-line" href="https://maps.google.com/?cid=14526671634264675793"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span data-en="Directions">Cómo llegar</span></a>
+			</div>
+		</div>
+	</div>
+</header>
+
+<section class="ch ch-casa" id="poris" data-rv aria-labelledby="t-casa">
+	<div class="g">
+		<div class="casa-a">
+			<p class="kick up" data-en="El Porís de Abona">El Porís de Abona</p>
+			<h2 id="t-casa" class="pop-t" data-en="&lt;span style=&quot;--k:0&quot;&gt;Brunch with&lt;/span&gt; &lt;span style=&quot;--k:1&quot;&gt;the &lt;em&gt;sea&lt;/em&gt; behind&lt;/span&gt;"><span style="--k:0">Brunch con</span> <span style="--k:1">el <em>mar</em> de fondo</span></h2>
+			<p class="txt up" style="--d:1" data-en="Coffee, breakfast and brunch. Bowls, pancakes, toast and more. We are waiting for you in El Porís, Wednesday to Sunday.">Café, desayunos y brunch. Bowls, pancakes, tostadas y más. Te esperamos en El Porís, de miércoles a domingo.</p>
+			<ul class="chips"><li><button type="button" class="chip" style="--i:0"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#ffd93b"/><path class="steam1" d="M17 9c-2 2 2 3 0 5M23 9c-2 2 2 3 0 5" fill="none" stroke="#b9722f" stroke-width="1.8" stroke-linecap="round"/><path d="M12 16h16l-2 16H14z" fill="#fffaf1"/><path d="M13 21h14l-.8 6H13.8z" fill="#e2504a"/><rect x="11" y="14" width="18" height="3" rx="1.5" fill="#1c1817"/></svg><span data-en="Takeaway">Para llevar</span></button></li><li><button type="button" class="chip" style="--i:1"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#45d3bf"/><path class="tail" d="M30 24c4-1 5-5 4-8" fill="none" stroke="#b9722f" stroke-width="3" stroke-linecap="round"/><ellipse cx="22" cy="27" rx="9" ry="6" fill="#d68a35"/><circle cx="14" cy="19" r="7" fill="#f0b445"/><path d="M9 14c-3 2-3 7 0 8z" fill="#8a4f1c"/><circle cx="12" cy="18" r="1.3" fill="#1c1817"/><circle cx="8.6" cy="21" r="1.6" fill="#1c1817"/></svg><span data-en="Dogs welcome">Se admiten perros</span></button></li><li><button type="button" class="chip" style="--i:2"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#ff3d9e"/><g class="bal"><ellipse cx="20" cy="15" rx="7" ry="8.4" fill="#ffd93b"/><path d="M18.6 23h2.8l-1.4 2z" fill="#ffd93b"/><ellipse cx="17.6" cy="12" rx="2" ry="3" fill="#fff" opacity=".6"/></g><path d="M20 25c-2 4 2 6 0 10" fill="none" stroke="#fffaf1" stroke-width="1.4" stroke-linecap="round"/></svg><span data-en="Good with children">Bien para ir con niños</span></button></li><li><button type="button" class="chip" style="--i:3"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#1c1817"/><rect x="8" y="13" width="20" height="14" rx="2.5" fill="#e2504a"/><rect x="8" y="16" width="20" height="3" fill="#a8302b"/><rect x="11" y="22" width="6" height="2" rx="1" fill="#ffd93b"/><g class="ph-s"><rect x="23" y="11" width="10" height="18" rx="2.5" fill="#fffaf1"/><rect x="25" y="14" width="6" height="10" rx="1" fill="#45d3bf"/></g></svg><span data-en="Card and phone pay">Tarjeta y móvil</span></button></li></ul>
+		</div>
+		<div class="casa-b">
+			<div class="stats">
+				<div class="stat up" style="--d:1"><b><span class="odo" data-v="4,5">4,5</span><small>★</small></b><span data-en="on Google">en Google</span></div>
+				<div class="stat up" style="--d:2"><b><span class="odo" data-v="68">68</span></b><span data-en="reviews">reseñas</span></div>
+				<div class="stat up" style="--d:3"><b><span class="odo" data-v="5">5</span></b><span data-en="days a week">días a la semana</span></div>
+				<div class="stat up" style="--d:4"><b><span class="odo" data-v="9">9</span><small>–</small><span class="odo" data-v="17">17</span><small>h</small></b><span data-en="kitchen to your table">de puertas abiertas</span></div>
+			</div>
+		</div>
+	</div>
+	<div class="field" id="field" data-rv aria-hidden="true"><span class="ear" style="--i:0;--h:137px;--r0:6.3deg;--o:0.73"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:1;--h:102px;--r0:-6.0deg;--o:0.79"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:2;--h:142px;--r0:1.2deg;--o:0.96"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:3;--h:123px;--r0:-6.5deg;--o:0.75"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:4;--h:104px;--r0:-3.6deg;--o:0.80"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:5;--h:103px;--r0:4.6deg;--o:0.61"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:6;--h:124px;--r0:1.8deg;--o:0.81"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:7;--h:103px;--r0:1.1deg;--o:0.73"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:8;--h:124px;--r0:-6.3deg;--o:0.94"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:9;--h:133px;--r0:-1.1deg;--o:0.79"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:10;--h:135px;--r0:0.8deg;--o:0.86"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:11;--h:109px;--r0:1.1deg;--o:0.84"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:12;--h:143px;--r0:-5.6deg;--o:0.87"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:13;--h:168px;--r0:-6.2deg;--o:0.64"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:14;--h:164px;--r0:-1.0deg;--o:0.69"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:15;--h:154px;--r0:-1.9deg;--o:0.66"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:16;--h:119px;--r0:2.8deg;--o:0.66"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:17;--h:134px;--r0:0.4deg;--o:0.94"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:18;--h:153px;--r0:-3.0deg;--o:0.99"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:19;--h:111px;--r0:0.2deg;--o:0.62"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:20;--h:139px;--r0:-4.9deg;--o:0.77"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:21;--h:101px;--r0:6.5deg;--o:0.58"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:22;--h:167px;--r0:1.0deg;--o:0.94"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:23;--h:136px;--r0:-2.2deg;--o:0.71"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:24;--h:159px;--r0:1.1deg;--o:0.76"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:25;--h:107px;--r0:6.2deg;--o:0.76"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:26;--h:104px;--r0:-6.2deg;--o:0.87"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="ear" style="--i:27;--h:153px;--r0:-3.0deg;--o:0.72"><svg viewBox="0 0 26 160" preserveAspectRatio="none"><use href="#i-ear"/></svg></span><span class="field-note js-only"><span class="fine-only" data-en="Run your hand over the wheat">Pasa la mano por las espigas</span></span></div>
+</section>
+
+<section class="ch ch-mesa table-bg" id="mesa" data-rv aria-labelledby="t-mesa">
+	<div class="g mesa-top">
+		<div class="mesa-a">
+			<p class="kick up" data-en="To the table">A la mesa</p>
+			<h2 id="t-mesa" class="neon-t" data-en="What comes&lt;br&gt;to the table">Lo que llega<br>a la mesa</h2>
+			<p class="txt up" style="--d:1" data-en="Artisan bread toast, pancakes, fruit, cakes, coffee. Spin the plate with your finger.">Tostadas de pan artesanal, pancakes, fruta, tartas, café. Gira el plato con el dedo.</p>
+		</div>
+		<div class="mesa-b">
+			<div class="plato-w" id="plato" data-rv role="img" aria-label="Plato de tostada de aguacate y huevo visto desde arriba; se puede girar" data-en-label="A plate of avocado and egg toast seen from above; you can spin it">
+				<div class="plato"><img src="assets/img/plato-360.webp" srcset="assets/img/plato-360.webp 360w, assets/img/plato-720.webp 720w" sizes="(min-width: 900px) 460px, 86vw" width="360" height="360" loading="lazy" decoding="async" alt="" draggable="false"></div>
+				<span class="spin-hint js-only" data-en="Spin it ↻">Gíralo ↻</span>
+			</div>
+			<p class="plato-n js-only" aria-live="polite"><span data-en="Turns">Vueltas</span>: <b id="vueltas">0</b></p>
+		</div>
+	</div>
+	<ul class="dishes" id="dishes" data-rv><li class="dish" style="--i:0;--rot:-2deg"><button type="button" data-zoom="assets/img/tplato-800.webp" data-cap="Tostada de aguacate y huevo" data-cap-en="Avocado and egg toast"><img src="assets/img/tplato-480.webp" srcset="assets/img/tplato-480.webp 480w, assets/img/tplato-800.webp 800w" sizes="(min-width: 900px) 280px, 70vw" width="480" height="512" loading="lazy" decoding="async" alt="Tostada de pan de semillas con aguacate, huevo y lima en un plato blanco" data-en-alt="Seeded toast with avocado, egg and lime on a white plate"></button><h3 data-en="Avocado and egg toast">Tostada de aguacate y huevo</h3></li><li class="dish" style="--i:1;--rot:2deg"><button type="button" data-zoom="assets/img/huevo-800.webp" data-cap="Tostada con huevo y balsámico" data-cap-en="Toast with egg and balsamic"><img src="assets/img/huevo-480.webp" srcset="assets/img/huevo-480.webp 480w, assets/img/huevo-800.webp 800w" sizes="(min-width: 900px) 280px, 70vw" width="480" height="512" loading="lazy" decoding="async" alt="Tostada con un huevo frito en el centro, rúcula y reducción de balsámico" data-en-alt="Toast with a fried egg in the middle, rocket and balsamic reduction"></button><h3 data-en="Toast with egg and balsamic">Tostada con huevo y balsámico</h3></li><li class="dish" style="--i:2;--rot:2deg"><button type="button" data-zoom="assets/img/pancakes-800.webp" data-cap="Pancakes con fruta" data-cap-en="Pancakes with fruit"><img src="assets/img/pancakes-480.webp" srcset="assets/img/pancakes-480.webp 480w, assets/img/pancakes-800.webp 800w" sizes="(min-width: 900px) 280px, 70vw" width="480" height="666" loading="lazy" decoding="async" alt="Tres pancakes con plátano, fresa y kiwi en un plato rojo" data-en-alt="Three pancakes with banana, strawberry and kiwi on a red plate"></button><h3 data-en="Pancakes with fruit">Pancakes con fruta</h3></li><li class="dish" style="--i:3;--rot:-2deg"><button type="button" data-zoom="assets/img/salmon-800.webp" data-cap="Tosta de salmón y pepino" data-cap-en="Salmon and cucumber toast"><img src="assets/img/salmon-480.webp" srcset="assets/img/salmon-480.webp 480w, assets/img/salmon-800.webp 800w" sizes="(min-width: 900px) 280px, 70vw" width="480" height="409" loading="lazy" decoding="async" alt="Tosta con salmón, pepino en cintas y rabanito" data-en-alt="Toast with salmon, ribbons of cucumber and radish"></button><h3 data-en="Salmon and cucumber toast">Tosta de salmón y pepino</h3></li><li class="dish" style="--i:4;--rot:-1.5deg"><button type="button" data-zoom="assets/img/frutas-800.webp" data-cap="Tabla de fruta con chocolate" data-cap-en="Fruit board with chocolate"><img src="assets/img/frutas-480.webp" srcset="assets/img/frutas-480.webp 480w, assets/img/frutas-800.webp 800w" sizes="(min-width: 900px) 280px, 70vw" width="480" height="512" loading="lazy" decoding="async" alt="Tabla de madera con sandía, naranja, uvas y frutos rojos y un cuenco de chocolate" data-en-alt="Wooden board with watermelon, orange, grapes, berries and a bowl of chocolate"></button><h3 data-en="Fruit board with chocolate">Tabla de fruta con chocolate</h3></li><li class="dish" style="--i:5;--rot:2deg"><button type="button" data-zoom="assets/img/pistacho-800.webp" data-cap="Tarta de pistacho" data-cap-en="Pistachio cake"><img src="assets/img/pistacho-480.webp" srcset="assets/img/pistacho-480.webp 480w, assets/img/pistacho-800.webp 800w" sizes="(min-width: 900px) 280px, 70vw" width="480" height="473" loading="lazy" decoding="async" alt="Porción de tarta verde de pistacho con base de chocolate y azúcar glas" data-en-alt="A slice of green pistachio cake on a chocolate base with icing sugar"></button><h3 data-en="Pistachio cake">Tarta de pistacho</h3></li><li class="dish" style="--i:6;--rot:1.5deg"><button type="button" data-zoom="assets/img/latte-800.webp" data-cap="Latte con canela" data-cap-en="Latte with cinnamon"><img src="assets/img/latte-480.webp" srcset="assets/img/latte-480.webp 480w, assets/img/latte-800.webp 800w" sizes="(min-width: 900px) 280px, 70vw" width="480" height="512" loading="lazy" decoding="async" alt="Café con leche en vaso alto, en capas, con canela por encima" data-en-alt="Layered latte in a tall glass with cinnamon on top"></button><h3 data-en="Latte with cinnamon">Latte con canela</h3></li></ul>
+	<div class="dish-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+
+<section class="ch ch-truffi" id="truffi" data-rv aria-labelledby="t-truffi">
+	<div class="g truffi-g">
+		<div class="tr-a">
+			<p class="kick up" data-en="The summer sandwich">El sándwich del verano</p>
+			<h2 id="t-truffi" class="pop-t"><span style="--k:0">Truffi</span> <span style="--k:1">Chicken</span></h2>
+			<p class="txt up" style="--d:1" data-en="Seven layers in brioche, in this order. Watch it stack up, tap a layer.">Siete capas en pan brioche, en este orden. Míralo montarse y toca una capa.</p>
+		</div>
+		<div class="tr-b">
+			<div class="stack-w" id="stack-w" data-rv>
+				<div class="stack" id="stack" aria-hidden="true"><span class="lay l-pan-b" style="--i:0;--b:0px;--h:46px"></span><span class="lay l-pollo" style="--i:1;--b:44px;--h:40px"></span><span class="lay l-cebolla" style="--i:2;--b:80px;--h:14px"></span><span class="lay l-trufa" style="--i:3;--b:90px;--h:14px"></span><span class="lay l-bacon" style="--i:4;--b:100px;--h:18px"></span><span class="lay l-pepinillo" style="--i:5;--b:114px;--h:18px"></span><span class="lay l-frita" style="--i:6;--b:128px;--h:18px"></span><span class="lay l-pan-t" style="--i:7;--b:142px;--h:78px"></span><i class="plate-sh"></i></div>
+			</div>
+			<div class="truffi-acts js-only" style="justify-content:center">
+				<button type="button" class="btn btn-ink" id="rebuild" data-en="Build it again">Montarlo otra vez</button>
+			</div>
+		</div>
+		<div class="tr-d"><ol class="ingr" id="ingr"><li style="--i:0" data-en="Brioche toasted with butter">Pan brioche tostado con mantequilla</li><li style="--i:1" data-en="Pulled chicken with mayo, off the griddle">Pollo desmenuzado con mayonesa, a la plancha</li><li style="--i:2" data-en="Red onion">Cebolla roja</li><li style="--i:3" data-en="Truffle sauce">Salsa de trufa</li><li style="--i:4" data-en="Bacon jam">Mermelada de bacon</li><li style="--i:5" data-en="Pickled gherkin">Pepinillo encurtido</li><li style="--i:6" data-en="Crispy fried onion">Cebolla frita</li><li style="--i:7" data-en="And the brioche lid">Y la tapa de brioche</li></ol></div>
+		<div class="tr-c up" style="--d:2">
+			<button type="button" class="polaroid" style="--rot:3deg" data-zoom="assets/img/burger-900.webp" data-cap="Truffi Chicken · Crispypan" data-cap-en="Truffi Chicken · Crispypan">
+				<img src="assets/img/burger-480.webp" srcset="assets/img/burger-480.webp 480w, assets/img/burger-900.webp 900w" sizes="(min-width: 900px) 360px, calc(100vw - 52px)" width="480" height="640" loading="lazy" decoding="async" alt="El Truffi Chicken en pan brioche, junto a los ventanales" data-en-alt="The Truffi Chicken in brioche, by the windows">
+				<span class="cap" data-en="The real one · tap to enlarge">El de verdad · toca para ampliar</span>
+			</button>
+			<div class="truffi-acts"><a class="btn btn-ink" href="https://wa.me/34822019912?text=Hola%2C%20Crispypan.%20%C2%BFTienen%20hoy%20el%20Truffi%20Chicken%3F"><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Is it on today? Ask">¿Lo hay hoy? Pregunta</span></a></div>
+		</div>
+	</div>
+</section>
+
+<section class="ch ch-matcha" id="matcha" data-rv aria-labelledby="t-matcha">
+	<div class="g matcha-g">
+		<div class="mt-a">
+			<p class="kick up" data-en="For the matcha crowd">Para los de matcha</p>
+			<h2 id="t-matcha" class="pop-t" data-en="&lt;span style=&quot;--k:0&quot;&gt;Team&lt;/span&gt; &lt;span style=&quot;--k:1&quot;&gt;matcha?&lt;/span&gt;"><span style="--k:0">¿Team</span> <span style="--k:1">matcha?</span></h2>
+			<p class="txt up" style="--d:1" data-en="Iced matcha with milk and mango purée: creamy, refreshing, with that tropical touch. Tap the glass to stir it.">Matcha frío con leche y puré de mango: cremoso, refrescante y con ese toque tropical. Toca el vaso para removerlo.</p>
+			<div class="layers up" style="--d:2"><span><i style="background:#b6cd8b"></i>Matcha</span><span><i style="background:#f8f5e8;box-shadow:inset 0 0 0 1px #d8d3bd"></i><span data-en="Milk">Leche</span></span><span><i style="background:#f7b32b"></i><span data-en="Mango purée">Puré de mango</span></span></div>
+		</div>
+		<div class="mt-b">
+			<button type="button" class="vaso-w" id="vaso" data-rv aria-label="Remover el matcha" data-en-label="Stir the matcha">
+				<span class="jug" aria-hidden="true"><svg viewBox="0 0 84 70"><path d="M8 8h50l-4 56H14z" fill="#c9ced3"/><path d="M8 8h50l-1 12H9z" fill="#e7ebee"/><path d="M58 20c14 0 18 18 2 26" fill="none" stroke="#aab1b8" stroke-width="5"/><path d="M8 8 0 2" stroke="#c9ced3" stroke-width="6" stroke-linecap="round"/></svg></span>
+				<span class="stream" aria-hidden="true"></span>
+				<span class="straw" aria-hidden="true"></span>
+				<span class="vaso" aria-hidden="true">
+					<span class="liq l-mango"></span><span class="liq l-leche"></span><span class="liq l-matcha"></span><span class="cloud"></span>
+					<span class="ice i0" style="--i:0"></span><span class="ice i1" style="--i:1"></span><span class="ice i2" style="--i:2"></span><span class="ice i3" style="--i:3"></span>
+				</span>
+			</button>
+			<p class="stir-n js-only" aria-live="polite" style="text-align:center"><span data-en="Stirred">Removido</span>: <b id="stirs">0</b></p>
+		</div>
+		<div class="mt-c matcha-ph up" style="--d:2">
+			<button type="button" class="polaroid" data-zoom="assets/img/matcha-900.webp" data-cap="Matcha frío con mango, delante de su cartel" data-cap-en="Iced mango matcha in front of their sign">
+				<img src="assets/img/matcha-480.webp" srcset="assets/img/matcha-480.webp 480w, assets/img/matcha-900.webp 900w" sizes="(min-width: 900px) 200px, 44vw" width="480" height="640" loading="lazy" decoding="async" alt="Vaso de matcha frío con mango delante del cartel rojo de Crispypan" data-en-alt="A glass of iced mango matcha in front of the red Crispypan sign">
+				<span class="cap" data-en="The real one">El de verdad</span>
+			</button>
+			<button type="button" class="polaroid" data-zoom="assets/img/vertido-900.webp" data-cap="Así se sirve" data-cap-en="How it is poured">
+				<img src="assets/img/vertido-480.webp" srcset="assets/img/vertido-480.webp 480w, assets/img/vertido-900.webp 900w" sizes="(min-width: 900px) 200px, 44vw" width="480" height="640" loading="lazy" decoding="async" alt="El matcha cayendo sobre la leche y el mango con hielo" data-en-alt="Matcha being poured over milk, mango and ice">
+				<span class="cap" data-en="The pour">El vertido</span>
+			</button>
+		</div>
+	</div>
+</section>
+
+<section class="ch ch-pizarra" id="pizarra" data-rv aria-labelledby="t-piz">
+	<div class="g piz-g">
+		<div class="pz-a">
+			<p class="kick up" data-en="At the door">En la puerta</p>
+			<h2 id="t-piz" class="neon-t" data-en="On the&lt;br&gt;board">En la<br>pizarra</h2>
+			<p class="txt up" style="--d:1" data-en="The boards change: ask what's on today. Tap whatever you fancy and it goes into your order.">La pizarra va cambiando: pregunta qué hay hoy. Toca lo que te apetezca y se apunta en tu pedido.</p>
+			<p class="piz-note up js-only" style="--d:2" aria-live="polite" id="piz-note"><span data-en="Circled">Rodeados</span>: <b id="circled">0</b></p>
+		</div>
+		<div class="pz-b">
+			<div class="board" id="board" data-rv lang="es">
+				<span class="beans" aria-hidden="true"><svg viewBox="0 0 300 70" preserveAspectRatio="none"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="18" cy="16" rx="9" ry="6" transform="rotate(-20 18 16)"/><path d="M11 18c5-1 9-3 14-6"/><ellipse cx="44" cy="10" rx="9" ry="6" transform="rotate(15 44 10)"/><path d="M36 9c6 1 10 1 16 3"/><ellipse cx="22" cy="44" rx="9" ry="6" transform="rotate(30 22 44)"/><ellipse cx="280" cy="14" rx="9" ry="6" transform="rotate(20 280 14)"/><path d="M273 12c5 1 9 3 14 6"/><ellipse cx="254" cy="8" rx="9" ry="6" transform="rotate(-15 254 8)"/><ellipse cx="282" cy="44" rx="9" ry="6" transform="rotate(-30 282 44)"/></g></svg></span>
+				<p class="b-name wr" style="--i:0">Crispypan</p>
+				<p class="b-sub wr" style="--i:0">COFFEE &amp; BRUNCH</p>
+				<div class="b-lines"><button type="button" class="b-line wr" style="--i:1" data-add="cerdito" aria-pressed="false"><span class="novedad" data-en="NEW">NOVEDAD</span><br>Cerdito Deluxe + caña<svg class="arrow" viewBox="0 0 70 30" aria-hidden="true"><path d="M2 26C20 26 40 22 60 8M60 8l-12 1M60 8l-3 11"/></svg><span class="price">8,95<small>euros</small></span><span class="sr" data-en=" (circle it: it goes into your order)"> (rodear: va a tu pedido)</span><svg class="ring" viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path d="M150 6C70 4 8 14 8 40s70 36 146 34 140-12 138-36S220 4 120 10"/></svg></button><button type="button" class="b-line wr" style="--i:2" data-add="cafe-postre" aria-pressed="false">Café y postre<span class="sr" data-en=" (circle it: it goes into your order)"> (rodear: va a tu pedido)</span><svg class="ring" viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path d="M150 6C70 4 8 14 8 40s70 36 146 34 140-12 138-36S220 4 120 10"/></svg></button><button type="button" class="b-line wr" style="--i:3" data-add="burger" aria-pressed="false">Hamburguesa Crispypan<small>¡¡pruébala ya!!</small><span class="sr" data-en=" (circle it: it goes into your order)"> (rodear: va a tu pedido)</span><svg class="ring" viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path d="M150 6C70 4 8 14 8 40s70 36 146 34 140-12 138-36S220 4 120 10"/></svg></button></div>
+				<p class="take wr" style="--i:4"><span>TAKE AWAY</span><svg viewBox="0 0 54 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14h34l-3 24H13z"/><path d="M6 14h42"/><path d="M14 22c8 4 18 4 26 0"/><path d="M18 8c0-4 4-4 4-8M27 8c0-4 4-4 4-8"/></g></svg></p>
+			</div>
+		</div>
+		<div class="pz-c">
+			<div class="board sug" data-rv lang="es">
+				<p class="sug-t wr" style="--i:1">Sugerencias</p>
+				<span class="bunting" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+				<p class="b-line wr" style="--i:2;cursor:default;min-height:0">Arepas caseras<small data-en="freshly made">recién hechas</small></p>
+				<div class="b-lines" style="margin-top:6px"><button type="button" class="b-line wr" style="--i:3" data-add="arepa-reina" aria-pressed="false"><span aria-hidden="true">✦ </span>De reina pepiada<span class="sr" data-en=" (Reina pepiada (chicken &amp; avocado))"></span><span class="sr" data-en=" (circle it: it goes into your order)"> (rodear: va a tu pedido)</span><svg class="ring" viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path d="M150 6C70 4 8 14 8 40s70 36 146 34 140-12 138-36S220 4 120 10"/></svg></button><button type="button" class="b-line wr" style="--i:4" data-add="arepa-mechada" aria-pressed="false"><span aria-hidden="true">✦ </span>De mechada<span class="sr" data-en=" (Mechada (shredded beef))"></span><span class="sr" data-en=" (circle it: it goes into your order)"> (rodear: va a tu pedido)</span><svg class="ring" viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path d="M150 6C70 4 8 14 8 40s70 36 146 34 140-12 138-36S220 4 120 10"/></svg></button></div>
+				<p class="wr" style="--i:5;margin-top:10px;font:italic 500 17px/1.3 var(--sans)">+ caña</p>
+			</div>
+			<button type="button" class="polaroid up" style="--rot:-3deg;margin-top:26px;--d:3" data-zoom="assets/img/entrada-900.webp" data-cap="La entrada en el C. C. El Faro, con su pizarra" data-cap-en="The entrance at the El Faro centre, with its board">
+				<img src="assets/img/entrada-480.webp" srcset="assets/img/entrada-480.webp 480w, assets/img/entrada-900.webp 900w" sizes="(min-width: 900px) 280px, calc(100vw - 52px)" width="480" height="640" loading="lazy" decoding="async" alt="La entrada de Crispypan en el Centro Comercial El Faro, con la pizarra en la puerta" data-en-alt="Crispypan's entrance at the El Faro shopping centre, with the board at the door">
+				<span class="cap" data-en="The board at the door">La pizarra de la puerta</span>
+			</button>
+		</div>
+	</div>
+</section>
+
+<section class="ch ch-local" id="local" data-rv aria-labelledby="t-local">
+	<div class="g local-g">
+		<div class="lc-a">
+			<p class="kick up" data-en="The place">El local</p>
+			<h2 id="t-local" class="pop-t" data-en="&lt;span style=&quot;--k:0&quot;&gt;Glass&lt;/span&gt; &lt;span style=&quot;--k:1&quot;&gt;all round&lt;/span&gt;"><span style="--k:0">Todo</span> <span style="--k:1">cristalera</span></h2>
+			<p class="txt up" style="--d:1" data-en="Windows from wall to wall, lots of light and, across the road, the mountain with its wind turbines. Inside: the wooden counter, neon on the walls and the specials board.">Ventanales de lado a lado, mucha luz y, enfrente, la montaña con sus molinos. Dentro, la barra de madera, el neón en las paredes y la pizarra de sugerencias.</p>
+			<p class="addr-chip up" style="--d:2"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span>Centro Comercial El Faro<br>C. José Alberto · 38588 Porís de Abona</span></p>
+			<div class="turbines" id="turbines" aria-hidden="true"><span class="tb" style="--h:120px;--r:64px"><span class="rotor"><svg viewBox="-50 -50 100 100"><g fill="currentColor"><path d="M-2 0 0-48 2 0z"/><path d="M-2 0 0-48 2 0z" transform="rotate(120)"/><path d="M-2 0 0-48 2 0z" transform="rotate(240)"/><circle r="4"/></g></svg></span></span><span class="tb" style="--h:150px;--r:78px"><span class="rotor"><svg viewBox="-50 -50 100 100"><g fill="currentColor"><path d="M-2 0 0-48 2 0z"/><path d="M-2 0 0-48 2 0z" transform="rotate(120)"/><path d="M-2 0 0-48 2 0z" transform="rotate(240)"/><circle r="4"/></g></svg></span></span><span class="tb" style="--h:100px;--r:54px"><span class="rotor"><svg viewBox="-50 -50 100 100"><g fill="currentColor"><path d="M-2 0 0-48 2 0z"/><path d="M-2 0 0-48 2 0z" transform="rotate(120)"/><path d="M-2 0 0-48 2 0z" transform="rotate(240)"/><circle r="4"/></g></svg></span></span><span class="tb" style="--h:138px;--r:70px"><span class="rotor"><svg viewBox="-50 -50 100 100"><g fill="currentColor"><path d="M-2 0 0-48 2 0z"/><path d="M-2 0 0-48 2 0z" transform="rotate(120)"/><path d="M-2 0 0-48 2 0z" transform="rotate(240)"/><circle r="4"/></g></svg></span></span><span class="tb" style="--h:112px;--r:60px"><span class="rotor"><svg viewBox="-50 -50 100 100"><g fill="currentColor"><path d="M-2 0 0-48 2 0z"/><path d="M-2 0 0-48 2 0z" transform="rotate(120)"/><path d="M-2 0 0-48 2 0z" transform="rotate(240)"/><circle r="4"/></g></svg></span></span></div>
+			<p class="wind-n up js-only" style="--d:3" data-en="Scroll and the wind turbines turn.">Haz scroll: los molinos giran.</p>
+		</div>
+		<div class="lc-b up" style="--d:1">
+			<figure class="ph-pins" data-pins data-rv>
+				<div class="frame" style="position:relative;overflow:hidden;border-radius:10px">
+					<img src="assets/img/cristal-800.webp" srcset="assets/img/cristal-800.webp 800w, assets/img/cristal-1280.webp 1280w, assets/img/cristal-1600.webp 1600w" sizes="(min-width: 900px) 760px, calc(100vw - 32px)" width="800" height="600" loading="lazy" decoding="async" alt="El comedor acristalado: mesas negras, palmeras delante y la montaña con molinos al fondo" data-en-alt="The glass dining room: black tables, palms outside and the mountain with wind turbines behind">
+					<span class="sun" aria-hidden="true"></span>
+				</div>
+				<button class="pin l" type="button" style="--x:14%;--y:30%;--i:0" aria-pressed="false" aria-label="1: Ventanales de lado a lado" data-en-label="1: Windows from wall to wall"><i>1</i><span class="tag" data-en="Windows from wall to wall">Ventanales de lado a lado</span></button><button class="pin" type="button" style="--x:51%;--y:22%;--i:1" aria-pressed="false" aria-label="2: La palmera de la puerta" data-en-label="2: The palm by the door"><i>2</i><span class="tag" data-en="The palm by the door">La palmera de la puerta</span></button><button class="pin" type="button" style="--x:44%;--y:34.5%;--i:2" aria-pressed="false" aria-label="3: La montaña y sus molinos" data-en-label="3: The mountain and its wind turbines"><i>3</i><span class="tag" data-en="The mountain and its wind turbines">La montaña y sus molinos</span></button><button class="pin" type="button" style="--x:46%;--y:61%;--i:3" aria-pressed="false" aria-label="4: Mesas con su espiga" data-en-label="4: Tables with their wheat print"><i>4</i><span class="tag" data-en="Tables with their wheat print">Mesas con su espiga</span></button>
+			</figure>
+			<ul class="legend"><li><button type="button" aria-pressed="false"><i>1</i><span data-en="Windows from wall to wall">Ventanales de lado a lado</span></button></li><li><button type="button" aria-pressed="false"><i>2</i><span data-en="The palm by the door">La palmera de la puerta</span></button></li><li><button type="button" aria-pressed="false"><i>3</i><span data-en="The mountain and its wind turbines">La montaña y sus molinos</span></button></li><li><button type="button" aria-pressed="false"><i>4</i><span data-en="Tables with their wheat print">Mesas con su espiga</span></button></li></ul>
+		</div>
+		<div class="lc-c local-ph2">
+			<button type="button" class="polaroid up" style="--d:2" data-zoom="assets/img/barra-1280.webp" data-cap="La barra y la pizarra de sugerencias" data-cap-en="The counter and the specials board">
+				<img src="assets/img/barra-800.webp" srcset="assets/img/barra-800.webp 800w, assets/img/barra-1280.webp 1280w" sizes="(min-width: 900px) 540px, calc(100vw - 52px)" width="800" height="600" loading="lazy" decoding="async" alt="La barra de madera, letras de neón al fondo y la pizarra de sugerencias" data-en-alt="The wooden counter, neon letters at the back and the specials board">
+				<span class="cap" data-en="The counter">La barra</span>
+			</button>
+		</div>
+	</div>
+</section>
+
+<section class="ch ch-ops" id="opiniones" data-rv aria-labelledby="t-ops">
+	<div class="g">
+		<div class="op-a">
+			<p class="kick up" data-en="What people say on Google">Lo que dicen en Google</p>
+			<h2 id="t-ops" class="sr" data-en="Reviews">Opiniones</h2>
+			<div class="score" data-score>
+				<span class="big"><span class="odo" data-v="4,5">4,5</span></span>
+				<div>
+					<div class="stars" role="img" aria-label="4,5 de 5 estrellas" data-en-label="4.5 out of 5 stars"><svg class="ico fill" style="--i:0" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:1" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:2" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:3" aria-hidden="true"><use href="#i-star"/></svg><span class="half" style="--i:4"><svg class="ico fill h-bg" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill h-fg" aria-hidden="true"><use href="#i-star"/></svg></span></div>
+					<p class="cnt" data-en="68 reviews on Google">68 reseñas en Google</p>
+				</div>
+			</div>
+		</div>
+		<div class="op-b">
+			<p class="bigq" data-rv lang="es"><span class="wd" style="--w:0">«Sitio</span> <span class="wd hl" style="--w:1">espectacular.</span> <span class="wd" style="--w:2">Buen</span> <span class="wd" style="--w:3">trato,</span> <span class="wd" style="--w:4">buena</span> <span class="wd hl" style="--w:5">música,</span> <span class="wd" style="--w:6">buen</span> <span class="wd hl" style="--w:7">ambiente.</span> <span class="wd" style="--w:8">La</span> <span class="wd" style="--w:9">comida</span> <span class="wd" style="--w:10">buena</span> <span class="wd" style="--w:11">calidad</span> <span class="wd" style="--w:12">y</span> <span class="wd" style="--w:13">buen</span> <span class="wd" style="--w:14">precio.»</span></p>
+			<p class="bigq-by">Mari Carmen Reyes · Google · <span data-en="July 2026">julio de 2026</span></p>
+			<p class="tr-note" hidden data-tr>«A spectacular spot. Friendly service, good music, good atmosphere. Good quality food at a good price.» (our translation)</p>
+		</div>
+		<div class="revs" data-rv><blockquote class="rev" style="--i:0"><span class="stars" role="img" aria-label="5 estrellas" data-en-label="5 stars"><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg></span><p lang="es" data-en="A very quiet area, pleasant, good food, very friendly service.
+
+Highly recommended, we went for breakfast.">Zona muy tranquila, agradable, buena comida, servicio muy amable.
+
+Muy recomendado, nosotros fuimos a desayunar.</p><footer><b>José Joaquín De La Cruz</b><span data-en="Google · June 2026">Google · junio de 2026</span></footer></blockquote><blockquote class="rev" style="--i:1"><span class="stars" role="img" aria-label="5 estrellas" data-en-label="5 stars"><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg></span><p lang="es" data-en="Two couples went for breakfast: spectacular food and service that could not be better!">Fuimos dos parejas a desayunar, comida espectacular y servicio inmejorable!</p><footer><b>Jonás Batista Ramos</b><span data-en="Google · June 2026">Google · junio de 2026</span></footer></blockquote><blockquote class="rev" style="--i:2"><span class="stars" role="img" aria-label="5 estrellas" data-en-label="5 stars"><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg></span><p lang="es" data-en="A cosy place, the staff are friendly and pleasant, good service, totally recommended.">Es un lugar acogedor , el personal amable y agradable, buena atención, totalmente recomendable.</p><footer><b>Eyla Oramas</b><span data-en="Google · May 2026">Google · mayo de 2026</span></footer></blockquote></div>
+		<p class="tr-note" hidden data-tr>The reviews are in Spanish; the English lines are our translation.</p>
+	</div>
+</section>
+
+<section class="ch ch-pedido" id="pedido" data-rv data-mode="llevar" aria-labelledby="t-ped">
+	<div class="g">
+		<div class="pd-a" style="grid-row:1">
+			<p class="kick up" data-en="To take away or for the table">Para llevar o para la mesa</p>
+			<h2 id="t-ped" class="pop-t" data-en="&lt;span style=&quot;--k:0&quot;&gt;Order&lt;/span&gt; &lt;span style=&quot;--k:1&quot;&gt;on WhatsApp&lt;/span&gt;"><span style="--k:0">Pide</span> <span style="--k:1">por WhatsApp</span></h2>
+			<p class="txt up" style="--d:1" data-en="Pick what you fancy, tell us when you're coming and the toaster prints your ticket. The message goes from your WhatsApp, already written.">Elige lo que te apetece, dinos cuándo vienes y la tostadora te saca el ticket. El mensaje sale de tu WhatsApp, ya escrito.</p>
+		</div>
+	</div>
+	<div class="g ped-g">
+		<div class="pd-a">
+			<div class="mode js-only" role="group" aria-label="Para llevar o mesa" data-en-label="Takeaway or table"><button type="button" aria-pressed="true" data-m="llevar" data-en="To take away">Para llevar</button><button type="button" aria-pressed="false" data-m="mesa" data-en="Book a table">Reservar mesa</button></div>
+			<fieldset class="q" data-only="mesa"><legend data-en="How many of you?">¿Cuántos vienen?</legend><div class="people"><span class="step"><button type="button" id="pp-m" aria-label="Uno menos" data-en-label="One fewer">−</button><output id="pp">2</output><button type="button" class="pl" id="pp-p" aria-label="Uno más" data-en-label="One more">+</button></span></div></fieldset>
+			<div class="q"><p class="flab" data-only="llevar" data-en="What would you like? &lt;span&gt;(as far as we know it; prices we don't show, we confirm on WhatsApp)&lt;/span&gt;">¿Qué te ponemos? <span>(los precios que no ves te los confirmamos por WhatsApp)</span></p><p class="flab" data-only="mesa" data-en="Want to order ahead? &lt;span&gt;(optional)&lt;/span&gt;">¿Quieres dejar algo pedido? <span>(opcional)</span></p><div class="cat"><h3 data-en="Breakfast and brunch">Desayunos y brunch</h3><div class="item" data-id="tostada"><p class="nm"><span data-en="Avocado and egg toast">Tostada de aguacate y huevo</span><small data-en="Artisan bread">Pan artesanal</small></p><div style="display:flex;align-items:center;gap:10px"><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Tostada de aguacate y huevo" data-en-label="One fewer: Avocado and egg toast">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Tostada de aguacate y huevo" data-en-label="One more: Avocado and egg toast">+</button></span></div></div><div class="item" data-id="iberico"><p class="nm"><span data-en="Ibérico ham toast">Tosta de ibérico</span></p><div style="display:flex;align-items:center;gap:10px"><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Tosta de ibérico" data-en-label="One fewer: Ibérico ham toast">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Tosta de ibérico" data-en-label="One more: Ibérico ham toast">+</button></span></div></div><div class="item" data-id="pancakes"><p class="nm"><span>Pancakes</span><small data-en="With fruit">Con fruta</small></p><div style="display:flex;align-items:center;gap:10px"><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Pancakes" data-en-label="One fewer: Pancakes">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Pancakes" data-en-label="One more: Pancakes">+</button></span></div></div><div class="item" data-id="bowl"><p class="nm"><span>Bowl</span></p><div style="display:flex;align-items:center;gap:10px"><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Bowl" data-en-label="One fewer: Bowl">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Bowl" data-en-label="One more: Bowl">+</button></span></div></div><div class="item" data-id="croissant"><p class="nm"><span>Croissant</span></p><div style="display:flex;align-items:center;gap:10px"><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Croissant" data-en-label="One fewer: Croissant">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Croissant" data-en-label="One more: Croissant">+</button></span></div></div></div><div class="cat"><h3 data-en="Sandwiches and arepas">Sándwiches y arepas</h3><div class="item" data-id="cerdito"><p class="nm"><span data-en="Cerdito Deluxe + small beer">Cerdito Deluxe + caña</span><small data-en="New on the board">Novedad en la pizarra</small></p><div style="display:flex;align-items:center;gap:10px"><span class="pr">8,95 €</span><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Cerdito Deluxe + caña" data-en-label="One fewer: Cerdito Deluxe + small beer">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Cerdito Deluxe + caña" data-en-label="One more: Cerdito Deluxe + small beer">+</button></span></div></div><div class="item" data-id="burger"><p class="nm"><span data-en="Crispypan burger">Hamburguesa Crispypan</span><small data-en="«Try it now!!»">«¡¡Pruébala ya!!»</small></p><div style="display:flex;align-items:center;gap:10px"><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Hamburguesa Crispypan" data-en-label="One fewer: Crispypan burger">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Hamburguesa Crispypan" data-en-label="One more: Crispypan burger">+</button></span></div></div><div class="item" data-id="truffi"><p class="nm"><span>Truffi Chicken</span><small data-en="The summer sandwich">El sándwich del verano</small></p><div style="display:flex;align-items:center;gap:10px"><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Truffi Chicken" data-en-label="One fewer: Truffi Chicken">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Truffi Chicken" data-en-label="One more: Truffi Chicken">+</button></span></div></div><div class="item" data-id="arepa-reina"><p class="nm"><span data-en="Reina pepiada arepa">Arepa de reina pepiada</span><small data-en="Homemade, freshly made">Casera, recién hecha</small></p><div style="display:flex;align-items:center;gap:10px"><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Arepa de reina pepiada" data-en-label="One fewer: Reina pepiada arepa">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Arepa de reina pepiada" data-en-label="One more: Reina pepiada arepa">+</button></span></div></div><div class="item" data-id="arepa-mechada"><p class="nm"><span data-en="Mechada arepa">Arepa de mechada</span><small data-en="Homemade, freshly made">Casera, recién hecha</small></p><div style="display:flex;align-items:center;gap:10px"><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Arepa de mechada" data-en-label="One fewer: Mechada arepa">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Arepa de mechada" data-en-label="One more: Mechada arepa">+</button></span></div></div></div><div class="cat"><h3 data-en="Coffee, matcha and sweet">Café, matcha y dulce</h3><div class="item" data-id="cafe"><p class="nm"><span data-en="Coffee">Café</span></p><div style="display:flex;align-items:center;gap:10px"><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Café" data-en-label="One fewer: Coffee">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Café" data-en-label="One more: Coffee">+</button></span></div></div><div class="item" data-id="matcha"><p class="nm"><span data-en="Iced mango matcha">Matcha frío con mango</span><small data-en="With milk and mango purée">Con leche y puré de mango</small></p><div style="display:flex;align-items:center;gap:10px"><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Matcha frío con mango" data-en-label="One fewer: Iced mango matcha">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Matcha frío con mango" data-en-label="One more: Iced mango matcha">+</button></span></div></div><div class="item" data-id="batido"><p class="nm"><span data-en="Milkshake">Batido</span></p><div style="display:flex;align-items:center;gap:10px"><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Batido" data-en-label="One fewer: Milkshake">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Batido" data-en-label="One more: Milkshake">+</button></span></div></div><div class="item" data-id="cafe-postre"><p class="nm"><span data-en="Coffee and dessert">Café y postre</span><small data-en="From the board">De la pizarra</small></p><div style="display:flex;align-items:center;gap:10px"><span class="step js-only"><button type="button" class="mi" disabled aria-label="Uno menos: Café y postre" data-en-label="One fewer: Coffee and dessert">−</button><output>0</output><button type="button" class="pl" aria-label="Uno más: Café y postre" data-en-label="One more: Coffee and dessert">+</button></span></div></div></div></div>
+			<fieldset class="q js-only"><legend data-en="Which day? &lt;span&gt;(days we're open)&lt;/span&gt;">¿Qué día? <span>(los días que abrimos)</span></legend><div class="opts" id="days"></div></fieldset>
+			<fieldset class="q js-only"><legend><span data-only="llevar" style="color:inherit;font-weight:700" data-en="Pick-up time">¿A qué hora lo recoges?</span><span data-only="mesa" style="color:inherit;font-weight:700" data-en="What time?">¿A qué hora vienen?</span></legend><div class="opts" id="times"></div></fieldset>
+			<div class="q"><label class="flab" for="f-name" data-en="Your name">Tu nombre</label><input class="inp" id="f-name" type="text" maxlength="40" autocomplete="given-name" placeholder="Nombre" data-en-ph="Name"></div>
+			<div class="q"><label class="flab" for="f-note" data-en="Anything else? &lt;span&gt;(optional)&lt;/span&gt;">¿Algo más? <span>(opcional)</span></label><input class="inp" id="f-note" type="text" maxlength="120" autocomplete="off" placeholder="Sin cebolla, con perro, una trona…" data-en-ph="No onion, bringing the dog, a high chair…"></div>
+			<div class="bag js-only" id="bag"><a href="#ticket"><span data-en="Your ticket">Tu ticket</span> <b id="bag-n">0</b> ↓</a></div>
+		</div>
+		<div class="pd-b">
+			<div class="tost-w" id="ticket">
+				<div class="ticket-w"><div class="ticket" id="tk">
+					<div class="tk-h"><b>Crispypan</b><span>coffee &amp; brunch · El Porís</span></div>
+					<p class="tk-mode" id="tk-mode">Para llevar</p>
+					<ul class="tk-lines" id="tk-lines"><li class="dim" data-en="— nothing yet —">— aún nada —</li></ul>
+					<dl class="tk-rows">
+						<div><dt data-en="Day">Día</dt><dd id="tk-day" class="dim">—</dd></div>
+						<div><dt data-en="Time">Hora</dt><dd id="tk-time" class="dim">—</dd></div>
+						<div><dt data-en="Name">Nombre</dt><dd id="tk-name" class="dim">—</dd></div>
+					</dl>
+					<p class="tk-tot dim" id="tk-tot"><span>Total</span><span>—</span></p>
+					<span class="stamp" id="stamp">¡LISTO!</span>
+				</div></div>
+				<div class="toaster" id="toaster" aria-hidden="true"><i class="lever"></i><i class="dial"></i><span class="brand-t">crispy</span></div>
+			</div>
+			<p class="tj-msg js-only" id="t-msg" aria-live="polite"></p>
+			<a class="btn btn-wa send" id="send" href="https://wa.me/34822019912?text=Hola%2C%20Crispypan.%20Les%20escribo%20desde%20su%20web."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Send on WhatsApp">Enviar por WhatsApp</span></a>
+			<p class="privacy" data-en="WhatsApp opens with the message written; you send it. This page stores nothing you type.">Se abre WhatsApp con el mensaje escrito; lo envías tú. Esta página no guarda nada de lo que escribas.</p>
+		</div>
+	</div>
+</section>
+
+<section class="ch ch-hora table-bg" id="horario" data-rv aria-labelledby="t-hora">
+	<div class="g">
+		<div class="hr-a" style="grid-row:1"><p class="kick up" data-en="Hours and how to get here">Horario y cómo llegar</p><h2 id="t-hora" class="sr" data-en="Hours">Horario</h2></div>
+	</div>
+	<div class="g hora-g">
+		<div class="hr-a">
+			<p class="clock js-only" aria-hidden="true" data-clock>--<span class="cl-c">:</span>--</p>
+			<p class="clock-st js-only" data-status>…</p>
+			<p class="sr" data-en="Wednesday to Sunday, 9:00–17:00 · closed Monday and Tuesday">Miércoles a domingo, 9:00–17:00 · lunes y martes cerrado</p>
+			<p class="nojs-only hours-plain">Miércoles a domingo, 9:00–17:00 · lunes y martes cerrado</p>
+			<ul class="week" id="week" data-rv aria-hidden="true"><li class="shut" data-d="1" style="--i:0"><span class="dname" data-en="Mon">Lun</span><span class="track"></span><span class="hrs" data-en="Closed">Cerrado</span></li><li class="shut" data-d="2" style="--i:1"><span class="dname" data-en="Tue">Mar</span><span class="track"></span><span class="hrs" data-en="Closed">Cerrado</span></li><li data-d="3" style="--i:2"><span class="dname" data-en="Wed">Mié</span><span class="track"><i style="--a:0.1000;--w:0.8000"></i></span><span class="hrs">9:00–17:00</span></li><li data-d="4" style="--i:3"><span class="dname" data-en="Thu">Jue</span><span class="track"><i style="--a:0.1000;--w:0.8000"></i></span><span class="hrs">9:00–17:00</span></li><li data-d="5" style="--i:4"><span class="dname" data-en="Fri">Vie</span><span class="track"><i style="--a:0.1000;--w:0.8000"></i></span><span class="hrs">9:00–17:00</span></li><li data-d="6" style="--i:5"><span class="dname" data-en="Sat">Sáb</span><span class="track"><i style="--a:0.1000;--w:0.8000"></i></span><span class="hrs">9:00–17:00</span></li><li data-d="0" style="--i:6"><span class="dname" data-en="Sun">Dom</span><span class="track"><i style="--a:0.1000;--w:0.8000"></i></span><span class="hrs">9:00–17:00</span></li></ul>
+			<div class="wk-scale" aria-hidden="true"><span></span><span><i>8:00</i><i>13:00</i><i>18:00</i></span><span></span></div>
+		</div>
+		<div class="hr-b where up">
+			<address><b>Crispypan Coffee &amp; Brunch</b>Centro Comercial El Faro<br>C. José Alberto<br>38588 Porís de Abona<br>Santa Cruz de Tenerife</address>
+			<div class="btns">
+				<a class="btn btn-main" href="https://maps.google.com/?cid=14526671634264675793"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span data-en="Directions">Cómo llegar</span></a>
+				<a class="btn btn-cal" href="tel:+34822019912"><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg>822 01 99 12</a>
+				<a class="btn btn-wa" href="https://wa.me/34822019912?text=Hola%2C%20Crispypan.%20Les%20escribo%20desde%20su%20web."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+			</div>
+			<div class="mapbox" id="map"><button type="button" class="map-load" id="map-load" data-en="Show the map">Ver el mapa</button><p class="map-note" data-en="The map loads from Google only when you tap.">El mapa se carga desde Google solo si lo pides.</p></div>
+		</div>
+	</div>
+</section>
+</main>
+
+<footer class="foot">
+	<div class="g">
+		<div class="ft-a">
+			<p class="fb"><i aria-hidden="true"><svg><use href="#i-c"/></svg></i>Crispypan</p>
+			<p class="slog">Donde el pan cruje y el café enciende tus sueños.</p>
+		</div>
+		<address class="ft-b">Centro Comercial El Faro, C. José Alberto<br>38588 Porís de Abona<br><a href="tel:+34822019912">822 01 99 12</a> · <a href="https://www.instagram.com/crispypan25/">@crispypan25</a><br><span data-en="Wednesday to Sunday, 9:00–17:00 · closed Monday and Tuesday">Miércoles a domingo, 9:00–17:00 · lunes y martes cerrado</span></address>
+		<p class="credit ft-c">© Crispypan Coffee &amp; Brunch<br><span data-en="Website by">Diseño web:</span> <a href="https://teide-digital.com/" style="white-space:nowrap">Teide Digital</a></p>
+	</div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/34822019912?text=Hola%2C%20Crispypan.%20Les%20escribo%20desde%20su%20web." aria-label="Escribir por WhatsApp" data-en-label="Message on WhatsApp"><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<p class="added" id="added" aria-live="polite"></p>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada" data-en-label="Enlarged photo"><button type="button" class="lb-x" id="lb-x" aria-label="Cerrar" data-en-label="Close">×</button><figure style="margin:0"><img id="lb-img" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"><p id="lb-cap"></p></figure></div>
+
+<script>
+(function () {
+	'use strict';
+	var d = document, root = d.documentElement, W = window;
+	clearTimeout(W.__safe);
+	var $ = function (s, c) { return (c || d).querySelector(s); };
+	var $$ = function (s, c) { return [].slice.call((c || d).querySelectorAll(s)); };
+	var motion = root.classList.contains('motion');
+	var fine = W.matchMedia('(hover: hover) and (pointer: fine)').matches;
+	var HOURS = [[[540, 1020]], [], [], [[540, 1020]], [[540, 1020]], [[540, 1020]], [[540, 1020]]], LO = 480, HI = 1080, WA = '34822019912';
+	var CARTA = [["Desayunos y brunch", "Breakfast and brunch", [["tostada", "Tostada de aguacate y huevo", "Avocado and egg toast", "Pan artesanal", "Artisan bread", null, "IG 2 Dec 2026"], ["iberico", "Tosta de ibérico", "Ibérico ham toast", "", "", null, "review"], ["pancakes", "Pancakes", "Pancakes", "Con fruta", "With fruit", null, "IG bio + photo"], ["bowl", "Bowl", "Bowl", "", "", null, "IG bio"], ["croissant", "Croissant", "Croissant", "", "", null, "review"]]], ["Sándwiches y arepas", "Sandwiches and arepas", [["cerdito", "Cerdito Deluxe + caña", "Cerdito Deluxe + small beer", "Novedad en la pizarra", "New on the board", "8,95", "board"], ["burger", "Hamburguesa Crispypan", "Crispypan burger", "«¡¡Pruébala ya!!»", "«Try it now!!»", null, "board"], ["truffi", "Truffi Chicken", "Truffi Chicken", "El sándwich del verano", "The summer sandwich", null, "IG 23 Jul 2026"], ["arepa-reina", "Arepa de reina pepiada", "Reina pepiada arepa", "Casera, recién hecha", "Homemade, freshly made", null, "board"], ["arepa-mechada", "Arepa de mechada", "Mechada arepa", "Casera, recién hecha", "Homemade, freshly made", null, "board"]]], ["Café, matcha y dulce", "Coffee, matcha and sweet", [["cafe", "Café", "Coffee", "", "", null, "IG bio"], ["matcha", "Matcha frío con mango", "Iced mango matcha", "Con leche y puré de mango", "With milk and mango purée", null, "IG 9 Dec 2026"], ["batido", "Batido", "Milkshake", "", "", null, "review"], ["cafe-postre", "Café y postre", "Coffee and dessert", "De la pizarra", "From the board", null, "board"]]]];
+	var lang = 'es';
+	var T = {
+		es: { open: 'Abierto', closed: 'Cerrado', closes: 'hasta las ', opensToday: 'abre hoy a las ', opensOn: 'abre el ', at: ' a las ', now: 'ahora',
+			days: ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'], added: ' → a tu pedido', removed: ' fuera del pedido',
+			llevar: 'Para llevar', mesa: 'Mesa para ', none: '— aún nada —', ask: 'te lo confirmamos', ask2: 'precio: te lo confirmamos' },
+		en: { open: 'Open', closed: 'Closed', closes: 'until ', opensToday: 'opens today at ', opensOn: 'opens ', at: ' at ', now: 'now',
+			days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], added: ' → into your order', removed: ' out of the order',
+			llevar: 'To take away', mesa: 'Table for ', none: '— nothing yet —', ask: 'we confirm it', ask2: 'price: we confirm it' }
+	};
+	var hm = function (m) { return Math.floor(m / 60) + ':' + ('0' + (m % 60)).slice(-2); };
+	var buzz = function (ms) { if (motion && navigator.vibrate) try { navigator.vibrate(ms); } catch (x) {} };
+
+	/* ---- idle: loops stop 12 s after the last touch, and whenever the tab is hidden ---- */
+	var idleT, idle = false;
+	function wake() {
+		if (idle) { idle = false; root.classList.remove('idle'); }
+		clearTimeout(idleT); idleT = setTimeout(function () { idle = true; root.classList.add('idle'); }, 12000);
+	}
+	['pointerdown', 'pointermove', 'keydown', 'scroll', 'wheel', 'touchstart'].forEach(function (e) { W.addEventListener(e, wake, { passive: true }); });
+	d.addEventListener('visibilitychange', function () { if (d.hidden) { idle = true; root.classList.add('idle'); } else wake(); });
+	W.addEventListener('blur', function () { idle = true; root.classList.add('idle'); });
+	wake();
+	var offIO = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('off', !e.isIntersecting); }); });
+	$$('.hero, .ch').forEach(function (s) { offIO.observe(s); });
+
+	/* ---- Canary time ---- */
+	function canary(date) {
+		var p = {};
+		new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false })
+			.formatToParts(date || new Date()).forEach(function (x) { p[x.type] = x.value; });
+		return { dow: { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[p.weekday], min: (+p.hour % 24) * 60 + (+p.minute), h: ('0' + (+p.hour % 24)).slice(-2), m: p.minute };
+	}
+	function status() {
+		var n = canary(), today = HOURS[n.dow] || [], i, k;
+		for (i = 0; i < today.length; i++) if (n.min >= today[i][0] && n.min < today[i][1]) return { open: true, until: today[i][1] };
+		for (i = 0; i < today.length; i++) if (n.min < today[i][0]) return { open: false, today: true, at: today[i][0] };
+		for (k = 1; k <= 7; k++) { var dw = (n.dow + k) % 7; if ((HOURS[dw] || []).length) return { open: false, day: dw, at: HOURS[dw][0][0] }; }
+		return { open: false };
+	}
+	function statusText(s, t) {
+		var detail = s.open ? t.closes + hm(s.until) : s.today ? t.opensToday + hm(s.at) : s.day != null ? t.opensOn + t.days[s.day] + t.at + hm(s.at) : '';
+		return { w: s.open ? t.open : t.closed, d: detail };
+	}
+	function renderClock() {
+		var n = canary(), s = status(), t = T[lang], st = statusText(s, t);
+		$$('[data-clock]').forEach(function (el) { el.innerHTML = n.h + '<span class="cl-c">:</span>' + n.m; });
+		$$('[data-status]').forEach(function (el) { el.innerHTML = '<b>' + st.w + '</b>' + st.d; el.classList.toggle('open', s.open); });
+		var cs = $('[data-card-st]');
+		if (cs) { cs.innerHTML = '<i></i>' + st.w + '<span>' + st.d + '</span>'; cs.classList.toggle('open', s.open); }
+		var tb = $('[data-st]'); if (tb) { tb.classList.toggle('open', s.open); $('[data-st-w]', tb).textContent = st.w; }
+		$$('#week li').forEach(function (li) {
+			var on = +li.getAttribute('data-d') === n.dow, tr = $('.track', li), old = $('.now', li);
+			li.classList.toggle('today', on);
+			if (old) old.remove();
+			if (on && n.min >= LO && n.min <= HI) {
+				var m = d.createElement('span'); m.className = 'now'; m.setAttribute('data-l', t.now);
+				m.style.setProperty('--now', ((n.min - LO) / (HI - LO)).toFixed(4)); tr.appendChild(m);
+			}
+		});
+	}
+	function minuteTick() { renderClock(); setTimeout(minuteTick, 60500 - Date.now() % 60000); }
+
+	/* ---- language ---- */
+	function setLang(l) {
+		lang = l; root.lang = l;
+		$$('[data-en]').forEach(function (el) {
+			if (el.dataset.es == null) el.dataset.es = el.innerHTML;
+			el.innerHTML = l === 'en' ? el.getAttribute('data-en') : el.dataset.es;
+		});
+		$$('[data-en-label]').forEach(function (el) {
+			if (el.dataset.esLabel == null) el.dataset.esLabel = el.getAttribute('aria-label') || '';
+			el.setAttribute('aria-label', l === 'en' ? el.getAttribute('data-en-label') : el.dataset.esLabel);
+		});
+		$$('[data-en-alt]').forEach(function (el) {
+			if (el.dataset.esAlt == null) el.dataset.esAlt = el.getAttribute('alt');
+			el.setAttribute('alt', l === 'en' ? el.getAttribute('data-en-alt') : el.dataset.esAlt);
+		});
+		$$('[data-en-ph]').forEach(function (el) {
+			if (el.dataset.esPh == null) el.dataset.esPh = el.getAttribute('placeholder');
+			el.setAttribute('placeholder', l === 'en' ? el.getAttribute('data-en-ph') : el.dataset.esPh);
+		});
+		$$('[data-tr]').forEach(function (el) { el.hidden = l !== 'en'; });
+		$$('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lang') === l ? 'true' : 'false'); });
+		renderClock(); buildDays(); renderTicket(); typedReset();
+		try { var u = new URL(location.href); if (l === 'en') u.searchParams.set('lang', 'en'); else u.searchParams.delete('lang'); history.replaceState(null, '', u); } catch (e) {}
+	}
+	$$('.lang button').forEach(function (b) { b.addEventListener('click', function () { if (b.getAttribute('data-lang') !== lang) setLang(b.getAttribute('data-lang')); }); });
+
+	/* ---- typed word ---- */
+	var tw = $('.typed-w'), words = JSON.parse($('.typed').getAttribute('data-words')), wi = 0, typT;
+	function typedReset() { clearTimeout(typT); wi = 0; tw.textContent = words[0][lang === 'en' ? 1 : 0]; if (motion) typT = setTimeout(typeNext, 4200); }
+	function typeNext() {
+		if (idle || $('.hero').classList.contains('off')) { typT = setTimeout(typeNext, 1500); return; }
+		var nxt = words[(wi + 1) % words.length][lang === 'en' ? 1 : 0];
+		(function del() {
+			if (tw.textContent.length) { tw.textContent = tw.textContent.slice(0, -1); typT = setTimeout(del, 45); return; }
+			wi = (wi + 1) % words.length; var k = 0;
+			(function add() { if (k < nxt.length) { tw.textContent = nxt.slice(0, ++k); typT = setTimeout(add, 80); } else typT = setTimeout(typeNext, 2400); })();
+		})();
+	}
+
+	/* ---- particles (crumbs, steam, sparks): a handful of elements, Web Animations, removed when done ---- */
+	function burst(kind, x, y, host, n) {
+		if (!motion || !d.body.animate) return;
+		host = host || d.body;
+		var hr = host === d.body ? { left: 0, top: 0 } : host.getBoundingClientRect();
+		for (var i = 0; i < n; i++) {
+			var p = d.createElement('i'), a, frames, dur;
+			p.className = host === d.body ? 'crumb' : 'spark ' + kind;
+			var px = x - hr.left, py = y - hr.top;
+			if (kind === 'st') {
+				dur = 1300 + Math.random() * 500; var sx = px + (i - n / 2) * 12;
+				frames = [{ transform: 'translate(' + sx + 'px,' + py + 'px) scaleY(.4)', opacity: 0 }, { transform: 'translate(' + (sx + 6) + 'px,' + (py - 40) + 'px) scaleY(1)', opacity: .9, offset: .35 }, { transform: 'translate(' + (sx - 8) + 'px,' + (py - 110) + 'px) scaleY(1.3)', opacity: 0 }];
+			} else if (kind === 'sp') {
+				dur = 900 + Math.random() * 400; a = Math.random() * Math.PI * 2; var r = 40 + Math.random() * 70;
+				frames = [{ transform: 'translate(' + px + 'px,' + py + 'px) scale(0) rotate(0)', opacity: 1 }, { transform: 'translate(' + (px + Math.cos(a) * r) + 'px,' + (py + Math.sin(a) * r) + 'px) scale(1) rotate(180deg)', opacity: 1, offset: .6 }, { transform: 'translate(' + (px + Math.cos(a) * r * 1.2) + 'px,' + (py + Math.sin(a) * r * 1.2) + 'px) scale(0) rotate(260deg)', opacity: 0 }];
+			} else {
+				dur = 800 + Math.random() * 500; a = -Math.PI / 2 + (Math.random() - .5) * 2.4; var v = 50 + Math.random() * 90, gx = px + Math.cos(a) * v, gy = py + Math.sin(a) * v;
+				frames = [{ transform: 'translate(' + px + 'px,' + py + 'px) rotate(0)' }, { transform: 'translate(' + gx + 'px,' + gy + 'px) rotate(200deg)', offset: .4, easing: 'ease-in' }, { transform: 'translate(' + (gx + Math.cos(a) * 20) + 'px,' + (gy + 160) + 'px) rotate(420deg)', opacity: 0 }];
+			}
+			host.appendChild(p);
+			p.animate(frames, { duration: dur, easing: 'cubic-bezier(.2,.7,.3,1)' }).onfinish = (function (el) { return function () { el.remove(); }; })(p);
+		}
+	}
+
+	/* ---- the sign: each neon word can be switched on again; pan crunches, café steams, sueños sparkles ---- */
+	var hero = $('.hero'), hint = $('.hint'), hinted = false;
+	$$('.tube').forEach(function (t) {
+		t.addEventListener('click', function () {
+			var r = t.getBoundingClientRect(), k = t.getAttribute('data-tube');
+			t.classList.remove('buzz'); void t.offsetWidth; t.classList.add('buzz');
+			setTimeout(function () { t.classList.remove('buzz'); }, 520);
+			if (k === 'pan') burst('cr', r.left + r.width / 2, r.top + r.height * .5, hero, 16);
+			if (k === 'cafe') burst('st', r.left + r.width / 2, r.top + r.height * .25, hero, 5);
+			if (k === 'suenos') burst('sp', r.left + r.width / 2, r.top + r.height / 2, hero, 12);
+			buzz(10);
+			if (!hinted) { hinted = true; setTimeout(function () { hint.classList.add('gone'); }, 1500); }
+		});
+	});
+	/* now and then a tube buzzes by itself, only while someone is looking at the hero */
+	var tubes = $$('.tube'), buzzT;
+	function selfBuzz() {
+		if (!idle && !hero.classList.contains('off') && root.classList.contains('done')) {
+			var t = tubes[Math.floor(Math.random() * tubes.length)];
+			t.classList.remove('buzz'); void t.offsetWidth; t.classList.add('buzz'); setTimeout(function () { t.classList.remove('buzz'); }, 520);
+		}
+		buzzT = setTimeout(selfBuzz, 7000 + Math.random() * 5000);
+	}
+	/* the plaque: tap it and the letters pop like toast */
+	var plaque = $('#plaque');
+	plaque.addEventListener('click', function () { if (!motion) return; plaque.classList.remove('toast'); void plaque.offsetWidth; plaque.classList.add('toast'); var r = plaque.getBoundingClientRect(); burst('cr', r.left + r.width / 2, r.top + 10, hero, 10); });
+
+	/* ---- the opening ---- */
+	function begin() {
+		root.classList.add('go');
+		setTimeout(function () { root.classList.add('done'); }, 3200);
+		if (motion) buzzT = setTimeout(selfBuzz, 9000);
+	}
+	if (motion) {
+		var started = false, start = function () { if (!started) { started = true; void root.offsetWidth; requestAnimationFrame(function () { requestAnimationFrame(begin); }); } };
+		var first = $('.t-pan .on');
+		if (first.complete) start(); else { first.addEventListener('load', start); first.addEventListener('error', start); setTimeout(start, 700); }
+	} else root.classList.add('go', 'done');
+
+	/* ---- the warm light that follows the mouse over dark walls (and the finger on the hero) ---- */
+	var glow = $('#glow'), gx = 0, gy = 0, gRaf = 0, darks = $$('.hero, .ch-mesa, .ch-pizarra, .ch-ops, .ch-hora');
+	function gMove() { gRaf = 0; glow.style.transform = 'translate(' + gx + 'px,' + gy + 'px)'; }
+	if (motion) {
+		W.addEventListener('pointermove', function (e) {
+			if (e.pointerType !== 'mouse' && !e.target.closest('.hero')) { glow.classList.remove('on'); return; }
+			gx = e.clientX; gy = e.clientY;
+			var over = e.target.closest && darks.some(function (s) { return s.contains(e.target); });
+			glow.classList.toggle('on', !!over);
+			if (!gRaf) gRaf = requestAnimationFrame(gMove);
+		}, { passive: true });
+		W.addEventListener('pointerup', function (e) { if (e.pointerType !== 'mouse') setTimeout(function () { glow.classList.remove('on'); }, 300); }, { passive: true });
+	}
+
+	/* ---- reveals ---- */
+	var rv = new IntersectionObserver(function (es) {
+		es.forEach(function (e) {
+			if (!e.isIntersecting) return;
+			e.target.classList.add('in'); rv.unobserve(e.target);
+			if (e.target.id === 'field') setTimeout(windAll, 1500);
+			if (e.target.id === 'board') dustRun();
+			if (e.target.id === 'stack-w') $('#ingr').classList.add('in');
+		});
+	}, { rootMargin: '0px 0px -14% 0px', threshold: .04 });
+	$$('[data-rv], [data-score]').forEach(function (el) { rv.observe(el); });
+
+	/* ---- odometers ---- */
+	function odoPrep(el) {
+		var v = el.getAttribute('data-v');
+		el.innerHTML = v.split('').map(function (ch, i) {
+			if (!/\d/.test(ch)) return '<span>' + ch + '</span>';
+			var col = ''; for (var k = 0; k <= 9; k++) col += '<span>' + k + '</span>';
+			return '<span class="col-d" style="--i:' + i + '" data-n="' + ch + '">' + col + '</span>';
+		}).join('');
+		el.setAttribute('aria-label', v); el.setAttribute('role', 'img');
+		el.style.cssText = 'display:inline-flex;overflow:hidden;height:1em;line-height:1';
+		$$('.col-d', el).forEach(function (c) { c.style.cssText = 'display:flex;flex-direction:column;transition:transform 2s cubic-bezier(.2,.9,.1,1) ' + (c.style.getPropertyValue('--i') * .14 + .3) + 's'; });
+		$$('span', el).forEach(function (s) { if (!s.classList.contains('col-d')) s.style.height = '1em'; });
+	}
+	function odo(el) {
+		if (el.dataset.ran || !motion) return; el.dataset.ran = 1;
+		$$('.col-d', el).forEach(function (c) { c.style.transform = 'translateY(-' + c.getAttribute('data-n') + 'em)'; });
+		setTimeout(function () { el.textContent = el.getAttribute('data-v'); el.removeAttribute('role'); el.removeAttribute('aria-label'); el.style.cssText = ''; }, 2900);
+	}
+	if (motion) { $$('.odo').forEach(odoPrep); var oIO = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { odo(e.target); oIO.unobserve(e.target); } }); }, { rootMargin: '0px 0px -10% 0px' }); $$('.odo').forEach(function (el) { oIO.observe(el); }); }
+
+	/* ---- chips: each one does its little thing ---- */
+	$$('.chip').forEach(function (c) { c.addEventListener('click', function () { c.classList.remove('wag'); void c.offsetWidth; c.classList.add('wag'); buzz(8); }); });
+
+	/* ---- the wheat: damped pendulums; the pointer is the wind, one loop runs only while something sways ---- */
+	var field = $('#field'), ears = $$('.ear', field).map(function (el) { return { el: el, a: 0, v: 0, r0: parseFloat(el.style.getPropertyValue('--r0')) || 0 }; }), eRaf = 0, lastX = null;
+	function earLoop() {
+		eRaf = 0; var any = false;
+		ears.forEach(function (p) {
+			if (!p.el.classList.contains('moving')) return;
+			p.v += -p.a * .05 - p.v * .07; p.a += p.v;
+			if (Math.abs(p.a) < .05 && Math.abs(p.v) < .02) { p.a = p.v = 0; p.el.style.transform = ''; p.el.classList.remove('moving'); return; }
+			p.el.style.transform = 'rotate(' + (p.r0 + p.a).toFixed(2) + 'deg)'; any = true;
+		});
+		if (any) eRaf = requestAnimationFrame(earLoop);
+	}
+	function pushEar(p, f) { if (!motion) return; p.el.classList.add('moving'); p.v = Math.max(-6, Math.min(6, p.v + f)); if (!eRaf) eRaf = requestAnimationFrame(earLoop); }
+	function windAll() { ears.forEach(function (p, i) { setTimeout(function () { pushEar(p, 2.2); }, i * 45); }); }
+	if (motion) {
+		field.addEventListener('pointermove', function (e) {
+			var dx = lastX == null ? 0 : e.clientX - lastX; lastX = e.clientX;
+			if (!dx) return;
+			ears.forEach(function (p) { var r = p.el.getBoundingClientRect(), dist = Math.abs(r.left + r.width / 2 - e.clientX); if (dist < 50) pushEar(p, Math.max(-3, Math.min(3, dx * .25)) * (1 - dist / 50)); });
+		}, { passive: true });
+		field.addEventListener('pointerleave', function () { lastX = null; });
+		field.addEventListener('pointerdown', function (e) { lastX = e.clientX; ears.forEach(function (p) { var r = p.el.getBoundingClientRect(), dist = Math.abs(r.left + r.width / 2 - e.clientX); if (dist < 70) pushEar(p, (r.left + r.width / 2 < e.clientX ? -1 : 1) * 4 * (1 - dist / 70)); }); buzz(6); });
+	}
+
+	/* ---- the plate: drag to spin it (inertia), and scrolling turns it a little ---- */
+	var pw = $('#plato'), pl = $('.plato', pw), ang = 0, av = 0, pRaf = 0, dragging = false, lastA = 0, lastT = 0, turns = 0, scrollA = 0;
+	function angAt(e) { var r = pw.getBoundingClientRect(); return Math.atan2(e.clientY - (r.top + r.height / 2), e.clientX - (r.left + r.width / 2)) * 180 / Math.PI; }
+	function plDraw() { pl.style.transform = 'rotate(' + (ang + scrollA).toFixed(2) + 'deg)'; var t = Math.floor(Math.abs(ang) / 360); if (t !== turns) { turns = t; $('#vueltas').textContent = turns; buzz(5); } }
+	function plLoop() {
+		pRaf = 0; if (dragging) return;
+		av *= .965; ang += av; plDraw();
+		if (Math.abs(av) > .05) pRaf = requestAnimationFrame(plLoop);
+	}
+	if (motion) {
+		pw.addEventListener('pointerdown', function (e) { dragging = true; pw.setPointerCapture(e.pointerId); lastA = angAt(e); lastT = performance.now(); av = 0; });
+		pw.addEventListener('pointermove', function (e) {
+			if (!dragging) return;
+			var a = angAt(e), da = a - lastA; if (da > 180) da -= 360; if (da < -180) da += 360;
+			var now = performance.now(), dt = Math.max(8, now - lastT);
+			ang += da; av = av * .5 + (da / dt * 16) * .5; lastA = a; lastT = now; plDraw();
+		});
+		var endDrag = function () { if (!dragging) return; dragging = false; av = Math.max(-40, Math.min(40, av)); if (!pRaf) pRaf = requestAnimationFrame(plLoop); };
+		pw.addEventListener('pointerup', endDrag); pw.addEventListener('pointercancel', endDrag);
+		var sRaf = 0;
+		W.addEventListener('scroll', function () { if (sRaf) return; sRaf = requestAnimationFrame(function () { sRaf = 0; var r = pw.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; scrollA = (innerHeight - r.top) * .12; if (!dragging && !pRaf) plDraw(); }); }, { passive: true });
+	}
+	/* dish reel dots (phones) */
+	var dishes = $('#dishes'), ddots = $$('.dish-dots i');
+	if (dishes && ddots.length) dishes.addEventListener('scroll', function () {
+		var c = $$('.dish', dishes), mid = dishes.scrollLeft + dishes.clientWidth / 2, best = 0, bd = 1e9;
+		c.forEach(function (x, i) { var dd = Math.abs(x.offsetLeft + x.offsetWidth / 2 - mid); if (dd < bd) { bd = dd; best = i; } });
+		ddots.forEach(function (x, i) { x.classList.toggle('on', i === best); });
+	}, { passive: true });
+
+	/* ---- the Truffi Chicken: layers drop in; tap one; build it again ---- */
+	var stack = $('#stack'), ingr = $$('#ingr li');
+	$$('.lay', stack).forEach(function (l, i) {
+		l.addEventListener('click', function () {
+			l.classList.remove('wob'); void l.offsetWidth; l.classList.add('wob');
+			ingr.forEach(function (li, j) { li.classList.toggle('hl', j === i); });
+			buzz(8);
+		});
+	});
+	$('#rebuild').addEventListener('click', function () {
+		if (!motion) return;
+		stack.classList.add('apart');
+		setTimeout(function () { stack.classList.add('re'); stack.classList.remove('apart'); setTimeout(function () { stack.classList.remove('re'); }, 1500); }, 650);
+		ingr.forEach(function (li) { li.classList.remove('hl'); });
+	});
+
+	/* ---- the matcha: tap to stir ---- */
+	var vaso = $('#vaso'), stirs = 0;
+	vaso.addEventListener('click', function () {
+		stirs++; $('#stirs').textContent = stirs;
+		if (!motion) return;
+		vaso.classList.remove('stir'); void vaso.offsetWidth; vaso.classList.add('stir');
+		setTimeout(function () { vaso.classList.remove('stir'); }, 2500);
+		buzz([6, 40, 6]);
+	});
+
+	/* ---- the chalkboard: chalk dust while it writes; tap a line, it gets circled and goes into the order ---- */
+	function dustRun() {
+		if (!motion) return;
+		var b = $('#board'); if (!b || !b.animate) return;
+		for (var i = 0; i < 18; i++) (function (k) {
+			setTimeout(function () {
+				var r = b.getBoundingClientRect(), s = d.createElement('i'); s.className = 'dust';
+				var x = 30 + Math.random() * (r.width - 60), y = 80 + (k / 18) * (r.height - 140);
+				b.appendChild(s);
+				s.animate([{ transform: 'translate(' + x + 'px,' + y + 'px)', opacity: .9 }, { transform: 'translate(' + (x + (Math.random() - .5) * 30) + 'px,' + (y + 50 + Math.random() * 40) + 'px)', opacity: 0 }], { duration: 1200, easing: 'ease-in' }).onfinish = function () { s.remove(); };
+			}, 400 + k * 110);
+		})(i);
+	}
+	var nCircled = 0;
+	$$('.b-line[data-add]').forEach(function (b) {
+		b.addEventListener('click', function () {
+			var on = !b.classList.contains('circled');
+			b.classList.toggle('circled', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+			nCircled += on ? 1 : -1; $('#circled').textContent = nCircled;
+			var id = b.getAttribute('data-add');
+			setQty(id, on ? Math.max(1, qty[id] || 0) : 0, b);
+		});
+	});
+
+	/* ---- the turbines: they turn when you scroll (the scroll is the wind), and stop when you stop ---- */
+	var rotors = $$('#turbines .rotor'), rA = rotors.map(function () { return Math.random() * 120; }), lastY = W.scrollY, tRaf = 0, tVel = 0, loc = $('#local');
+	function tLoop() {
+		tRaf = 0; tVel *= .94;
+		rotors.forEach(function (r, i) { rA[i] += tVel * (1 + i * .13); r.style.transform = 'rotate(' + rA[i].toFixed(1) + 'deg)'; });
+		if (Math.abs(tVel) > .05) tRaf = requestAnimationFrame(tLoop);
+	}
+	rotors.forEach(function (r, i) { r.style.transform = 'rotate(' + rA[i] + 'deg)'; });
+	if (motion) W.addEventListener('scroll', function () {
+		var y = W.scrollY, dy = y - lastY; lastY = y;
+		if (loc.classList.contains('off')) return;
+		tVel = Math.max(-16, Math.min(16, tVel + dy * .08));
+		if (!tRaf) tRaf = requestAnimationFrame(tLoop);
+	}, { passive: true });
+
+	/* ---- hotspots ---- */
+	$$('[data-pins]').forEach(function (fig) {
+		var pins = $$('.pin', fig), legs = $$('.legend button', fig.parentNode);
+		function pick(i) {
+			var on = pins[i].getAttribute('aria-pressed') !== 'true';
+			pins.forEach(function (p, j) { p.setAttribute('aria-pressed', on && j === i ? 'true' : 'false'); });
+			legs.forEach(function (b, j) { b.setAttribute('aria-pressed', on && j === i ? 'true' : 'false'); });
+		}
+		pins.forEach(function (p, i) { p.addEventListener('click', function () { pick(i); }); });
+		legs.forEach(function (b, i) { b.addEventListener('click', function () { pick(i); }); });
+	});
+
+	/* ---- the order: carta steppers, day + time, the ticket that a toaster prints ---- */
+	var sec = $('#pedido'), mode = 'llevar', people = 2, qty = {}, sel = { day: null, time: null }, days = [], items = {};
+	CARTA.forEach(function (c) { c[2].forEach(function (it) { items[it[0]] = it; }); });
+	function name(it) { return lang === 'en' ? it[2] : it[1]; }
+	var added = $('#added'), addT;
+	function toastMsg(s) { added.textContent = s; added.classList.add('on'); clearTimeout(addT); addT = setTimeout(function () { added.classList.remove('on'); }, 1600); }
+	function fly(from) {
+		if (!motion || !d.body.animate || !from) return;
+		var a = from.getBoundingClientRect(), b = $('#tk').getBoundingClientRect();
+		if (b.top > innerHeight || b.bottom < 0) b = $('#bag').getBoundingClientRect();
+		if (!b.width) return;
+		var f = d.createElement('i'); f.className = 'fly'; d.body.appendChild(f);
+		var x0 = a.left + a.width / 2, y0 = a.top + a.height / 2, x1 = b.left + b.width / 2, y1 = b.top + 30;
+		f.animate([{ transform: 'translate(' + x0 + 'px,' + y0 + 'px) scale(1)' }, { transform: 'translate(' + ((x0 + x1) / 2) + 'px,' + (Math.min(y0, y1) - 120) + 'px) scale(1.3)', offset: .5 }, { transform: 'translate(' + x1 + 'px,' + y1 + 'px) scale(.4)', opacity: .3 }], { duration: 750, easing: 'cubic-bezier(.4,0,.2,1)' }).onfinish = function () { f.remove(); };
+	}
+	function setQty(id, n, from) {
+		var before = qty[id] || 0; n = Math.max(0, Math.min(9, n)); qty[id] = n;
+		var row = $('.item[data-id="' + id + '"]');
+		if (row) { $('output', row).textContent = n; $('.mi', row).disabled = n === 0; row.classList.toggle('has', n > 0); }
+		if (n > before) { fly(from); toastMsg(name(items[id]) + T[lang].added); buzz(8); }
+		else if (n === 0 && before > 0 && from && from.classList.contains('b-line')) toastMsg(name(items[id]) + T[lang].removed);
+		$$('.b-line[data-add="' + id + '"]').forEach(function (b) { b.classList.toggle('circled', n > 0); b.setAttribute('aria-pressed', n > 0 ? 'true' : 'false'); });
+		nCircled = $$('.b-line.circled').length; $('#circled').textContent = nCircled;
+		renderTicket(true);
+	}
+	$$('.item').forEach(function (row) {
+		var id = row.getAttribute('data-id');
+		$('.pl', row).addEventListener('click', function (e) { setQty(id, (qty[id] || 0) + 1, e.currentTarget); });
+		$('.mi', row).addEventListener('click', function () { setQty(id, (qty[id] || 0) - 1); });
+	});
+	$$('.mode button').forEach(function (b) {
+		b.addEventListener('click', function () {
+			mode = b.getAttribute('data-m'); sec.setAttribute('data-mode', mode);
+			$$('.mode button').forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+			buildTimes(); renderTicket();
+		});
+	});
+	$('#pp-m').addEventListener('click', function () { people = Math.max(1, people - 1); $('#pp').textContent = people; renderTicket(); });
+	$('#pp-p').addEventListener('click', function () { people = Math.min(20, people + 1); $('#pp').textContent = people; renderTicket(); });
+	function nextDays() {
+		var out = [], k = 0, now = canary();
+		while (out.length < 6 && k < 14) {
+			var dt = new Date(Date.now() + k * 864e5), c = canary(dt), sl = HOURS[c.dow] || []; k++;
+			if (!sl.length) continue;
+			if (k === 1 && now.min > sl[0][1] - 45) continue;
+			var f = function (l, o) { o.timeZone = 'Atlantic/Canary'; return new Intl.DateTimeFormat(l, o).format(dt); };
+			out.push({
+				es: k === 1 ? 'Hoy' : k === 2 ? 'Mañana' : f('es-ES', { weekday: 'short', day: 'numeric' }).replace(/\./g, ''),
+				en: k === 1 ? 'Today' : k === 2 ? 'Tomorrow' : f('en-GB', { weekday: 'short', day: 'numeric' }),
+				longEs: f('es-ES', { weekday: 'long', day: 'numeric', month: 'long' }).replace(',', ''),
+				longEn: f('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }).replace(',', ''),
+				msg: (k === 1 ? 'hoy, ' : k === 2 ? 'mañana, ' : '') + 'el ' + f('es-ES', { weekday: 'long', day: 'numeric', month: 'long' }).replace(',', ''),
+				today: k === 1, open: sl[0][0], close: sl[0][1]
+			});
+		}
+		return out;
+	}
+	function buildDays() {
+		var prev = sel.day != null && days[sel.day] ? days[sel.day].longEs : null;
+		days = nextDays(); sel.day = null;
+		var box = $('#days'); box.innerHTML = '';
+		days.forEach(function (x, i) {
+			if (x.longEs === prev) sel.day = i;
+			var b = d.createElement('button'); b.type = 'button'; b.className = 'opt';
+			b.innerHTML = x[lang] + '<small>' + hm(x.open).replace(':00', '') + '–' + hm(x.close).replace(':00', '') + '</small>';
+			b.setAttribute('aria-pressed', sel.day === i ? 'true' : 'false');
+			b.addEventListener('click', function () { sel.day = sel.day === i ? null : i; $$('.opt', box).forEach(function (o, j) { o.setAttribute('aria-pressed', j === sel.day ? 'true' : 'false'); }); buildTimes(); renderTicket(); });
+			box.appendChild(b);
+		});
+		buildTimes();
+	}
+	function buildTimes() {
+		var box = $('#times'), dd = sel.day != null ? days[sel.day] : days[0], prev = sel.time; sel.time = null; box.innerHTML = '';
+		if (!dd) return;
+		var now = canary(), from = dd.open + (mode === 'llevar' ? 30 : 0), to = dd.close - (mode === 'llevar' ? 15 : 60);
+		for (var m = from; m <= to; m += 30) {
+			var past = sel.day != null && dd.today && m < now.min + 25;
+			var b = d.createElement('button'); b.type = 'button'; b.className = 'opt'; b.textContent = hm(m); b.setAttribute('data-m', m);
+			if (sel.day == null || past) b.disabled = true;
+			if (!b.disabled && prev === m) sel.time = m;
+			b.setAttribute('aria-pressed', sel.time === m ? 'true' : 'false');
+			b.addEventListener('click', function (e) { var v = +e.currentTarget.getAttribute('data-m'); sel.time = sel.time === v ? null : v; $$('.opt', box).forEach(function (o) { o.setAttribute('aria-pressed', +o.getAttribute('data-m') === sel.time ? 'true' : 'false'); }); renderTicket(); });
+			box.appendChild(b);
+		}
+	}
+	var nameIn = $('#f-name'), noteIn = $('#f-note');
+	nameIn.addEventListener('input', function () { renderTicket(); }); noteIn.addEventListener('input', function () { renderTicket(); });
+	function chosen() { return Object.keys(qty).filter(function (k) { return qty[k] > 0; }); }
+	function message() {
+		var nm = nameIn.value.trim(), nt = noteIn.value.trim(), list = chosen(), parts = ['Hola, Crispypan.'];
+		if (nm) parts.push('Soy ' + nm + '.');
+		var day = sel.day != null ? days[sel.day].msg : '', tm = sel.time != null ? 'a las ' + hm(sel.time) : '';
+		if (mode === 'mesa') {
+			parts.push('Quería reservar mesa para ' + people + (people === 1 ? ' persona' : ' personas') + (day ? ' ' + day : '') + (tm ? ', ' + tm : '') + '.');
+			if (list.length) parts.push('Si puede ser, dejamos pedido: ' + list.map(function (k) { return qty[k] + ' × ' + items[k][1]; }).join(', ') + '.');
+		} else {
+			parts.push('Quería pedir para llevar' + (list.length ? ': ' + list.map(function (k) { return qty[k] + ' × ' + items[k][1]; }).join(', ') : '') + '.');
+			if (day || tm) parts.push('Lo recojo ' + [day, tm].filter(Boolean).join(', ') + '.');
+		}
+		if (nt) parts.push('Nota: ' + nt + (/[.!?]$/.test(nt) ? '' : '.'));
+		parts.push(mode === 'mesa' ? '¿Tienen sitio? ¡Gracias!' : '¿Me confirman el precio y si está bien? ¡Gracias!');
+		return parts.join(' ');
+	}
+	var wasReady = false;
+	function renderTicket(printed) {
+		var t = T[lang], set = function (id, v) { var el = $(id); el.textContent = v || '—'; el.classList.toggle('dim', !v); };
+		$('#tk-mode').textContent = mode === 'mesa' ? t.mesa + people : t.llevar;
+		var list = chosen(), ul = $('#tk-lines');
+		ul.innerHTML = '';
+		if (!list.length) { var li0 = d.createElement('li'); li0.className = 'dim'; li0.textContent = t.none; ul.appendChild(li0); }
+		var total = 0, allPriced = list.length > 0;
+		list.forEach(function (k) {
+			var it = items[k], li = d.createElement('li'), a = d.createElement('span'), b = d.createElement('span');
+			a.textContent = qty[k] + ' × ' + name(it);
+			if (it[5]) { var p = parseFloat(it[5].replace(',', '.')) * qty[k]; total += p; b.textContent = p.toFixed(2).replace('.', ',') + ' €'; } else { allPriced = false; b.textContent = '·'; }
+			if (!printed) li.style.animation = 'none';
+			li.appendChild(a); li.appendChild(b); ul.appendChild(li);
+		});
+		set('#tk-day', sel.day != null && days[sel.day] ? (lang === 'en' ? days[sel.day].longEn : days[sel.day].longEs) : '');
+		set('#tk-time', sel.time != null ? hm(sel.time) : '');
+		set('#tk-name', nameIn.value.trim());
+		var tot = $('#tk-tot');
+		tot.lastElementChild.textContent = allPriced ? total.toFixed(2).replace('.', ',') + ' €' : list.length ? t.ask2 : '—';
+		tot.classList.toggle('dim', !allPriced);
+		var n = list.reduce(function (s, k) { return s + qty[k]; }, 0);
+		$('#bag-n').textContent = n;
+		$('#bag').classList.toggle('on', n > 0 && !tkVisible);
+		var msg = message(); $('#t-msg').textContent = msg;
+		$('#send').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+		var ready = sel.day != null && sel.time != null && (mode === 'mesa' || list.length > 0);
+		var st = $('#stamp');
+		st.textContent = lang === 'en' ? 'READY!' : '¡LISTO!';
+		if (ready && !wasReady) {
+			st.classList.add('on');
+			if (motion) { var tk = $('#tk'), to = $('#toaster'); to.classList.add('down'); setTimeout(function () { to.classList.remove('down'); tk.classList.remove('pop'); void tk.offsetWidth; tk.classList.add('pop'); var r = tk.getBoundingClientRect(); burst('cr', r.left + r.width / 2, r.top + 20, null, 0); }, 350); buzz(14); }
+		} else if (!ready) st.classList.remove('on');
+		wasReady = ready;
+	}
+	var tkVisible = false;
+	new IntersectionObserver(function (es) { tkVisible = es[0].isIntersecting; $('#bag').classList.toggle('on', !tkVisible && +$('#bag-n').textContent > 0); }).observe($('#tk'));
+	var tk = $('#tk');
+	tk.addEventListener('pointermove', function (e) { if (!motion) return; var r = tk.getBoundingClientRect(); tk.style.setProperty('--ty', ((e.clientX - r.left) / r.width - .5) * 12 + 'deg'); tk.style.setProperty('--tx', -((e.clientY - r.top) / r.height - .5) * 9 + 'deg'); });
+	tk.addEventListener('pointerleave', function () { tk.style.setProperty('--tx', '0deg'); tk.style.setProperty('--ty', '0deg'); });
+
+	/* ---- crumbs on every button press; magnetic buttons on desktop ---- */
+	$$('.btn').forEach(function (b) {
+		b.addEventListener('pointerdown', function (e) { burst('cr', e.clientX, e.clientY, null, 8); });
+	});
+	if (motion && fine) $$('.btn').forEach(function (b) {
+		b.addEventListener('pointermove', function (e) { var r = b.getBoundingClientRect(); b.style.transform = 'translate(' + ((e.clientX - r.left) / r.width - .5) * 8 + 'px,' + ((e.clientY - r.top) / r.height - .5) * 8 + 'px)'; });
+		b.addEventListener('pointerleave', function () { b.style.transform = ''; });
+	});
+
+	/* ---- lightbox ---- */
+	var lb = $('#lb'), lbImg = $('#lb-img'), lbCap = $('#lb-cap'), lastFocus;
+	$$('[data-zoom]').forEach(function (b) {
+		b.addEventListener('click', function () {
+			lastFocus = b; lbImg.src = b.getAttribute('data-zoom'); var im = $('img', b); lbImg.alt = im ? im.alt : '';
+			lbCap.textContent = lang === 'en' ? b.getAttribute('data-cap-en') : b.getAttribute('data-cap');
+			lb.classList.add('open'); $('#lb-x').focus();
+		});
+	});
+	function closeLb() { lb.classList.remove('open'); if (lastFocus) lastFocus.focus(); }
+	$('#lb-x').addEventListener('click', closeLb);
+	lb.addEventListener('click', function (e) { if (e.target === lb || e.target === lbImg) closeLb(); });
+	d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lb.classList.contains('open')) closeLb(); });
+
+	/* ---- map: Google only on request ---- */
+	$('#map-load').addEventListener('click', function () {
+		var f = d.createElement('iframe'); f.title = lang === 'en' ? 'Map: Crispypan' : 'Mapa: Crispypan'; f.loading = 'lazy'; f.referrerPolicy = 'no-referrer-when-downgrade';
+		f.src = 'https://www.google.com/maps?q=' + encodeURIComponent('Crispypan Coffee & Brunch, Centro Comercial El Faro, 38588 Porís de Abona') + '&output=embed';
+		var m = $('#map'); m.innerHTML = ''; m.appendChild(f);
+	});
+
+	/* ---- top bar, floating button ---- */
+	var tb = $('#topbar'), fab = $('#fab');
+	new IntersectionObserver(function (es) { var past = !es[0].isIntersecting; tb.classList.toggle('solid', past); fab.classList.toggle('on', past); }, { rootMargin: '-70% 0px 0px 0px' }).observe(hero);
+	if (!(W.CSS && CSS.supports && CSS.supports('animation-timeline: scroll()'))) {
+		var pr = 0;
+		W.addEventListener('scroll', function () { if (pr) return; pr = requestAnimationFrame(function () { pr = 0; var p = W.scrollY / Math.max(1, d.documentElement.scrollHeight - innerHeight); root.style.setProperty('--p', p.toFixed(4)); }); }, { passive: true });
+	}
+
+	/* ---- start ---- */
+	var q = new URLSearchParams(location.search);
+	if (q.get('lang') === 'en') setLang('en'); else { renderClock(); buildDays(); renderTicket(); typedReset(); }
+	minuteTick();
+})();
+</script>
+<!-- teide-reply-strip:start (29 Nov 2026). A small «¿Qué les parece? Escríbanme» strip so a business can answer Rodolfo in
+     one tap while its demo is on screen. Hidden on the first screen; slides up once they scroll past it or after 15 s;
+     × hides it for this visit only. It writes NOTHING to the visitor's device (no cookie / localStorage /
+     sessionStorage); it only READS localStorage teide_yo (set by the views snippet) so Rodolfo's taps never count.
+     A tap on either button sends one ping to the views counter with &e=cta (same slug and exclusions as the views
+     snippet). Follows the page's <html lang> live. The same line + button also sits under the footer.
+     Never on a client site or a showroom fixture: prospect demos only.
+     Source: demo-lane/shared/demo-reply-strip.snippet.html · inserted by demo-lane/tools/add_reply_strip.py from the
+     demo's business.json "reply_strip" block. Edit the block and re-run the tool; don't edit this copy by hand. -->
+<style>
+#trs-dock, #trs-end { --trs-gap: 10px; font-family: inherit; font-size: 13px; line-height: 1.3; color: var(--trs-fg); -webkit-font-smoothing: antialiased; }
+#trs-dock *, #trs-end * { box-sizing: border-box; }
+#trs-dock { position: fixed; z-index: 44; left: var(--trs-gap); right: var(--trs-gap); bottom: calc(var(--trs-gap) + var(--trs-lift, 0px)); margin: 0; transition: transform .5s cubic-bezier(.16, 1, .3, 1), bottom .3s ease, visibility 0s; }
+#trs-dock.trs-off { transform: translateY(calc(100% + 24px + var(--trs-gap) + var(--trs-lift, 0px))); visibility: hidden; transition: transform .35s ease-in, bottom .3s ease, visibility 0s linear .35s; }
+@media (prefers-reduced-motion: reduce) { #trs-dock, #trs-dock.trs-off { transition: none; } }
+@media (min-width: 760px) { #trs-dock { --trs-gap: 16px; left: auto; max-width: calc(100% - 32px); } }
+#trs-dock .trs-card, #trs-end .trs-card { display: flex; align-items: center; gap: 8px; margin: 0; padding: 5px 5px 5px 14px; border-radius: 999px; background: var(--trs-bg); color: var(--trs-fg); border: 1px solid var(--trs-line); box-shadow: 0 10px 30px -12px rgba(0, 0, 0, .45); }
+#trs-dock .trs-txt { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 1px; }
+#trs-dock .trs-l, #trs-end .trs-l { margin: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--trs-mute); font-size: 12.5px; font-weight: 400; letter-spacing: 0; text-transform: none; }
+#trs-dock .trs-l b, #trs-end .trs-l b { color: var(--trs-fg); font-weight: 600; }
+#trs-dock .trs-wide { display: none; }
+#trs-inc-d, #trs-inc-e { display: inline-flex; align-items: center; gap: 3px; min-height: 24px; margin: 0; padding: 0; border: 0; background: none; color: var(--trs-fg); font: inherit; font-size: 12.5px; font-weight: 600; text-decoration: underline; text-decoration-color: var(--trs-line); text-underline-offset: 3px; cursor: pointer; }
+#trs-inc-d svg, #trs-inc-e svg { width: 10px; height: 10px; transition: transform .2s; }
+#trs-inc-d[aria-expanded="true"] svg, #trs-inc-e[aria-expanded="true"] svg { transform: rotate(180deg); }
+#trs-dock .trs-go, #trs-end .trs-go { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 42px; margin: 0; padding: 0 14px; border-radius: 999px; background: var(--trs-btn-bg); color: var(--trs-btn-fg); font: inherit; font-size: 13.5px; font-weight: 600; line-height: 1; letter-spacing: 0; text-transform: none; text-decoration: none; white-space: nowrap; border: 0; box-shadow: none; }
+#trs-dock .trs-go svg, #trs-end .trs-go svg { width: 16px; height: 16px; flex: none; }
+#trs-dock .trs-go:focus-visible, #trs-end .trs-go:focus-visible, #trs-dock button:focus-visible, #trs-end button:focus-visible { outline: 2px solid var(--trs-fg); outline-offset: 2px; }
+#trs-dock .trs-x { flex: none; display: grid; place-items: center; width: 34px; height: 34px; margin: 0; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--trs-mute); font: inherit; cursor: pointer; }
+#trs-dock .trs-x svg { width: 14px; height: 14px; }
+#trs-dock .trs-x:hover { color: var(--trs-fg); }
+#trs-dock .trs-panel, #trs-end .trs-panel { margin: 0; padding: 14px 16px; border-radius: 16px; background: var(--trs-bg); color: var(--trs-fg); border: 1px solid var(--trs-line); box-shadow: 0 10px 30px -12px rgba(0, 0, 0, .45); font-size: 13.5px; line-height: 1.5; text-align: left; }
+#trs-dock .trs-panel { position: absolute; right: 0; bottom: calc(100% + 8px); width: min(420px, 100%); }
+#trs-dock .trs-panel p, #trs-end .trs-panel p { margin: 0; color: inherit; font-size: inherit; line-height: inherit; }
+#trs-dock .trs-panel b, #trs-end .trs-panel b { font-weight: 600; }
+#trs-dock .trs-panel[hidden], #trs-end .trs-panel[hidden] { display: none; }
+@media (min-width: 760px) {
+	#trs-dock .trs-txt { flex-direction: row; align-items: center; gap: 10px; }
+	#trs-dock .trs-wide { display: inline; }
+	#trs-dock .trs-narrow { display: none; }
+}
+@media (max-width: 759px) {
+	/* phones: × becomes a small badge on the card's corner so the line and «Qué incluye» keep their room */
+	#trs-dock { --trs-gap: 8px; }
+	#trs-dock .trs-card { padding-left: 14px; gap: 6px; }
+	#trs-dock .trs-x { position: absolute; top: -12px; right: -3px; width: 26px; height: 26px; background: var(--trs-bg); color: var(--trs-fg); border: 1px solid var(--trs-line); box-shadow: 0 4px 10px -4px rgba(0, 0, 0, .35); }
+	#trs-dock .trs-x::before { content: ""; position: absolute; inset: -8px; }
+	#trs-dock .trs-x svg { width: 10px; height: 10px; }
+	#trs-dock .trs-panel { bottom: calc(100% + 20px); }
+	#trs-dock .trs-l, #trs-inc-d { font-size: 11.5px; }
+}
+@media (max-width: 399px) { #trs-dock .trs-go svg { display: none; } #trs-dock .trs-go { padding: 0 11px; font-size: 13px; } }
+#trs-end .trs-by { display: block; white-space: nowrap; }
+#trs-end { display: block; clear: both; margin: 0; padding: 28px 16px calc(28px + var(--trs-endpad, 0px)); text-align: center; }
+#trs-end .trs-in { max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px; }
+#trs-end .trs-card { flex-wrap: wrap; justify-content: center; gap: 8px 14px; padding: 12px 14px; border-radius: 20px; }
+#trs-end .trs-l { white-space: normal; text-align: center; }
+</style>
+<script>
+(function () {
+	var C = {"name": "Crispypan", "short": "Crispypan", "register": "ustedes", "includes": false, "avoid": [".fab", "#bag"], "colors": {"bg": "#1f1c1b", "fg": "#fffaf1", "mute": "#cfc3ba", "line": "rgba(255,217,59,.3)", "btn_bg": "#ffd93b", "btn_fg": "#1c1817"}, "end_after": "footer.foot"};
+	var ENDPOINT = 'https://teide-demo-views.pages.dev/v', PHONE = '34643514240';
+	var d = document, root = d.documentElement;
+	var R = { ustedes: ['¿Qué les parece? Escríbanme', 'hemos visto', "we've seen"],
+		usted: ['¿Qué le parece? Escríbame', 'he visto', "I've seen"],
+		tu: ['¿Qué te parece? Escríbeme', 'he visto', "I've seen"] }[C.register] || null;
+	if (!R || !C.name) return;
+	var nb = function (s) { return s.replace(/ €/g, ' €'); };
+	var T = {
+		es: { wide: 'Muestra preparada para ', narrow: 'Muestra para ', by: ' · Rodolfo, Teide Digital', go: R[0], inc: 'Qué incluye',
+			msg: 'Hola Rodolfo, ' + R[1] + ' la muestra de ' + C.name + ' y…', x: 'Cerrar', aside: 'Rodolfo, Teide Digital',
+			panel: nb('<b>Qué incluye</b> — Web a medida de hasta 5 páginas, en español e inglés, con fotos reales de su negocio. Hosting, dominio, SEO local y la ficha de Google configurada. WhatsApp en un toque y cambios pequeños incluidos. <b>195 € de alta y 35 €/mes, sin permanencia.</b> Factura en regla, sin IGIC añadido. A los 12 meses pagados, la web es suya.') },
+		en: { wide: 'Sample made for ', narrow: 'Sample for ', by: ' · Rodolfo, Teide Digital', go: 'Like it? Message me', inc: "What's included",
+			msg: 'Hi Rodolfo, ' + R[2] + ' the sample for ' + C.name + ' and…', x: 'Close', aside: 'Rodolfo, Teide Digital',
+			panel: nb("<b>What's included</b> — A custom website of up to 5 pages, in Spanish and English, with real photos of your business. Hosting, domain, local SEO and your Google profile set up. One-tap WhatsApp and small changes included. <b>195 € setup and 35 €/month, no minimum term.</b> Proper invoice, no IGIC added. After 12 paid months, the website is yours.") }
+	};
+	var WA_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>';
+	var CARET = '<svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M1.5 6.5 5 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+	var X_SVG = '<svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 2l10 10M12 2 2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+	var col = C.colors || {};
+	var vars = '--trs-bg:' + (col.bg || '#fff') + ';--trs-fg:' + (col.fg || '#1a1a1a') + ';--trs-mute:' + (col.mute || '#555') +
+		';--trs-line:' + (col.line || 'rgba(0,0,0,.14)') + ';--trs-btn-bg:' + (col.btn_bg || '#1a1a1a') + ';--trs-btn-fg:' + (col.btn_fg || '#fff');
+	var el = function (tag, attrs, htmlStr) { var n = d.createElement(tag); for (var k in attrs) n.setAttribute(k, attrs[k]); if (htmlStr) n.innerHTML = htmlStr; return n; };
+	var txt = function (s) { return d.createTextNode(s); };
+	function build(id) {
+		var dock = id === 'd';
+		var box = el(dock ? 'aside' : 'div', { id: dock ? 'trs-dock' : 'trs-end', style: vars });
+		if (dock) box.className = 'trs-off';
+		var inner = dock ? box : box.appendChild(el('div', { 'class': 'trs-in' }));
+		var panel = null, inc = null;
+		if (C.includes) panel = el('div', { 'class': 'trs-panel', id: 'trs-panel-' + id, hidden: '' }), panel.appendChild(el('p', {}));
+		if (panel && dock) inner.appendChild(panel);
+		var card = inner.appendChild(el('div', { 'class': 'trs-card' }));
+		var tx = dock ? card.appendChild(el('div', { 'class': 'trs-txt' })) : card;
+		var l = tx.appendChild(el('p', { 'class': 'trs-l' }));
+		var wide = l.appendChild(el('span', { 'class': 'trs-wide' })), narrow = dock ? l.appendChild(el('span', { 'class': 'trs-narrow' })) : null;
+		if (C.includes) inc = tx.appendChild(el('button', { type: 'button', id: 'trs-inc-' + id, 'aria-expanded': 'false', 'aria-controls': 'trs-panel-' + id }));
+		var go = card.appendChild(el('a', { 'class': 'trs-go', target: '_blank', rel: 'noopener' }));
+		var x = dock ? card.appendChild(el('button', { type: 'button', 'class': 'trs-x' }, X_SVG)) : null;
+		if (panel && !dock) inner.appendChild(panel);
+		if (inc) {
+			inc.addEventListener('click', function () { var o = panel.hidden; panel.hidden = !o; inc.setAttribute('aria-expanded', String(o)); });
+			box.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { panel.hidden = true; inc.setAttribute('aria-expanded', 'false'); inc.focus(); } });
+		}
+		go.addEventListener('click', ping);
+		return { box: box, wide: wide, narrow: narrow, inc: inc, go: go, x: x, panel: panel };
+	}
+	function fill(u, t) {
+		u.wide.textContent = ''; u.wide.appendChild(txt(t.wide)); u.wide.appendChild(el('b', {})).textContent = C.name; u.wide.appendChild(el('span', { 'class': 'trs-by' })).textContent = u.narrow ? t.by : t.by.replace(/^ · /, '');
+		if (u.narrow) { u.narrow.textContent = ''; u.narrow.appendChild(txt(t.narrow)); u.narrow.appendChild(el('b', {})).textContent = C.short || C.name; }
+		if (u.inc) u.inc.innerHTML = '<span></span>' + CARET, u.inc.firstChild.textContent = t.inc;
+		if (u.panel) u.panel.firstChild.innerHTML = t.panel;
+		u.go.innerHTML = WA_SVG + '<span></span>'; u.go.lastChild.textContent = t.go;
+		u.go.href = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(t.msg);
+		if (u.x) u.x.setAttribute('aria-label', t.x);
+		if (u.box.id === 'trs-dock') u.box.setAttribute('aria-label', t.aside);
+	}
+	function ping() {
+		try {
+			if (new URLSearchParams(location.search).get('yo') === '1') return;
+			if (localStorage.getItem('teide_yo') === '1') return;
+		} catch (e) {}
+		if (navigator.webdriver) return;
+		var m = location.pathname.match(/\/teide-demos\/([a-z0-9][a-z0-9-]*)/i);
+		var slug = (root.getAttribute('data-demo') || (m && m[1]) || '').toLowerCase();
+		if (!/^[a-z0-9][a-z0-9-]{0,59}$/.test(slug)) return;
+		var url = ENDPOINT + '?d=' + encodeURIComponent(slug) + '&e=cta';
+		try { if (navigator.sendBeacon && navigator.sendBeacon(url)) return; } catch (e) {}
+		try { fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true }); } catch (e) {}
+	}
+	var D = build('d'), E = build('e');
+	var render = function () { var t = T[/^en/i.test(root.lang) ? 'en' : 'es']; fill(D, t); fill(E, t); };
+	render();
+	new MutationObserver(render).observe(root, { attributes: true, attributeFilter: ['lang'] });
+	// the copy goes right after the page's own footer (inside its column), else at the end of <body>
+	var foot = null;
+	try { foot = C.end_after ? d.querySelector(C.end_after) : null; } catch (e) {}
+	if (!foot) [].forEach.call(d.querySelectorAll('footer'), function (f) { if (!f.closest('blockquote, article, figure, section')) foot = f; });
+	if (foot && foot.parentNode) foot.parentNode.insertBefore(E.box, foot.nextSibling); else d.body.appendChild(E.box);
+	d.body.appendChild(D.box);
+
+	// visible = it has slid up, × wasn't pressed this visit, and the copy under the footer isn't on screen
+	var shown = false, closed = false, endIn = false, covered = false;
+	function update() {
+		var on = shown && !closed && !endIn && !covered;
+		D.box.classList.toggle('trs-off', !on);
+		D.box.inert = !on;
+		if (!on && D.panel && !D.panel.hidden) { D.panel.hidden = true; D.inc.setAttribute('aria-expanded', 'false'); }
+		if (on) track();
+	}
+	D.x.addEventListener('click', function () { closed = true; update(); });
+	function onScroll() { if (scrollY > innerHeight * 0.9) reveal(); }
+	var t15 = setTimeout(reveal, 15000);
+	function reveal() { if (shown) return; shown = true; clearTimeout(t15); removeEventListener('scroll', onScroll); update(); }
+	addEventListener('scroll', onScroll, { passive: true });
+	onScroll();
+	if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { endIn = es[es.length - 1].isIntersecting; update(); }).observe(E.box);
+
+	// never cover the demo's own floating buttons: lift the strip above any of C.avoid that sits under it; a tall one
+	// (a bottom sheet, a basket) makes the strip step aside until it closes
+	var avoid = [];
+	(C.avoid || []).forEach(function (s) { try { avoid = avoid.concat([].slice.call(d.querySelectorAll(s))); } catch (e) {} });
+	var lift = -1;
+	function measure() {
+		var vh = innerHeight, s = D.box.getBoundingClientRect(), gap = parseFloat(getComputedStyle(D.box).getPropertyValue('--trs-gap')) || 10, m = 0, cov = false;
+		avoid.forEach(function (a) {
+			var cs = getComputedStyle(a);
+			if (cs.display === 'none' || cs.visibility === 'hidden' || parseFloat(cs.opacity) < .05) return;
+			var b = a.getBoundingClientRect();
+			if (!b.width || !b.height || b.top >= vh - 2 || b.bottom < vh * .5 || b.right <= s.left || b.left >= s.right) return;
+			if (b.height > vh * .35) { cov = true; return; }
+			m = Math.max(m, vh - b.top + 8 - gap);
+		});
+		if (cov !== covered) { covered = cov; update(); }
+		m = Math.max(0, Math.ceil(m));
+		if (m !== lift) { lift = m; D.box.style.setProperty('--trs-lift', m + 'px'); E.box.style.setProperty('--trs-endpad', (m ? m + gap + 8 : 0) + 'px'); }
+	}
+	var until = 0, raf = 0;
+	function loop() { raf = 0; measure(); if (performance.now() < until) raf = requestAnimationFrame(loop); }
+	function track(ms) { until = Math.max(until, performance.now() + (ms || 900)); if (!raf) raf = requestAnimationFrame(loop); }
+	if (avoid.length) {
+		var mo = new MutationObserver(function () { track(); });
+		avoid.forEach(function (a) { mo.observe(a, { attributes: true }); });
+		mo.observe(d.body, { attributes: true, attributeFilter: ['class'] });
+		mo.observe(root, { attributes: true, attributeFilter: ['class'] });
+		var st = 0;
+		addEventListener('scroll', function () { clearTimeout(st); st = setTimeout(function () { track(400); }, 120); }, { passive: true });
+		addEventListener('resize', function () { track(); }, { passive: true });
+		measure();
+	}
+})();
+</script>
+<!-- teide-reply-strip:end -->
+<!-- Teide demo views (cookie-clean variant, 27 Nov 2026): one ping per page load to the Cold-email-agent's counter. The counter
+     stores only the demo's name and the time, nothing about the visitor, and merges repeat pings itself; this page writes
+     NOTHING to a visitor's device. Opening any demo once with ?yo=1 marks that browser as Rodolfo's and it never counts
+     (?yo=0 undoes it); automated browsers (the factory's Playwright checks) never count. The demo's name is data-demo on
+     <html>, or else its folder in /teide-demos/<name>/. Source: demo-lane/shared/demo-views.snippet.html -->
+<script>
+(function () {
+  var ENDPOINT = 'https://teide-demo-views.pages.dev/v';
+  try {
+    var q = new URLSearchParams(location.search);
+    if (q.get('yo') === '1') localStorage.setItem('teide_yo', '1');
+    if (q.get('yo') === '0') localStorage.removeItem('teide_yo');
+    if (localStorage.getItem('teide_yo') === '1') return;
+  } catch (e) {}
+  if (navigator.webdriver) return;
+  var m = location.pathname.match(/\/teide-demos\/([a-z0-9][a-z0-9-]*)/i);
+  var slug = (document.documentElement.getAttribute('data-demo') || (m && m[1]) || '').toLowerCase();
+  if (!/^[a-z0-9][a-z0-9-]{0,59}$/.test(slug)) return;
+  var url = ENDPOINT + '?d=' + encodeURIComponent(slug);
+  try { if (navigator.sendBeacon && navigator.sendBeacon(url)) return; } catch (e) {}
+  try { fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true }); } catch (e) {}
+})();
+</script>
+</body>
+</html>
