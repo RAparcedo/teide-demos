@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es" data-demo="crispypan">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Tarjeta QR para las mesas · Crispypan</title>
+<meta name="description" content="Tarjeta para las mesas de Crispypan Coffee &amp; Brunch con el código QR de la carta. Se imprime en A4 y se dobla por la mitad.">
+<meta name="theme-color" content="#1f1c1b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e2504a'/%3E%3Cpath d='M21 9c-4-2-11 0-11 7s6 9 11 6' fill='none' stroke='%23ffd93b' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="../../assets/fonts/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/body.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/mono.woff2" as="font" type="font/woff2" crossorigin>
+<!-- The QR table card for the carta: an A4 tent card (print at 100 %, fold across the middle; the top face is printed
+     upside down so both faces read the right way up). The QR is drawn at build time (segno, error level M) and points
+     at https://raparcedo.github.io/teide-demos/crispypan/carta/: on a yes it becomes their own domain. Built by tooling/build_carta.py; never edit the output. -->
+<style>
+@font-face { font-family: "Sora"; src: url("../../assets/fonts/display.woff2") format("woff2"); font-weight: 100 800; font-display: swap; }
+@font-face { font-family: "Figtree"; src: url("../../assets/fonts/body.woff2") format("woff2"); font-weight: 300 900; font-display: swap; }
+@font-face { font-family: "DM Mono"; src: url("../../assets/fonts/mono.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+:root { --coral: #d0413b; --amarillo: #ffd93b; --teal-p: #4f9a8e; --frambuesa: #d0245e; --trigo: #f08a3c; --tinta: #1c1817; --tinta-2: #514743; --cal: #fffaf1;
+	--disp: "Sora", system-ui, sans-serif; --sans: "Figtree", system-ui, sans-serif; --mono: "DM Mono", ui-monospace, Consolas, monospace; color-scheme: light; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #1f1c1b; color: var(--cal); font: 400 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+p, h1, h2 { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--amarillo); outline-offset: 3px; border-radius: 4px; }
+.wrap { width: min(100% - 32px, 980px); margin-inline: auto; padding: 32px 0 60px; }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.top a { font: 500 14px/1 var(--mono); color: var(--amarillo); }
+h1 { margin-top: 26px; font: 800 clamp(34px, 8vw, 60px)/1 var(--disp); letter-spacing: -.04em; color: var(--amarillo); text-shadow: 0 0 18px rgba(255, 217, 59, .35); }
+.how { margin-top: 16px; max-width: 36em; color: #e9e0d8; }
+.how ol { margin: 12px 0 0; padding-left: 1.3em; }
+.how li + li { margin-top: 4px; }
+.btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 22px; border-radius: 999px; border: 0; font: 700 16px/1 var(--sans); text-decoration: none; cursor: pointer; }
+.btn-main { background: var(--amarillo); color: var(--tinta); }
+.btn-line { background: none; color: var(--cal); box-shadow: inset 0 0 0 2px currentColor; }
+.note { margin-top: 14px; font: 500 13px/1.5 var(--mono); color: #b7aca4; }
+/* the preview: the real A4 sheet, scaled down to fit */
+.pv { margin-top: 30px; width: 100%; aspect-ratio: 210 / 297; overflow: hidden; border-radius: 6px; box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .9); }
+.pv .a4 { transform-origin: 0 0; transform: scale(var(--s, .5)); }
+.foot { margin-top: 30px; font: 500 12.5px/1.5 var(--mono); color: #9b8f87; }
+.foot a { color: #d8cec6; }
+
+/* ---------- the A4 sheet: two faces, the top one upside down ---------- */
+.a4 { position: relative; width: 210mm; height: 297mm; background: #fff; color: var(--tinta); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.face { position: absolute; left: 0; right: 0; height: 148.5mm; display: grid; grid-template-columns: 1fr 72mm; gap: 8mm; align-items: center; padding: 12mm 14mm; background: var(--cal); overflow: hidden; }
+.face.up { top: 0; transform: rotate(180deg); }
+.face.dn { bottom: 0; }
+.fold { position: absolute; left: 0; right: 0; top: 148.5mm; border-top: .3mm dashed #b9aca2; }
+.fold span { position: absolute; right: 4mm; top: -2.4mm; padding: 0 1.5mm; background: #fff; font: 500 2.6mm/1 var(--mono); color: #6f645d; letter-spacing: .1em; text-transform: uppercase; }
+.ears { position: absolute; right: -6mm; bottom: -8mm; width: 40mm; color: var(--trigo); opacity: .25; }
+.plaque { display: inline-flex; flex-direction: column; padding: 2.6mm 4.6mm 2.2mm 4mm; border-radius: 4mm 4mm 6mm 6mm; background: var(--coral); box-shadow: inset 0 0 0 .7mm #fff, inset 0 0 0 1.2mm var(--coral); }
+.plaque b { font: 800 10mm/1 var(--disp); letter-spacing: -.05em; color: var(--amarillo); }
+.plaque small { margin-top: .6mm; font: 700 3.4mm/1 var(--sans); color: #fff; letter-spacing: .01em; }
+.big { margin-top: 7mm; font: 800 11.5mm/.98 var(--disp); letter-spacing: -.045em; }
+.big em { font-style: normal; color: var(--frambuesa); }
+.en { margin-top: 2.6mm; font: 600 4.4mm/1.2 var(--sans); color: #2e6e64; }
+.lst { margin: 5mm 0 0; padding: 0; list-style: none; font: 500 3.3mm/1.45 var(--mono); color: var(--tinta-2); }
+.lst li::before { content: "✦ "; color: var(--trigo); }
+.hrs { margin-top: 4mm; font: 700 3.6mm/1.3 var(--sans); }
+.qr { position: relative; padding: 4mm; border-radius: 5mm; background: #fff; box-shadow: 0 0 0 1.6mm var(--amarillo), 0 0 0 2.4mm var(--tinta); }
+.qr svg { display: block; width: 100%; height: auto; }
+.qr-cap { margin-top: 5mm; font: 500 2.7mm/1.35 var(--mono); color: var(--tinta-2); text-align: center; }
+.qr-cap b { display: block; margin-bottom: 1mm; font: 800 4mm/1.1 var(--disp); letter-spacing: -.02em; color: var(--tinta); word-break: normal; }
+
+@media print {
+	@page { size: A4 portrait; margin: 0; }
+	html, body { background: #fff; }
+	.screen { display: none !important; }
+	.pv { margin: 0; width: auto; aspect-ratio: auto; overflow: visible; border-radius: 0; box-shadow: none; }
+	.pv .a4 { transform: none; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+	<symbol id="i-ear" viewBox="0 0 26 160"><path d="M13 160V40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><g fill="currentColor"><ellipse cx="13" cy="8" rx="3.4" ry="7"/><ellipse cx="8.6" cy="20" rx="3.4" ry="7" transform="rotate(-24 8.6 20)"/><ellipse cx="17.4" cy="20" rx="3.4" ry="7" transform="rotate(24 17.4 20)"/><ellipse cx="8.6" cy="33" rx="3.4" ry="7" transform="rotate(-24 8.6 33)"/><ellipse cx="17.4" cy="33" rx="3.4" ry="7" transform="rotate(24 17.4 33)"/><ellipse cx="8.6" cy="46" rx="3.4" ry="7" transform="rotate(-24 8.6 46)"/><ellipse cx="17.4" cy="46" rx="3.4" ry="7" transform="rotate(24 17.4 46)"/></g></symbol>
+</svg>
+<div class="wrap">
+	<div class="screen">
+		<p class="top"><a href="../">← Volver a la carta</a><a href="../../">Crispypan · la web</a></p>
+		<h1>Tarjeta QR para las mesas</h1>
+		<div class="how">
+			<p>Una tarjeta de pie para cada mesa: tus clientes escanean y tienen la carta, con sus precios, en el móvil.</p>
+			<ol>
+				<li>Imprime en A4, al 100 % (sin «ajustar a la página»), mejor en cartulina.</li>
+				<li>Dobla por la línea de puntos: queda de pie, con la carta a los dos lados.</li>
+				<li>Prueba el código con tu móvil antes de ponerla en las mesas.</li>
+			</ol>
+		</div>
+		<p class="btns"><button type="button" class="btn btn-main" id="print">Imprimir la tarjeta</button><a class="btn btn-line" href="../">Ver la carta</a></p>
+		<p class="note">El código lleva a raparcedo.github.io/<wbr>teide-demos/<wbr>crispypan/<wbr>carta. Cuando la web esté en tu dominio, cambiamos el código y la vuelves a imprimir.</p>
+	</div>
+	<div class="pv" id="pv">
+		<div class="a4" id="a4">
+			<div class="face up" aria-hidden="true">
+				<div class="fa">
+					<p class="plaque"><b>Crispypan</b><small>coffee &amp; brunch</small></p>
+					<p class="big">Escanea y<br>mira la <em>carta</em></p>
+					<p class="en">Scan for the menu</p>
+					<ul class="lst"><li>Precios de la carta</li><li>Filtro de alérgenos (orientativo)</li><li>Pide para llevar por WhatsApp</li></ul>
+					<p class="hrs">Mié–Dom · 9:00–17:00</p>
+				</div>
+				<div><div class="qr"><svg role="img" aria-label="Código QR: la carta de Crispypan" shape-rendering="crispEdges" viewBox="0 0 37 37" class="segno"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#1c1817" d="M2 2.5h7m3 0h2m2 0h2m2 0h2m2 0h2m2 0h7m-33 1h1m5 0h1m4 0h2m2 0h2m4 0h3m2 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m1 0h2m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h2m1 0h2m1 0h1m2 0h3m1 0h3m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h2m2 0h1m2 0h2m4 0h2m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h1m2 0h1m1 0h1m5 0h1m4 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-23 1h2m2 0h1m2 0h1m3 0h1m-22 1h1m2 0h1m1 0h2m1 0h1m2 0h5m4 0h2m1 0h1m1 0h1m1 0h1m-28 1h1m2 0h2m4 0h2m5 0h3m1 0h1m3 0h4m3 0h2m-33 1h1m1 0h2m2 0h2m1 0h1m1 0h2m3 0h1m2 0h1m5 0h4m1 0h3m-33 1h2m2 0h1m2 0h6m1 0h1m1 0h1m2 0h4m5 0h2m2 0h1m-33 1h1m1 0h1m1 0h9m2 0h1m1 0h1m1 0h3m4 0h2m1 0h1m1 0h2m-32 1h2m5 0h1m6 0h3m1 0h3m2 0h1m1 0h1m1 0h1m1 0h3m-33 1h1m2 0h4m2 0h3m1 0h2m2 0h1m2 0h1m2 0h1m1 0h3m2 0h2m-31 1h5m4 0h3m2 0h1m1 0h2m2 0h3m2 0h1m1 0h1m2 0h1m-32 1h2m2 0h4m4 0h3m2 0h1m1 0h6m1 0h1m1 0h1m2 0h1m-32 1h1m2 0h1m1 0h1m2 0h1m2 0h1m9 0h1m1 0h2m2 0h1m1 0h1m1 0h1m-32 1h1m2 0h2m1 0h1m1 0h1m1 0h2m1 0h1m4 0h1m3 0h1m1 0h2m4 0h3m-31 1h1m1 0h1m4 0h2m1 0h1m4 0h7m1 0h3m-28 1h1m2 0h2m1 0h2m3 0h1m1 0h4m1 0h1m2 0h1m1 0h3m5 0h1m-30 1h2m1 0h1m1 0h3m1 0h3m1 0h3m2 0h2m2 0h3m4 0h2m-33 1h3m3 0h2m4 0h4m1 0h3m2 0h1m1 0h4m2 0h1m1 0h1m-32 1h2m1 0h1m4 0h1m2 0h2m2 0h1m4 0h1m1 0h1m1 0h1m2 0h2m1 0h2m-33 1h1m1 0h1m1 0h1m1 0h1m1 0h2m4 0h8m2 0h5m-21 1h3m1 0h3m4 0h4m1 0h1m3 0h2m2 0h1m-33 1h7m4 0h2m1 0h1m7 0h1m1 0h1m1 0h1m1 0h4m-32 1h1m5 0h1m1 0h1m1 0h1m1 0h4m1 0h2m1 0h3m1 0h1m3 0h1m-29 1h1m1 0h3m1 0h1m2 0h3m3 0h1m2 0h1m1 0h3m1 0h6m1 0h1m-32 1h1m1 0h3m1 0h1m1 0h3m3 0h2m1 0h1m2 0h1m2 0h1m2 0h1m1 0h2m-30 1h1m1 0h3m1 0h1m3 0h1m1 0h1m3 0h2m2 0h2m2 0h1m3 0h3m1 0h1m-33 1h1m5 0h1m3 0h2m1 0h1m1 0h3m1 0h3m2 0h1m-25 1h7m1 0h1m2 0h1m1 0h2m1 0h1m2 0h1m1 0h2m1 0h3m1 0h2m1 0h1"/></svg></div><p class="qr-cap"><b>La carta</b>raparcedo.github.io/<wbr>teide-demos/<wbr>crispypan/<wbr>carta</p></div>
+				<svg class="ears" viewBox="0 0 60 70"><use href="#i-ear" x="6" y="4" width="16" height="66" transform="rotate(-16 14 66)"/><use href="#i-ear" x="26" y="0" width="16" height="68" transform="rotate(10 34 66)"/></svg>
+			</div>
+			<p class="fold" aria-hidden="true"><span>doblar aquí</span></p>
+			<div class="face dn">
+				<div class="fa">
+					<p class="plaque"><b>Crispypan</b><small>coffee &amp; brunch</small></p>
+					<p class="big">Escanea y<br>mira la <em>carta</em></p>
+					<p class="en">Scan for the menu</p>
+					<ul class="lst"><li>Precios de la carta</li><li>Filtro de alérgenos (orientativo)</li><li>Pide para llevar por WhatsApp</li></ul>
+					<p class="hrs">Mié–Dom · 9:00–17:00</p>
+				</div>
+				<div><div class="qr"><svg role="img" aria-label="Código QR: la carta de Crispypan" shape-rendering="crispEdges" viewBox="0 0 37 37" class="segno"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#1c1817" d="M2 2.5h7m3 0h2m2 0h2m2 0h2m2 0h2m2 0h7m-33 1h1m5 0h1m4 0h2m2 0h2m4 0h3m2 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m1 0h2m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h2m1 0h2m1 0h1m2 0h3m1 0h3m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h2m2 0h1m2 0h2m4 0h2m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h1m2 0h1m1 0h1m5 0h1m4 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-23 1h2m2 0h1m2 0h1m3 0h1m-22 1h1m2 0h1m1 0h2m1 0h1m2 0h5m4 0h2m1 0h1m1 0h1m1 0h1m-28 1h1m2 0h2m4 0h2m5 0h3m1 0h1m3 0h4m3 0h2m-33 1h1m1 0h2m2 0h2m1 0h1m1 0h2m3 0h1m2 0h1m5 0h4m1 0h3m-33 1h2m2 0h1m2 0h6m1 0h1m1 0h1m2 0h4m5 0h2m2 0h1m-33 1h1m1 0h1m1 0h9m2 0h1m1 0h1m1 0h3m4 0h2m1 0h1m1 0h2m-32 1h2m5 0h1m6 0h3m1 0h3m2 0h1m1 0h1m1 0h1m1 0h3m-33 1h1m2 0h4m2 0h3m1 0h2m2 0h1m2 0h1m2 0h1m1 0h3m2 0h2m-31 1h5m4 0h3m2 0h1m1 0h2m2 0h3m2 0h1m1 0h1m2 0h1m-32 1h2m2 0h4m4 0h3m2 0h1m1 0h6m1 0h1m1 0h1m2 0h1m-32 1h1m2 0h1m1 0h1m2 0h1m2 0h1m9 0h1m1 0h2m2 0h1m1 0h1m1 0h1m-32 1h1m2 0h2m1 0h1m1 0h1m1 0h2m1 0h1m4 0h1m3 0h1m1 0h2m4 0h3m-31 1h1m1 0h1m4 0h2m1 0h1m4 0h7m1 0h3m-28 1h1m2 0h2m1 0h2m3 0h1m1 0h4m1 0h1m2 0h1m1 0h3m5 0h1m-30 1h2m1 0h1m1 0h3m1 0h3m1 0h3m2 0h2m2 0h3m4 0h2m-33 1h3m3 0h2m4 0h4m1 0h3m2 0h1m1 0h4m2 0h1m1 0h1m-32 1h2m1 0h1m4 0h1m2 0h2m2 0h1m4 0h1m1 0h1m1 0h1m2 0h2m1 0h2m-33 1h1m1 0h1m1 0h1m1 0h1m1 0h2m4 0h8m2 0h5m-21 1h3m1 0h3m4 0h4m1 0h1m3 0h2m2 0h1m-33 1h7m4 0h2m1 0h1m7 0h1m1 0h1m1 0h1m1 0h4m-32 1h1m5 0h1m1 0h1m1 0h1m1 0h4m1 0h2m1 0h3m1 0h1m3 0h1m-29 1h1m1 0h3m1 0h1m2 0h3m3 0h1m2 0h1m1 0h3m1 0h6m1 0h1m-32 1h1m1 0h3m1 0h1m1 0h3m3 0h2m1 0h1m2 0h1m2 0h1m2 0h1m1 0h2m-30 1h1m1 0h3m1 0h1m3 0h1m1 0h1m3 0h2m2 0h2m2 0h1m3 0h3m1 0h1m-33 1h1m5 0h1m3 0h2m1 0h1m1 0h3m1 0h3m2 0h1m-25 1h7m1 0h1m2 0h1m1 0h2m1 0h1m2 0h1m1 0h2m1 0h3m1 0h2m1 0h1"/></svg></div><p class="qr-cap"><b>La carta</b>raparcedo.github.io/<wbr>teide-demos/<wbr>crispypan/<wbr>carta</p></div>
+				<svg class="ears" aria-hidden="true" viewBox="0 0 60 70"><use href="#i-ear" x="6" y="4" width="16" height="66" transform="rotate(-16 14 66)"/><use href="#i-ear" x="26" y="0" width="16" height="68" transform="rotate(10 34 66)"/></svg>
+			</div>
+		</div>
+	</div>
+	<p class="foot screen">© Crispypan Coffee &amp; Brunch · <span>Diseño web:</span> <a href="https://teide-digital.com/" style="white-space:nowrap">Teide Digital</a></p>
+</div>
+<script>
+(function () {
+	var pv = document.getElementById('pv'), a4 = document.getElementById('a4');
+	function fit() { pv.style.setProperty('--s', (pv.clientWidth / a4.offsetWidth).toFixed(4)); }
+	fit(); window.addEventListener('resize', fit, { passive: true });
+	if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+	document.getElementById('print').addEventListener('click', function () { window.print(); });
+})();
+</script>
+<!-- Teide demo views (cookie-clean variant, 27 Nov 2026): one ping per page load to the Cold-email-agent's counter. The counter
+     stores only the demo's name and the time, nothing about the visitor, and merges repeat pings itself; this page writes
+     NOTHING to a visitor's device. Opening any demo once with ?yo=1 marks that browser as Rodolfo's and it never counts
+     (?yo=0 undoes it); automated browsers (the factory's Playwright checks) never count. The demo's name is data-demo on
+     <html>, or else its folder in /teide-demos/<name>/. Source: demo-lane/shared/demo-views.snippet.html -->
+<script>
+(function () {
+  var ENDPOINT = 'https://teide-demo-views.pages.dev/v';
+  try {
+    var q = new URLSearchParams(location.search);
+    if (q.get('yo') === '1') localStorage.setItem('teide_yo', '1');
+    if (q.get('yo') === '0') localStorage.removeItem('teide_yo');
+    if (localStorage.getItem('teide_yo') === '1') return;
+  } catch (e) {}
+  if (navigator.webdriver) return;
+  var m = location.pathname.match(/\/teide-demos\/([a-z0-9][a-z0-9-]*)/i);
+  var slug = (document.documentElement.getAttribute('data-demo') || (m && m[1]) || '').toLowerCase();
+  if (!/^[a-z0-9][a-z0-9-]{0,59}$/.test(slug)) return;
+  var url = ENDPOINT + '?d=' + encodeURIComponent(slug);
+  try { if (navigator.sendBeacon && navigator.sendBeacon(url)) return; } catch (e) {}
+  try { fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true }); } catch (e) {}
+})();
+</script>
+</body>
+</html>
