@@ -8,12 +8,12 @@
 <meta name="description" content="CIMA Construcción &amp; Reformas, Tenerife. Pida su presupuesto por WhatsApp: díganos la zona, el trabajo y envíenos unas fotos. 5,0 en Google. Lunes a viernes 8:30–17:00 · Sábados 9:00–14:00.">
 <meta property="og:title" content="CIMA Construcción &amp; Reformas · Tenerife">
 <meta property="og:description" content="Pida su presupuesto por WhatsApp: la zona, el trabajo y unas fotos. 5,0 ★ en Google.">
-<meta property="og:image" content="https://raparcedo.github.io/teide-demos/cima-construccion-reformas/assets/og-v1.jpg">
+<meta property="og:image" content="https://raparcedo.github.io/teide-demos/cima-construccion-reformas/assets/og-v2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://raparcedo.github.io/teide-demos/cima-construccion-reformas/">
-<meta name="theme-color" content="#d9c8ac">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23d9c8ac'/%3E%3Cpath d='M0 11h32M0 22h32' stroke='%23b9a384'/%3E%3Cpath d='M22 11.5a8 8 0 1 0 0 9' fill='none' stroke='%232a1c14' stroke-width='4.2'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#2e2e2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox="214 102 198 176"%3E%3Crect x="214" y="102" width="198" height="176" fill="#2e2e2e"/%3E%3Cg class="lg-mark"%3E%3Cpath class="lg-bw" d="M276 136.7 313 109.8V252.6H276Z" fill="#f7f6fb"/%3E%3Cpath class="lg-br" d="M326 154.6 363 181.6V252.6H326Z" fill="#ac2205"/%3E%3Crect class="lg-ln" x="222.5" y="252.4" width="181.5" height="1.2" fill="#f7f6fb"/%3E%3Cg class="lg-bar"%3E%3Crect class="lg-b0" x="222.5" y="264.9" width="59.7" height="6" fill="#1a7031"/%3E%3Crect class="lg-b1" x="282.2" y="264.9" width="62.0" height="6" fill="#f7f6fb"/%3E%3Crect class="lg-b2" x="344.2" y="264.9" width="59.8" height="6" fill="#ac2205"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/body.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/bano-480.webp" imagesrcset="assets/img/bano-480.webp 480w, assets/img/bano-800.webp 800w" imagesizes="(min-width: 960px) 24rem, 56vw" fetchpriority="high">
@@ -25,7 +25,9 @@
   · Their own words on WhatsApp (9 Dec 2026): «Para enviarle un presupuesto pedimos fotos y después vemos».
   · Ours: section titles, photo captions (only what the photo shows), the quote steps and the message they write.
   Not on the page because nothing confirms it: a service list of their own, the area they cover, years, prices,
-  licences, people's names, a logo. Edit: tooling/data.py + tooling/page.template.html -> tooling/build_page.py.
+  licences, people's names. Their logo and colours (11 Dec 2026) come from their WhatsApp profile picture
+  (photos/logo-whatsapp.png), rebuilt as SVG by tooling/logo.py. Edit: tooling/data.py, tooling/it.py (Italian) +
+  tooling/page.template.html -> tooling/build_page.py.
 -->
 <script>
 /* Motion is opt-in: without this class every element sits in its finished state (JS off, reduced motion).
@@ -39,21 +41,21 @@
 	}
 })();
 </script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "GeneralContractor", "name": "CIMA Construcción & Reformas", "telephone": "+34742091368", "url": "https://raparcedo.github.io/teide-demos/cima-construccion-reformas/", "image": "https://raparcedo.github.io/teide-demos/cima-construccion-reformas/assets/og-v1.jpg", "areaServed": {"@type": "AdministrativeArea", "name": "Tenerife"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:30", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00"}], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": 4}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "GeneralContractor", "name": "CIMA Construcción & Reformas", "telephone": "+34742091368", "url": "https://raparcedo.github.io/teide-demos/cima-construccion-reformas/", "image": "https://raparcedo.github.io/teide-demos/cima-construccion-reformas/assets/og-v2.jpg", "areaServed": {"@type": "AdministrativeArea", "name": "Tenerife"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:30", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00"}], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": 4}}</script>
 <style>
 @font-face { font-family: "Space Grotesk"; src: url("assets/fonts/display.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
 @font-face { font-family: "Instrument Sans"; src: url("assets/fonts/body.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
 @font-face { font-family: "Space Mono"; src: url("assets/fonts/mono.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 
-/* Colours come from their own three photos: the stone of the bathroom they finished, the pale large-format floor,
-   the dark bronze of the window frames, the white plaster, the banana leaves outside the glazing and the low sun
-   that draws stripes across the new floor. */
+/* Their brand (11 Dec 2026, from their logo): charcoal, white and their red; their green lives only in the
+   logo's small tricolour bar. Around it, the light bands keep the colours of their own three photos: the stone of
+   the bathroom they finished, the pale large-format floor, and the low sun that draws stripes across it. */
 :root {
-	--stone: #d9c8ac; --stone-hi: #e9dec9; --stone-lo: #c9b592; --screed: #c4b396;
+	--char: #2e2e2e; --char-2: #3a3a3a; --char-deep: #1f1f1f; --white: #f7f6fb;
+	--red: #ac2205; --red-hi: #c02908; --red-deep: #861a03; --red-card: #951d04;
+	--stone: #d9c8ac; --stone-hi: #e9dec9; --stone-lo: #c9b592;
 	--cream: #f1ece2; --plaster: #f9f6f0;
-	--bronze: #2a1c14; --bronze-2: #3a281d; --ink: #2a1c14; --ink-2: #58463a;
-	--leaf: #1b6a41; --leaf-hi: #238552; --leaf-deep: #163827; --leaf-mist: #cfe3d3;
-	--sun: #f2c463; --sun-soft: #fff3d6;
+	--ink: #2e2e2e; --ink-2: #4d4a47;
 	--joint: rgba(74, 52, 30, .26);
 	--f-d: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
 	--f-b: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
@@ -66,63 +68,66 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: calc(var(--mast) + .5rem); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-body { margin: 0; background: var(--plaster); color: var(--ink); font: 400 1rem/1.55 var(--f-b); overflow-x: clip; }
+body { margin: 0; background: var(--char-deep); color: var(--ink); font: 400 1rem/1.55 var(--f-b); overflow-x: clip; }
 img { max-width: 100%; height: auto; display: block; }
 h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 a { color: inherit; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 input, textarea { font: inherit; color: inherit; }
-:focus-visible { outline: 3px solid var(--leaf-hi); outline-offset: 3px; border-radius: 4px; }
-.dark :focus-visible { outline-color: var(--sun); }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; border-radius: 4px; }
+.dark :focus-visible, .mast :focus-visible, .hero :focus-visible, #bar :focus-visible, .foot :focus-visible { outline-color: var(--white); }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .ico { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .ico.fill { fill: currentColor; stroke: none; }
 .wrap { width: 100%; max-width: var(--max); margin-inline: auto; }
-.skip { position: absolute; left: -99rem; top: .5rem; z-index: 100; background: var(--bronze); color: #fff; padding: .6rem 1rem; border-radius: .4rem; }
+.skip { position: absolute; left: -99rem; top: .5rem; z-index: 100; background: var(--char); color: #fff; padding: .6rem 1rem; border-radius: .4rem; }
 .skip:focus { left: .5rem; }
 
 /* ---------- buttons ---------- */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 3.25rem; padding: .7rem 1.35rem; border-radius: .5rem;
 	font: 600 1.05rem/1.1 var(--f-d); text-decoration: none; letter-spacing: -.01em; transition: transform .16s var(--ease), box-shadow .16s var(--ease), background-color .16s; -webkit-tap-highlight-color: transparent; }
 .btn:active { transform: translateY(2px) scale(.985); }
-.btn-wa { background: var(--leaf); color: #fff; box-shadow: 0 2px 0 #0f472a, 0 10px 20px -12px rgba(0, 0, 0, .5); }
-.btn-wa:hover { background: var(--leaf-hi); }
-.btn-wa:active { box-shadow: 0 0 0 #0f472a, 0 4px 10px -8px rgba(0, 0, 0, .5); }
+.btn-wa { background: var(--red); color: #fff; box-shadow: 0 2px 0 var(--red-deep), 0 10px 20px -12px rgba(0, 0, 0, .5); }
+.btn-wa:hover { background: var(--red-hi); }
+.btn-wa:active { box-shadow: 0 0 0 var(--red-deep), 0 4px 10px -8px rgba(0, 0, 0, .5); }
 .btn-wa .ico { width: 1.45em; height: 1.45em; }
 .btn-ghost { border: 1.5px solid currentColor; }
 .btn-round { width: 3.25rem; padding: 0; flex: none; border: 1.5px solid currentColor; }
 .btn-sm { min-height: 2.75rem; padding: .45rem .95rem; font-size: .95rem; }
 
 /* ---------- masthead (banded skeleton: sticky bar, full-width bands) ---------- */
-.mast { position: sticky; top: 0; z-index: 40; height: var(--mast); padding-inline: var(--pad); background: var(--plaster); border-bottom: 1px solid rgba(42, 28, 20, .14); }
+.mast { position: sticky; top: 0; z-index: 40; height: var(--mast); padding-inline: var(--pad); background: var(--char); color: var(--white); border-bottom: 1px solid rgba(255, 255, 255, .1); }
 .mast .wrap { height: 100%; display: flex; align-items: center; gap: .75rem; }
-.brand { display: flex; align-items: baseline; gap: .55rem; text-decoration: none; margin-right: auto; min-width: 0; }
-.brand b { font: 700 1.45rem/1 var(--f-d); letter-spacing: .04em; }
-.brand span { font: 400 .75rem/1.1 var(--f-m); letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); white-space: nowrap; }
+/* their logo, side by side for the bar (the two blocks and the bar, then «CIMA» standing on the same line);
+   phones show the two blocks alone, the full logo is right below in the hero */
+.brand { display: flex; align-items: center; text-decoration: none; margin-right: auto; min-width: 0; padding: .35rem 0; }
+.brand svg { display: block; height: 2.05rem; width: auto; overflow: visible; }
+.brand .brand-m { display: none; height: 2.2rem; }
 .nav { display: none; gap: 1.4rem; font: 500 .95rem var(--f-d); }
 .nav a { text-decoration: none; padding: .8rem 0; border-bottom: 2px solid transparent; }
-.nav a:hover { border-color: var(--leaf); }
+.nav a:hover { border-color: var(--red); }
 .lang { display: inline-flex; align-items: center; font: 400 .8rem var(--f-m); letter-spacing: .04em; }
 .lang button { min-height: 2.75rem; min-width: 2.1rem; padding: 0 .3rem; }
-.lang button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; text-decoration-color: var(--leaf); }
+.lang button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; text-decoration-color: currentColor; }
 .lang i { font-style: normal; opacity: .45; }
 html:not(.js) .lang { display: none; }
 .mast .btn { white-space: nowrap; }
-@media (max-width: 430px) { .brand span { display: none; } .mast .wrap { gap: .4rem; } .lang button { min-width: 1.85rem; padding: 0 .15rem; } .mast .btn { padding: .45rem .7rem; font-size: .9rem; gap: .45rem; } }
+@media (max-width: 560px) { .brand .brand-f { display: none; } .brand .brand-m { display: block; } }
+@media (max-width: 430px) { .mast .wrap { gap: .35rem; } .lang button { min-width: 1.75rem; padding: 0 .1rem; } .lang i { margin: 0 -.05rem; } .mast .btn { padding: .45rem .7rem; font-size: .9rem; gap: .45rem; } }
 @media (max-width: 340px) { .hero .cta .btn-wa { white-space: nowrap; font-size: 1rem; padding-inline: .8rem; } }
-@media (max-width: 380px) { .mast { padding-inline: .8rem; } .mast .btn { padding: .45rem .55rem; font-size: .84rem; } .brand b { font-size: 1.3rem; } }
+@media (max-width: 380px) { .mast { padding-inline: .7rem; } .mast .btn { padding: .45rem .5rem; font-size: .84rem; gap: .35rem; } .lang button { min-width: 1.6rem; } .brand .brand-m { height: 2rem; } }
 @media (min-width: 960px) { .nav { display: flex; margin-right: .5rem; } }
 
 /* ---------- section basics ---------- */
 .band { position: relative; padding: clamp(3.5rem, 9vw, 6.5rem) var(--pad); overflow: clip; }
 .kick { display: flex; align-items: center; gap: .7rem; font: 400 .78rem/1.2 var(--f-m); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
-.kick::before { content: ""; width: 2rem; height: .55rem; background: repeating-linear-gradient(90deg, var(--sun) 0 5px, transparent 5px 8px); transform: skewX(-24deg); }
-.dark .kick { color: #d9c9b6; }
+.kick::before { content: ""; width: 2rem; height: .55rem; background: repeating-linear-gradient(90deg, var(--red) 0 5px, transparent 5px 8px); transform: skewX(-24deg); }
+.dark .kick { color: #d6d4da; }
 .h { font: 600 clamp(2.05rem, 7.2vw, 3.6rem)/1.02 var(--f-d); letter-spacing: -.03em; margin-top: .9rem; text-wrap: balance; }
 .sub { margin-top: 1rem; max-width: 36rem; font-size: 1.08rem; color: var(--ink-2); text-wrap: pretty; }
-.dark { color: var(--plaster); }
-.dark .sub { color: #dccfbe; }
+.dark { color: var(--white); }
+.dark .sub { color: #d6d4da; }
 /* the low sun through the glazing: a sheet of light stripes that slides in once per band */
 .rays { position: absolute; inset: -20% auto -20% 38%; width: 85%; pointer-events: none;
 	background: repeating-linear-gradient(90deg, rgba(255, 244, 214, .0) 0 1.2%, rgba(255, 244, 214, .62) 1.2% 7.4%, rgba(255, 244, 214, 0) 7.4% 8.4%);
@@ -135,54 +140,65 @@ html:not(.js) .lang { display: none; }
 .motion [data-rv].in { opacity: 1; transform: none; }
 
 /* ---------- hero: a wall of stone slabs, the sun, their name set into it ---------- */
-.hero { position: relative; background: var(--screed); padding: clamp(1.4rem, 4.5vw, 3.5rem) var(--pad) clamp(2.5rem, 7vw, 5rem); overflow: clip; isolation: isolate; }
+.hero { position: relative; background: var(--char); color: var(--white); padding: clamp(1.4rem, 4.5vw, 3.5rem) var(--pad) clamp(2.5rem, 7vw, 5rem); overflow: clip; isolation: isolate; }
 .wall { position: absolute; inset: 0; z-index: -1; display: grid; grid-template-rows: repeat(6, 1fr); }
 .wall i { --j: 37%; display: block;
+	/* their charcoal, laid as slabs of dark stone */
+	--hj: rgba(0, 0, 0, .42);
 	background:
-		linear-gradient(90deg, transparent calc(var(--j) - 1px), var(--joint) calc(var(--j) - 1px), var(--joint) var(--j), transparent var(--j)),
-		linear-gradient(90deg, transparent calc(var(--j) + 46% - 1px), var(--joint) calc(var(--j) + 46% - 1px), var(--joint) calc(var(--j) + 46%), transparent calc(var(--j) + 46%)),
-		repeating-linear-gradient(180deg, rgba(126, 96, 58, 0) 0 9px, rgba(126, 96, 58, .09) 9px 10px, rgba(255, 255, 255, .0) 10px 15px, rgba(255, 255, 255, .16) 15px 16px, rgba(126, 96, 58, .06) 23px 24px, transparent 24px 31px),
-		linear-gradient(90deg, #dccbb0, #d3c0a1 38%, #dfd0b7 64%, #d1bd9c);
-	box-shadow: inset 0 -1px 0 var(--joint), inset 0 1px 0 rgba(255, 255, 255, .4); }
+		linear-gradient(90deg, transparent calc(var(--j) - 1px), var(--hj) calc(var(--j) - 1px), var(--hj) var(--j), transparent var(--j)),
+		linear-gradient(90deg, transparent calc(var(--j) + 46% - 1px), var(--hj) calc(var(--j) + 46% - 1px), var(--hj) calc(var(--j) + 46%), transparent calc(var(--j) + 46%)),
+		repeating-linear-gradient(180deg, rgba(0, 0, 0, 0) 0 9px, rgba(0, 0, 0, .1) 9px 10px, rgba(255, 255, 255, .0) 10px 15px, rgba(255, 255, 255, .025) 15px 16px, rgba(0, 0, 0, .06) 23px 24px, transparent 24px 31px),
+		linear-gradient(90deg, #313131, #2a2a2a 38%, #333 64%, #2b2b2b);
+	box-shadow: inset 0 -1px 0 var(--hj), inset 0 1px 0 rgba(255, 255, 255, .04); }
 .wall i:nth-child(2) { --j: 12%; } .wall i:nth-child(3) { --j: 44%; } .wall i:nth-child(4) { --j: 21%; } .wall i:nth-child(5) { --j: 50%; } .wall i:nth-child(6) { --j: 8%; }
 .motion .wall i { animation: slab .85s var(--ease) both; animation-delay: calc(var(--r) * 95ms); }
 .motion .wall i:nth-child(even) { animation-name: slab-r; }
 @keyframes slab { from { transform: translateX(-101%); } to { transform: none; } }
 @keyframes slab-r { from { transform: translateX(101%); } to { transform: none; } }
 .sun { position: absolute; z-index: -1; top: -18%; bottom: -18%; left: 30%; width: 95%; pointer-events: none; --sx: 0px;
-	background: repeating-linear-gradient(90deg, rgba(255, 245, 219, 0) 0 1.3%, rgba(255, 245, 219, .66) 1.3% 8%, rgba(255, 245, 219, 0) 8% 9.2%);
+	background: repeating-linear-gradient(90deg, rgba(255, 238, 205, 0) 0 1.3%, rgba(255, 238, 205, .085) 1.3% 8%, rgba(255, 238, 205, 0) 8% 9.2%);
 	-webkit-mask-image: linear-gradient(180deg, transparent 2%, #000 34%, #000 58%, transparent 98%), linear-gradient(90deg, #000 0 36.5%, transparent 36.5% 46%, #000 46% 82.5%, transparent 82.5% 100%); mask-image: linear-gradient(180deg, transparent 2%, #000 34%, #000 58%, transparent 98%), linear-gradient(90deg, #000 0 36.5%, transparent 36.5% 46%, #000 46% 82.5%, transparent 82.5% 100%); -webkit-mask-composite: source-in; mask-composite: intersect;
 	transform: translateX(var(--sx)) skewX(-30deg); will-change: transform; }
 .motion .sun { animation: sun 1.9s var(--ease) 1s both; }
 @keyframes sun { from { transform: translateX(-150%) skewX(-30deg); opacity: 0; } to { transform: translateX(var(--sx)) skewX(-30deg); opacity: 1; } }
 .hero-grid { display: grid; gap: 1.6rem; }
-.name { font: 700 clamp(6.2rem, 35.5vw, 13.5rem)/.8 var(--f-d); letter-spacing: -.035em; color: var(--bronze); position: relative; }
-.name .set { display: inline-block; margin-left: -.045em; }
-/* one pass of low sun across the bronze letters (a copy of the letters, clipped to their shape) */
-.name .shine { display: none; }
-.motion .name .shine { display: block; position: absolute; left: -.045em; top: 0; pointer-events: none; color: transparent; -webkit-background-clip: text; background-clip: text;
-	background-image: linear-gradient(105deg, transparent 43%, rgba(255, 233, 184, .9) 50%, transparent 57%); background-size: 320% 100%; background-repeat: no-repeat; background-position: 130% 0; animation: shine 1.5s ease-in-out 1.9s both; }
-@keyframes shine { from { background-position: 130% 0; } to { background-position: -30% 0; } }
-.name .ltr { display: inline-block; text-shadow: 1px 1px 0 rgba(255, 255, 255, .5), -1px -1px 0 rgba(0, 0, 0, .3); }
-.name small { display: block; margin: .9rem 0 0; font: 500 clamp(1.02rem, 4.4vw, 1.5rem)/1 var(--f-d); letter-spacing: .01em; }
-.motion .name .ltr { animation: inlay .75s var(--ease) both; animation-delay: calc(520ms + var(--l) * 120ms); }
-@keyframes inlay { 0% { transform: translateY(-.16em) scale(1.06); clip-path: inset(0 0 100% 0); } 60% { clip-path: inset(0 0 0 0); } 100% { transform: none; clip-path: inset(-10% -10% -10% -10%); } }
-.motion .name small { animation: rise .7s var(--ease) 1.05s both; }
+/* (dasharray 1 2 on pathLength 1: the gap is longer than the path, so no zero-length dash, no stray round cap)
+   their logo, set up the way a building goes up: the ground line, the two blocks rise, the tricolour bar runs in,
+   then «CIMA» is drawn stroke by stroke and the line under it settles. Without motion it simply stands there. */
+.name { position: relative; }
+.name .logo { display: block; width: clamp(10.5rem, 50vw, 15.5rem); height: auto; overflow: visible; margin-left: -.2rem; }
+.name small { display: flex; align-items: center; gap: .6rem; margin: .7rem 0 0; font: 400 .8rem/1 var(--f-m); letter-spacing: .06em; color: #cfcdd2; }
+.name small::before { content: ""; width: 1.6rem; height: 2px; background: var(--red); }
+.logo .lg-bw, .logo .lg-br, .logo .lg-ln, .logo .lg-bar rect { transform-box: fill-box; }
+.motion .name .lg-ln { transform-origin: 50% 50%; animation: draw-x .6s var(--ease) .15s both; }
+.motion .name .lg-bw { transform-origin: 50% 100%; animation: rise-b .95s var(--ease) .4s both; }
+.motion .name .lg-br { transform-origin: 50% 100%; animation: rise-b .95s var(--ease) .62s both; }
+.motion .name .lg-bar rect { transform-origin: 0 50%; animation: draw-x .38s var(--ease) both; }
+.motion .name .lg-bar .lg-b0 { animation-delay: 1.05s; } .motion .name .lg-bar .lg-b1 { animation-delay: 1.2s; } .motion .name .lg-bar .lg-b2 { animation-delay: 1.35s; }
+.motion .name .lg-word path { stroke-dasharray: 1 2; animation: ink .95s cubic-bezier(.55, 0, .25, 1) both; }
+/* (each delay needs .lg-word in the selector to outrank the shorthand above) */
+.motion .name .lg-word .lg-c { animation-delay: .85s; } .motion .name .lg-word .lg-i { animation-delay: 1.1s; animation-duration: .5s; } .motion .name .lg-word .lg-m { animation-delay: 1.25s; }
+.motion .name .lg-word .lg-a { animation-delay: 1.5s; } .motion .name .lg-word .lg-a2 { animation-delay: 1.95s; animation-duration: .35s; }
+.motion .name .lg-sub, .motion .name small { animation: rise .7s var(--ease) 2s both; }
+@keyframes draw-x { from { transform: scaleX(0); } to { transform: none; } }
+@keyframes rise-b { from { transform: scaleY(0); } to { transform: none; } }
+@keyframes ink { 0% { stroke-dashoffset: 1; opacity: 0; } 6% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 1; } }
 @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
 .lede { font: 600 clamp(1.6rem, 6.4vw, 2.5rem)/1.06 var(--f-d); letter-spacing: -.028em; text-wrap: balance; max-width: 17ch; }
-.lede em { font-style: normal; background: linear-gradient(transparent 62%, var(--sun) 62% 92%, transparent 92%); }
-.hero-p { margin-top: .8rem; max-width: 30rem; font-size: 1.04rem; color: #3b2b20; text-wrap: pretty; }
+.lede em { font-style: normal; background: linear-gradient(transparent 64%, var(--red) 64% 90%, transparent 90%); }
+.hero-p { margin-top: .8rem; max-width: 30rem; font-size: 1.04rem; color: #d9d7dc; text-wrap: pretty; }
 .typed { margin-top: 1.1rem; font: 400 .82rem/1.3 var(--f-m); letter-spacing: .02em; min-height: 1.3em; }
-.typed b { display: inline-block; font-weight: 400; background: var(--bronze); color: var(--stone-hi); padding: .32em .6em; border-radius: 3px; }
+.typed b { display: inline-block; font-weight: 400; background: var(--white); color: var(--char); padding: .32em .6em; border-radius: 3px; }
 .motion .typed b::after { content: ""; display: inline-block; width: 1px; height: 1em; margin-left: 2px; vertical-align: -.15em; background: currentColor; animation: caret 1s steps(2) 12; }
 @keyframes caret { 50% { opacity: 0; } }
 .cta { margin-top: .7rem; display: flex; gap: .65rem; align-items: center; }
 .cta .btn-wa { flex: 1 1 auto; max-width: 21rem; min-height: 3.6rem; font-size: 1.14rem; }
-.cta .btn-round { height: 3.6rem; width: 3.6rem; color: var(--bronze); background: rgba(255, 255, 255, .35); }
-.cta-note { margin-top: .6rem; font-size: .86rem; color: #3b2b20; }
+.cta .btn-round { height: 3.6rem; width: 3.6rem; color: var(--white); background: rgba(255, 255, 255, .06); }
+.cta-note { margin-top: .6rem; font-size: .86rem; color: #cfcdd2; }
 /* photo cards */
 .cards { position: relative; display: flex; align-items: flex-start; padding: .3rem 0 .6rem; }
-.card { position: relative; flex: none; border-radius: .35rem; background: #fff; padding: .4rem; box-shadow: 0 1px 0 rgba(255, 255, 255, .6) inset, 0 18px 34px -16px rgba(42, 28, 20, .6), 0 2px 5px rgba(42, 28, 20, .2); }
+.card { position: relative; flex: none; border-radius: .35rem; background: #fff; padding: .4rem; box-shadow: 0 1px 0 rgba(255, 255, 255, .6) inset, 0 22px 40px -16px rgba(0, 0, 0, .8), 0 2px 5px rgba(0, 0, 0, .35); }
 .card img { border-radius: .2rem; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: var(--stone-lo); }
 .card button { display: block; width: 100%; cursor: zoom-in; }
 .card-a { width: 58%; transform: rotate(-2.4deg); z-index: 2; }
@@ -192,58 +208,63 @@ html:not(.js) .lang { display: none; }
 @keyframes card-a { from { opacity: 0; transform: translateY(40px) rotate(-7deg); } to { opacity: 1; transform: rotate(-2.4deg); } }
 @keyframes card-b { from { opacity: 0; transform: translateY(40px) rotate(9deg); } to { opacity: 1; transform: rotate(3.2deg); } }
 .glass { position: absolute; z-index: 3; left: 0; bottom: -.4rem; padding: .7rem .9rem; border-radius: .5rem; min-width: 13.5rem;
-	background: rgba(42, 28, 20, .9); color: var(--plaster); box-shadow: 0 14px 28px -14px rgba(0, 0, 0, .7); font-size: .86rem; line-height: 1.35; }
+	background: rgba(24, 24, 24, .93); color: var(--white); border: 1px solid rgba(255, 255, 255, .14); box-shadow: 0 14px 28px -14px rgba(0, 0, 0, .8); font-size: .86rem; line-height: 1.35; }
 .motion .glass { animation: rise .7s var(--ease) 1.9s both; }
 .glass-r { display: flex; align-items: center; gap: .45rem; font: 600 1.05rem/1 var(--f-d); }
-.glass-r .stars { display: inline-flex; color: var(--sun); font-size: .8rem; gap: 1px; }
+.glass-r .stars { display: inline-flex; color: var(--white); font-size: .8rem; gap: 1px; }
 .glass-r a { font: 400 .76rem var(--f-m); margin-left: auto; padding: .6rem 0 .6rem .4rem; }
-.status { display: flex; align-items: center; gap: .5rem; margin-top: .15rem; color: #e6dccd; }
-.status i { width: .55rem; height: .55rem; border-radius: 50%; background: #8d8377; flex: none; }
-.status.open i { background: #58d68d; }
+.status { display: flex; align-items: center; gap: .5rem; margin-top: .15rem; color: #e2e0e5; }
+.status i { width: .55rem; height: .55rem; border-radius: 50%; background: #807c78; flex: none; }
+.status.open i { background: var(--white); box-shadow: 0 0 0 3px rgba(172, 34, 5, .9); }
 @media (min-width: 960px) {
 	.hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); column-gap: 3rem; align-items: center; }
 	.hero-tx { grid-row: 1 / span 2; }
 	.cards { padding-bottom: 2.2rem; justify-content: flex-end; }
 	.card-a { width: 24rem; max-width: 58%; } .card-b { width: 17rem; max-width: 42%; margin-top: 6rem; }
 	.glass { left: 1rem; bottom: .2rem; }
-	.name { font-size: clamp(9rem, 17vw, 14.5rem); }
-	.lede { margin-top: 2.2rem; }
+	.name .logo { width: clamp(22rem, 29vw, 28rem); margin-left: -.6rem; }
+	.name small { margin-top: .9rem; font-size: .84rem; }
+	.lede { margin-top: 2rem; }
 }
 @media (max-width: 959px) { .lede { margin-top: 1.15rem; } .hero-grid { gap: 1.25rem; } }
 
-/* ---------- 01 presupuesto (bronze) ---------- */
-.b-q { background: var(--bronze); }
-.b-q::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
-	background: linear-gradient(90deg, rgba(255, 255, 255, .05) 1px, transparent 1px) 0 0 / 11rem 100%, linear-gradient(180deg, rgba(255, 255, 255, .05) 1px, transparent 1px) 0 0 / 100% 11rem; }
+/* ---------- 01 presupuesto (their red) ---------- */
+.b-q { background: var(--red); }
+.b-q::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .6;
+	background: linear-gradient(90deg, rgba(255, 255, 255, .07) 1px, transparent 1px) 0 0 / 11rem 100%, linear-gradient(180deg, rgba(255, 255, 255, .07) 1px, transparent 1px) 0 0 / 100% 11rem; }
+.b-q .kick, .b-q .sub { color: #fff; }
+.b-q .kick::before { background: repeating-linear-gradient(90deg, var(--white) 0 5px, transparent 5px 8px); }
 .q { position: relative; display: grid; gap: 2rem; margin-top: 2.2rem; }
 .steps { display: grid; gap: 1rem; }
-.step { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 1rem; padding: 1.15rem 1.1rem 1.25rem; border-radius: .6rem; background: var(--bronze-2); border: 1px solid rgba(255, 255, 255, .09); min-width: 0; }
-.tile { grid-row: span 3; width: 2.9rem; height: 2.9rem; border-radius: .3rem; display: grid; place-items: center; font: 600 1.3rem/1 var(--f-d); color: #cdbfae;
-	border: 1.5px dashed rgba(255, 255, 255, .28); transition: transform .5s var(--ease), background-color .3s, color .3s, border-color .3s; }
+.step { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 1rem; padding: 1.15rem 1.1rem 1.25rem; border-radius: .6rem; background: var(--red-card); border: 1px solid rgba(255, 255, 255, .16); min-width: 0; }
+.tile { grid-row: span 3; width: 2.9rem; height: 2.9rem; border-radius: .3rem; display: grid; place-items: center; font: 600 1.3rem/1 var(--f-d); color: #fff;
+	border: 1.5px dashed rgba(255, 255, 255, .5); transition: transform .5s var(--ease), background-color .3s, color .3s, border-color .3s; }
 .tile .ico { display: none; width: 1.5rem; height: 1.5rem; stroke-width: 2.6; }
-.step.done .tile { color: var(--bronze); border: 0;
+.step.done .tile { color: var(--red); border: 0;
 	background: repeating-linear-gradient(180deg, rgba(126, 96, 58, 0) 0 5px, rgba(126, 96, 58, .16) 5px 6px, transparent 6px 11px), linear-gradient(90deg, #e3d4ba, #d3c0a1); box-shadow: 0 6px 12px -6px rgba(0, 0, 0, .7), inset 0 1px 0 rgba(255, 255, 255, .6); }
 .step.done .tile b { display: none; } .step.done .tile .ico { display: block; }
 .motion .step.done .tile { animation: lay .55s var(--ease); }
 @keyframes lay { 0% { transform: translateY(-14px) rotate(-8deg) scale(1.12); } 70% { transform: translateY(1px) rotate(1deg); } 100% { transform: none; } }
 .step h3 { font: 600 1.28rem/1.15 var(--f-d); letter-spacing: -.02em; align-self: center; }
-.step .hint { grid-column: 2; margin-top: .25rem; font-size: .92rem; color: #cdbfae; }
+.step .hint { grid-column: 2; margin-top: .25rem; font-size: .92rem; color: #fbe9e4; }
 .step .ctl { grid-column: 1 / -1; margin-top: .9rem; min-width: 0; }
-.field { display: block; width: 100%; min-height: 3.1rem; padding: .7rem .9rem; border-radius: .45rem; border: 1.5px solid rgba(255, 255, 255, .24); background: rgba(0, 0, 0, .22); color: #fff; font-size: 1rem; }
-.field::placeholder { color: #b9aa98; }
-.field:focus { outline: 2px solid var(--sun); outline-offset: 2px; border-color: var(--sun); }
+.field { display: block; width: 100%; min-height: 3.1rem; padding: .7rem .9rem; border-radius: .45rem; border: 1.5px solid rgba(255, 255, 255, .42); background: rgba(0, 0, 0, .24); color: #fff; font-size: 1rem; }
+.field::placeholder { color: #f1cfc6; }
+.field:focus { outline: 2px solid var(--white); outline-offset: 2px; border-color: var(--white); }
 textarea.field { min-height: 5rem; resize: vertical; margin-top: .7rem; }
-.lab { display: block; font: 400 .78rem/1.2 var(--f-m); letter-spacing: .06em; text-transform: uppercase; color: #cdbfae; margin: .9rem 0 .4rem; }
+.lab { display: block; font: 400 .78rem/1.2 var(--f-m); letter-spacing: .06em; text-transform: uppercase; color: #fbe9e4; margin: .9rem 0 .4rem; }
 .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
-.chip { min-height: 2.75rem; padding: .5rem .95rem; border-radius: 99px; border: 1.5px solid rgba(255, 255, 255, .28); font: 500 .96rem/1.1 var(--f-d); color: #f1e8db; transition: transform .16s var(--ease), background-color .16s, color .16s, border-color .16s; -webkit-tap-highlight-color: transparent; }
+.chip { min-height: 2.75rem; padding: .5rem .95rem; border-radius: 99px; border: 1.5px solid rgba(255, 255, 255, .5); font: 500 .96rem/1.1 var(--f-d); color: #fff; transition: transform .16s var(--ease), background-color .16s, color .16s, border-color .16s; -webkit-tap-highlight-color: transparent; }
 .chip:active { transform: scale(.94); }
-.chip[aria-pressed="true"] { background: var(--sun); border-color: var(--sun); color: var(--bronze); }
+.chip[aria-pressed="true"] { background: var(--white); border-color: var(--white); color: var(--red); }
 .chip[aria-pressed="true"]::before { content: "✓ "; }
 /* the WhatsApp chat that writes itself */
 .chat { align-self: start; border-radius: 1.1rem; overflow: hidden; background: #efe7db; color: #111b21; box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .9), 0 0 0 1px rgba(255, 255, 255, .08); }
-.chat-h { display: flex; align-items: center; gap: .7rem; padding: .7rem .9rem; background: #1f4f3a; color: #fff; }
-.chat-h i { width: 2.3rem; height: 2.3rem; border-radius: 50%; background: var(--stone); color: var(--bronze); display: grid; place-items: center; font: 700 1.05rem/1 var(--f-d); font-style: normal; flex: none; }
-.chat-h b { display: block; font: 600 .98rem/1.2 var(--f-d); } .chat-h span { display: block; font: 400 .76rem/1.2 var(--f-m); color: #d5e6dc; }
+.chat-h { display: flex; align-items: center; gap: .7rem; padding: .7rem .9rem; background: #202c33; color: #fff; }
+/* the avatar is their WhatsApp profile picture: their logo on charcoal */
+.chat-h .av { width: 2.5rem; height: 2.5rem; border-radius: 50%; overflow: hidden; flex: none; background: var(--char); }
+.chat-h .av svg { display: block; width: 100%; height: 100%; }
+.chat-h b { display: block; font: 600 .98rem/1.2 var(--f-d); } .chat-h span { display: block; font: 400 .76rem/1.2 var(--f-m); color: #c9d1d6; }
 .chat-b { padding: 1rem .8rem 1.1rem; min-height: 15rem; background: #efe7db linear-gradient(180deg, rgba(126, 96, 58, .05) 1px, transparent 1px) 0 0 / 100% 2.4rem; }
 .bub { position: relative; margin-left: auto; max-width: 92%; width: fit-content; padding: .55rem .7rem .4rem; border-radius: .7rem 0 .7rem .7rem; background: #d9fdd3; box-shadow: 0 1px 1px rgba(0, 0, 0, .14); font-size: .95rem; line-height: 1.42; }
 .bub p { white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -262,7 +283,7 @@ textarea.field { min-height: 5rem; resize: vertical; margin-top: .7rem; }
 .chat-f p { margin-top: .6rem; font-size: .84rem; line-height: 1.4; color: #4f4539; }
 .prog { margin-top: .6rem; font: 400 .76rem var(--f-m); color: #4f4539; display: flex; gap: .5rem; align-items: center; }
 .prog i { width: 1.6rem; height: .5rem; border-radius: 2px; background: #d8cdbd; transition: background-color .3s; }
-.prog i.on { background: var(--leaf); }
+.prog i.on { background: var(--red); }
 @media (min-width: 960px) {
 	.q { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 2.5rem; }
 	.chat { position: sticky; top: calc(var(--mast) + 1.2rem); max-width: 26rem; justify-self: end; width: 100%; }
@@ -277,9 +298,9 @@ textarea.field { min-height: 5rem; resize: vertical; margin-top: .7rem; }
 .spot-ph { position: relative; }
 .spot img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: .25rem; background: var(--stone-lo); }
 .pin { position: absolute; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); width: 2.75rem; height: 2.75rem; margin: -1.375rem 0 0 -1.375rem; display: grid; place-items: center; z-index: 2; -webkit-tap-highlight-color: transparent; }
-.pin i { width: 1.85rem; height: 1.85rem; border-radius: 50%; background: var(--plaster); color: var(--bronze); display: grid; place-items: center; font: 700 .86rem/1 var(--f-d); font-style: normal; box-shadow: 0 0 0 3px rgba(42, 28, 20, .55), 0 6px 14px rgba(0, 0, 0, .45); transition: transform .25s var(--ease), background-color .2s; }
-.pin[aria-pressed="true"] i { background: var(--sun); transform: scale(1.18); }
-.pin .tag { position: absolute; top: 100%; left: 50%; transform: translate(-50%, -2px) scale(.9); transform-origin: top center; opacity: 0; pointer-events: none; width: max-content; max-width: 11.5rem; padding: .4rem .6rem; border-radius: .4rem; background: var(--bronze); color: #fff; font: 500 .82rem/1.25 var(--f-b); text-align: center; transition: opacity .2s, transform .25s var(--ease); z-index: 3; }
+.pin i { width: 1.85rem; height: 1.85rem; border-radius: 50%; background: var(--white); color: var(--char); display: grid; place-items: center; font: 700 .86rem/1 var(--f-d); font-style: normal; box-shadow: 0 0 0 3px rgba(46, 46, 46, .6), 0 6px 14px rgba(0, 0, 0, .45); transition: transform .25s var(--ease), background-color .2s, color .2s; }
+.pin[aria-pressed="true"] i { background: var(--red); color: #fff; transform: scale(1.18); }
+.pin .tag { position: absolute; top: 100%; left: 50%; transform: translate(-50%, -2px) scale(.9); transform-origin: top center; opacity: 0; pointer-events: none; width: max-content; max-width: 11.5rem; padding: .4rem .6rem; border-radius: .4rem; background: var(--char); color: #fff; font: 500 .82rem/1.25 var(--f-b); text-align: center; transition: opacity .2s, transform .25s var(--ease); z-index: 3; }
 .pin[data-side="l"] .tag { left: auto; right: 10%; transform: translate(0, -2px) scale(.9); transform-origin: top right; }
 .pin[data-side="r"] .tag { left: 10%; transform: translate(0, -2px) scale(.9); transform-origin: top left; }
 .pin[aria-pressed="true"] .tag { opacity: 1; transform: translate(-50%, 2px); }
@@ -287,13 +308,13 @@ textarea.field { min-height: 5rem; resize: vertical; margin-top: .7rem; }
 .motion .spot .pin i { transform: scale(0); }
 .motion .spot.in .pin i { animation: pop .5s var(--ease) both; animation-delay: calc(500ms + var(--i) * 130ms); }
 @keyframes pop { 0% { transform: scale(0); } 70% { transform: scale(1.2); } 100% { transform: scale(1); } }
-.zoom-b { position: absolute; right: .6rem; bottom: .6rem; z-index: 2; display: inline-flex; align-items: center; gap: .4rem; min-height: 2.75rem; padding: 0 .85rem; border-radius: 99px; background: rgba(42, 28, 20, .86); color: #fff; font: 500 .84rem var(--f-d); }
+.zoom-b { position: absolute; right: .6rem; bottom: .6rem; z-index: 2; display: inline-flex; align-items: center; gap: .4rem; min-height: 2.75rem; padding: 0 .85rem; border-radius: 99px; background: rgba(46, 46, 46, .9); color: #fff; font: 500 .84rem var(--f-d); }
 .legend { display: grid; gap: .1rem; align-content: start; }
 .legend h3 { font: 600 1.5rem/1.1 var(--f-d); letter-spacing: -.02em; }
 .legend p { margin: .4rem 0 .7rem; color: var(--ink-2); font-size: .98rem; }
-.legend button { display: flex; align-items: center; gap: .8rem; width: 100%; text-align: left; min-height: 3rem; padding: .45rem .3rem; border-bottom: 1px solid rgba(42, 28, 20, .16); font-size: 1rem; }
-.legend button i { width: 1.7rem; height: 1.7rem; border-radius: 50%; border: 1.5px solid var(--bronze); display: grid; place-items: center; font: 700 .8rem/1 var(--f-d); font-style: normal; flex: none; transition: background-color .2s; }
-.legend button[aria-pressed="true"] i { background: var(--sun); }
+.legend button { display: flex; align-items: center; gap: .8rem; width: 100%; text-align: left; min-height: 3rem; padding: .45rem .3rem; border-bottom: 1px solid rgba(46, 46, 46, .16); font-size: 1rem; }
+.legend button i { width: 1.7rem; height: 1.7rem; border-radius: 50%; border: 1.5px solid var(--char); display: grid; place-items: center; font: 700 .8rem/1 var(--f-d); font-style: normal; flex: none; transition: background-color .2s, color .2s, border-color .2s; }
+.legend button[aria-pressed="true"] i { background: var(--red); border-color: var(--red); color: #fff; }
 .legend button[aria-pressed="true"] { font-weight: 600; }
 .strip-w { position: relative; margin-top: 1.6rem; }
 .strip { display: flex; gap: .9rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .8rem var(--pad) 1.4rem; margin-inline: calc(var(--pad) * -1); scrollbar-width: none; -webkit-overflow-scrolling: touch; }
@@ -309,7 +330,7 @@ textarea.field { min-height: 5rem; resize: vertical; margin-top: .7rem; }
 .soon b { font: 600 1.15rem/1.15 var(--f-d); color: var(--ink); } .soon span { font-size: .9rem; max-width: 13rem; }
 .count { display: flex; align-items: center; gap: .6rem; font: 400 .78rem var(--f-m); color: var(--ink-2); }
 .count i { flex: 1; height: 2px; background: rgba(42, 28, 20, .16); position: relative; overflow: hidden; }
-.count i::after { content: ""; position: absolute; inset: 0; background: var(--bronze); transform-origin: left; transform: scaleX(var(--p, .33)); transition: transform .3s; }
+.count i::after { content: ""; position: absolute; inset: 0; background: var(--red); transform-origin: left; transform: scaleX(var(--p, .33)); transition: transform .3s; }
 .motion .strip.nudge { animation: nudge 1.1s var(--ease) .5s; }
 @keyframes nudge { 30% { transform: translateX(-34px); } 60% { transform: translateX(6px); } 100% { transform: none; } }
 @media (min-width: 960px) {
@@ -319,9 +340,9 @@ textarea.field { min-height: 5rem; resize: vertical; margin-top: .7rem; }
 	.count { display: none; }
 }
 
-/* ---------- 03 lo que nombran sus clientes (leaf) ---------- */
-.b-n { background: var(--leaf-deep); }
-.b-n .kick { color: #cfe3d3; } .b-n .sub { color: #cfe3d3; }
+/* ---------- 03 lo que nombran sus clientes (charcoal) ---------- */
+.b-n { background: var(--char); }
+.b-n .kick { color: #d6d4da; } .b-n .sub { color: #d6d4da; }
 .b-n::before { content: ""; position: absolute; right: -6rem; top: -4rem; width: 26rem; height: 26rem; pointer-events: none; opacity: .5;
 	background: repeating-linear-gradient(115deg, rgba(255, 255, 255, .06) 0 14px, transparent 14px 30px); border-radius: 50% 6% 50% 6%; transform: rotate(12deg); }
 .named { position: relative; margin-top: 2rem; display: grid; gap: .8rem; }
@@ -330,17 +351,16 @@ textarea.field { min-height: 5rem; resize: vertical; margin-top: .7rem; }
 .motion .nm svg.il { transform: scale(.4) rotate(-14deg); opacity: 0; transition: transform .6s var(--ease) calc(var(--d) + 150ms), opacity .3s calc(var(--d) + 150ms); }
 .motion .nm.in svg.il { transform: none; opacity: 1; }
 .nm h3 { font: 600 1.22rem/1.15 var(--f-d); letter-spacing: -.02em; align-self: end; }
-.nm blockquote { font-size: .95rem; line-height: 1.35; color: #dcebe0; align-self: start; }
-.nm blockquote cite { font-style: normal; font: 400 .76rem var(--f-m); color: #b4cfbc; white-space: nowrap; }
+.nm blockquote { font-size: .95rem; line-height: 1.35; color: #e2e0e5; align-self: start; }
+.nm blockquote cite { font-style: normal; font: 400 .76rem var(--f-m); color: #c2bfc5; white-space: nowrap; }
 .nm .add { grid-column: 1 / -1; justify-self: start; margin-top: .55rem; display: inline-flex; align-items: center; gap: .45rem; min-height: 2.75rem; padding: .4rem .9rem; border-radius: 99px; border: 1.5px solid rgba(255, 255, 255, .34); font: 500 .9rem var(--f-d); transition: background-color .16s, color .16s, transform .16s var(--ease); }
 .nm .add:active { transform: scale(.95); }
-.nm .add:hover, .nm .add.on { background: var(--sun); color: var(--bronze); border-color: var(--sun); }
+.nm .add:hover, .nm .add.on { background: var(--red); color: #fff; border-color: var(--red); }
 @media (min-width: 700px) { .named { grid-template-columns: repeat(2, minmax(0, 1fr)); } .nm:first-child { grid-column: 1 / -1; } }
 @media (min-width: 1100px) { .named { grid-template-columns: repeat(6, minmax(0, 1fr)); } .nm { grid-column: span 2; } .nm:nth-child(-n+2) { grid-column: span 3; } }
 
 /* ---------- 04 opiniones (plaster) ---------- */
 .b-o { background: var(--plaster); }
-.b-o .rays { background: repeating-linear-gradient(90deg, rgba(242, 196, 99, 0) 0 1.2%, rgba(242, 196, 99, .2) 1.2% 7.4%, rgba(242, 196, 99, 0) 7.4% 8.4%); }
 .op { position: relative; display: grid; gap: 2rem; margin-top: 1rem; }
 .score { display: flex; align-items: flex-end; gap: 1rem; flex-wrap: wrap; }
 .score .num { font: 700 clamp(5.5rem, 26vw, 9rem)/.78 var(--f-d); letter-spacing: -.05em; }
@@ -350,18 +370,18 @@ textarea.field { min-height: 5rem; resize: vertical; margin-top: .7rem; }
 .motion .odo .col { transform: translateY(calc(var(--n) * -.8em)); }
 .motion .in .odo .col { animation: odo 1.4s var(--ease) both; animation-delay: calc(var(--k) * 140ms); }
 @keyframes odo { from { transform: translateY(0); } to { transform: translateY(calc(var(--n) * -.8em)); } }
-.score .stars { display: flex; gap: .2rem; color: #b47800; font-size: 1.5rem; }
+.score .stars { display: flex; gap: .2rem; color: var(--red); font-size: 1.5rem; }
 .motion .score .stars .ico { transform: scale(0) rotate(-40deg); }
 .motion .in .score .stars .ico { animation: star .5s var(--ease) both; animation-delay: calc(700ms + var(--i) * 110ms); }
 @keyframes star { from { transform: scale(0) rotate(-40deg); } to { transform: none; } }
 .score div p { font-size: .98rem; color: var(--ink-2); margin-top: .35rem; }
 .score a { font-weight: 600; color: var(--ink); text-underline-offset: 3px; display: inline-block; padding: .5rem 0; }
 .pull { font: 600 clamp(1.75rem, 6.6vw, 3rem)/1.06 var(--f-d); letter-spacing: -.03em; text-wrap: balance; max-width: 20ch; }
-.pull span { background: linear-gradient(transparent 60%, var(--sun) 60% 92%, transparent 92%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.pull span { -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .pull + footer { margin-top: .8rem; font: 400 .8rem var(--f-m); color: var(--ink-2); }
 .revs { display: grid; gap: .9rem; }
-.rev { padding: 1.15rem 1.15rem 1rem; border-radius: .6rem; background: #fff; border: 1px solid rgba(42, 28, 20, .12); box-shadow: 0 14px 26px -22px rgba(42, 28, 20, .5); }
-.rev .stars { display: flex; gap: 2px; color: #b47800; font-size: .85rem; }
+.rev { padding: 1.15rem 1.15rem 1rem; border-radius: .6rem; background: #fff; border: 1px solid rgba(46, 46, 46, .13); box-shadow: 0 14px 26px -22px rgba(0, 0, 0, .45); }
+.rev .stars { display: flex; gap: 2px; color: var(--red); font-size: .85rem; }
 .rev p { margin-top: .55rem; font-size: 1rem; line-height: 1.5; }
 .rev footer { margin-top: .75rem; display: flex; flex-wrap: wrap; gap: .2rem .7rem; align-items: baseline; font: 400 .78rem var(--f-m); color: var(--ink-2); }
 .rev footer b { font: 600 .95rem var(--f-d); color: var(--ink); }
@@ -379,43 +399,43 @@ textarea.field { min-height: 5rem; resize: vertical; margin-top: .7rem; }
 .hr { position: relative; display: grid; gap: 2rem; margin-top: 2rem; }
 .now { font: 600 clamp(1.22rem, 5.1vw, 2.2rem)/1.15 var(--f-d); letter-spacing: -.02em; display: flex; align-items: center; gap: .7rem; }
 .now i { width: .8rem; height: .8rem; border-radius: 50%; background: #8d8377; flex: none; }
-.now.open i { background: var(--leaf-hi); }
-.now + p { margin-top: .4rem; color: #3b2b20; }
+.now.open i { background: var(--red); box-shadow: 0 0 0 4px rgba(172, 34, 5, .22); }
+.now + p { margin-top: .4rem; color: #3a3632; }
 .week { display: grid; gap: .5rem; margin-top: 1.3rem; }
 .week li { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr) 6.2rem; align-items: center; gap: .7rem; font: 400 .84rem var(--f-m); }
 .week .track { position: relative; height: 1.5rem; border-radius: 3px; background: rgba(42, 28, 20, .1); overflow: hidden; }
-.week .track b { position: absolute; top: 0; bottom: 0; left: calc(var(--a) * 100%); width: calc(var(--w) * 100%); background: var(--bronze); border-radius: 3px; transform-origin: left; }
+.week .track b { position: absolute; top: 0; bottom: 0; left: calc(var(--a) * 100%); width: calc(var(--w) * 100%); background: var(--char); border-radius: 3px; transform-origin: left; }
 .motion .week .track b { transform: scaleX(0); transition: transform .9s var(--ease) calc(var(--i) * 70ms + 200ms); }
 .motion .week.in .track b { transform: none; }
-.week li.today { font-weight: 700; } .week li.today .track b { background: var(--leaf); }
+.week li.today { font-weight: 700; } .week li.today .track b { background: var(--red); }
 .week .hrs { text-align: right; }
-.week li.shut .hrs { color: #5a4636; }
-.week .nowline { position: absolute; top: -2px; bottom: -2px; left: calc(var(--t) * 100%); width: 2px; background: #c2410c; z-index: 1; }
+.week li.shut .hrs { color: #4d4843; }
+.week .nowline { position: absolute; top: -2px; bottom: -2px; left: calc(var(--t) * 100%); width: 3px; background: var(--white); box-shadow: 0 0 0 1px var(--char); z-index: 1; }
 .contact { display: grid; gap: .7rem; align-content: start; }
 .contact h3 { font: 600 1.5rem/1.1 var(--f-d); letter-spacing: -.02em; }
-.contact p { color: #3b2b20; max-width: 28rem; }
+.contact p { color: #3a3632; max-width: 28rem; }
 .contact .btn { justify-content: flex-start; }
 .contact .btn-ghost { background: rgba(255, 255, 255, .35); }
-.contact small { font-size: .88rem; color: #3b2b20; }
+.contact small { font-size: .88rem; color: #3a3632; }
 .contact small a { font-weight: 600; display: inline-block; padding: .5rem 0; }
 @media (min-width: 960px) { .hr { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 4rem; } }
 
 /* ---------- close + footer ---------- */
-.b-c { background: var(--bronze); text-align: left; }
+.b-c { background: var(--char); text-align: left; }
 .b-c .h { font-size: clamp(2.6rem, 10.5vw, 5.6rem); max-width: 12ch; }
 .b-c .cta { margin-top: 1.8rem; flex-wrap: wrap; }
 .b-c .cta .btn-round { color: #fff; background: transparent; }
 .b-c .tel { font: 500 1.05rem var(--f-d); text-decoration: none; padding: .8rem .2rem; }
-.foot { background: #1d130d; color: #cdbfae; padding: 2.2rem var(--pad) 3.5rem; font-size: .9rem; }
-.foot .wrap { display: grid; gap: .9rem; }
-.foot b { font: 700 1.5rem/1 var(--f-d); letter-spacing: .04em; color: #fff; }
-.foot b + span { display: block; font: 400 .76rem var(--f-m); letter-spacing: .05em; text-transform: uppercase; margin-top: .35rem; }
+.foot { background: var(--char-deep); color: #cfcdd2; padding: 2.4rem var(--pad) 3.5rem; font-size: .9rem; }
+.foot .wrap { display: grid; gap: 1rem; }
+.foot .logo { display: block; width: 10.5rem; height: auto; margin-left: -.35rem; }
+.foot .logo + span { display: block; font: 400 .76rem var(--f-m); letter-spacing: .05em; text-transform: uppercase; margin-top: .5rem; }
 .foot a { color: #fff; text-underline-offset: 3px; display: inline-block; padding: .35rem 0; }
 .foot .fine { border-top: 1px solid rgba(255, 255, 255, .14); padding-top: .9rem; display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: .82rem; }
 @media (min-width: 960px) { .foot { padding-bottom: 2.5rem; } }
 
 /* ---------- phone bottom bar ---------- */
-#bar { position: fixed; z-index: 45; left: 0; right: 0; bottom: 0; display: flex; gap: .55rem; padding: .55rem .7rem calc(.55rem + env(safe-area-inset-bottom)); background: rgba(249, 246, 240, .96); border-top: 1px solid rgba(42, 28, 20, .16);
+#bar { position: fixed; z-index: 45; left: 0; right: 0; bottom: 0; display: flex; gap: .55rem; padding: .55rem .7rem calc(.55rem + env(safe-area-inset-bottom)); background: rgba(46, 46, 46, .97); color: var(--white); border-top: 1px solid rgba(255, 255, 255, .12);
 	transform: translateY(110%); transition: transform .35s var(--ease); }
 #bar.on { transform: none; }
 #bar .btn-wa { flex: 1; min-height: 3rem; }
@@ -425,26 +445,19 @@ html:not(.js) #bar { display: none; }
 
 /* ---------- zoom ---------- */
 dialog.zoom { border: 0; padding: 0; background: transparent; max-width: 100vw; max-height: 100dvh; width: 100vw; height: 100dvh; }
-dialog.zoom::backdrop { background: rgba(20, 12, 8, .92); }
+dialog.zoom::backdrop { background: rgba(18, 18, 18, .94); }
 .zoom figure { width: 100%; height: 100%; display: grid; grid-template-rows: minmax(0, 1fr) auto; place-items: center; padding: 3.6rem 1rem 1.2rem; gap: .8rem; }
 .zoom img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; border-radius: .3rem; }
 .zoom figcaption { color: #fff; font-size: .95rem; text-align: center; }
-.zoom .x { position: absolute; top: .7rem; right: .7rem; width: 3rem; height: 3rem; border-radius: 50%; background: #fff; color: var(--bronze); display: grid; place-items: center; }
+.zoom .x { position: absolute; top: .7rem; right: .7rem; width: 3rem; height: 3rem; border-radius: 50%; background: #fff; color: var(--char); display: grid; place-items: center; }
 .motion dialog.zoom[open] img { animation: zin .35s var(--ease); }
 @keyframes zin { from { transform: scale(.94); opacity: 0; } to { transform: none; opacity: 1; } }
 
 /* ================= wow layer (html.wow, set by the second script) ================= */
-/* hero: the name is built course by course, like a wall; when it reaches the top, the flag goes up (cubrir aguas) */
-.name .set { position: relative; }
-.wow .name .ltr { animation: course 1.05s steps(6, end) both; animation-delay: calc(420ms + var(--l) * 190ms); }
-@keyframes course { from { clip-path: inset(100% -12% -12% -12%); } to { clip-path: inset(-12% -12% -12% -12%); } }
-.wow .name .shine { animation-delay: 2.5s; }
-.flag { display: none; }
-.wow .flag { display: block; position: absolute; right: .318em; bottom: calc(100% - .075em); width: .15em; height: .17em; pointer-events: none; transform-origin: 0 100%; animation: flag-up .45s var(--ease) 2.05s both; }
-.flag::before { content: ""; position: absolute; left: 0; bottom: 0; width: max(2px, .014em); height: 100%; background: var(--bronze); border-radius: 1px; }
-.flag::after { content: ""; position: absolute; left: max(2px, .014em); top: 0; width: .125em; height: .085em; background: var(--leaf); clip-path: polygon(0 0, 100% 50%, 0 100%); transform-origin: 0 50%; animation: wave 1.05s ease-in-out 2.5s 5 both; }
-@keyframes flag-up { from { transform: scaleY(0); } to { transform: none; } }
-@keyframes wave { 0%, 100% { transform: none; } 50% { transform: skewY(-11deg) scaleX(.86); } }
+/* hero: once their logo stands, one pass of low sun crosses the two blocks */
+.lg-glint { display: none; }
+.wow .name .lg-glint { display: block; transform-box: view-box; animation: glint 1.3s ease-in-out 2.4s both; }
+@keyframes glint { from { transform: translateX(-60px); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } to { transform: translateX(220px); opacity: 0; } }
 /* a pass of light over the first button */
 .btn-wa { position: relative; overflow: hidden; }
 .wow .hero .cta .btn-wa::after { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 38%, rgba(255, 255, 255, .38) 50%, transparent 62%); transform: translateX(-120%); animation: sweep 1.1s ease-out 3.1s 1 both; }
@@ -454,16 +467,16 @@ dialog.zoom::backdrop { background: rgba(20, 12, 8, .92); }
 .wow .fl { display: inline-block; transform-origin: 50% 60%; animation: flap .5s cubic-bezier(.3, 1.4, .5, 1) both; animation-delay: calc(var(--b, 0ms) + var(--i) * 26ms); }
 @keyframes flap { from { transform: rotateX(-95deg); opacity: 0; } to { transform: none; opacity: 1; } }
 /* review ribbon */
-.ribbon { position: relative; z-index: 2; overflow: hidden; background: var(--sun); color: var(--bronze); border-block: 2px solid var(--bronze); font: 600 1.02rem/1 var(--f-d); letter-spacing: -.01em; }
+.ribbon { position: relative; z-index: 2; overflow: hidden; background: var(--white); color: var(--char); border-block: 2px solid var(--char); font: 600 1.02rem/1 var(--f-d); letter-spacing: -.01em; }
 .ribbon-t { display: flex; width: max-content; }
 .ribbon-t > span { display: flex; align-items: center; flex: none; padding: .78rem 0; }
 .ribbon b { font-weight: 600; white-space: nowrap; }
-.ribbon i { width: .5rem; height: .5rem; margin: 0 1.1rem; background: var(--bronze); transform: rotate(45deg); flex: none; }
+.ribbon i { width: .5rem; height: .5rem; margin: 0 1.1rem; background: var(--red); transform: rotate(45deg); flex: none; }
 .wow .ribbon-t { animation: marquee 46s linear infinite; }
 .wow .ribbon.paused .ribbon-t { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 /* their bathroom is laid tile by tile, from the floor up */
-.tiles { position: absolute; inset: 0; z-index: 1; display: grid; grid-template: repeat(4, 1fr) / repeat(3, 1fr); background: var(--screed); border-radius: .25rem; overflow: hidden; pointer-events: none; }
+.tiles { position: absolute; inset: 0; z-index: 1; display: grid; grid-template: repeat(4, 1fr) / repeat(3, 1fr); background: var(--stone-lo); border-radius: .25rem; overflow: hidden; pointer-events: none; }
 .tiles i { background-image: var(--ph); background-size: 300% 400%; background-position: calc(var(--c) * 50%) calc(var(--r) * 33.3333%); opacity: 0; box-shadow: 0 0 0 .5px rgba(74, 52, 30, .4); }
 .tiles.go i { animation: tile .6s var(--ease) both; animation-delay: calc(var(--t) * 90ms); }
 .tiles.go { animation: tiles-out .45s linear 1.85s both; }
@@ -475,40 +488,35 @@ dialog.zoom::backdrop { background: rgba(20, 12, 8, .92); }
 @supports (animation-timeline: view()) {
 	.wow .shot img, .wow .card-b img { animation: drift linear both; animation-timeline: view(); animation-range: entry 0% exit 100%; }
 	@keyframes drift { from { transform: scale(1.16) translateY(-5%); } to { transform: scale(1.16) translateY(5%); } }
-	.wow .big { animation: bgdrift linear both; animation-timeline: view(); animation-range: entry 0% exit 100%; }
-	@keyframes bgdrift { from { background-position: 50% 12%; } to { background-position: 50% 88%; } }
 }
 /* quote flow: a tile flies to the message, the bar counts, a stamp when the three are in */
 .flytile { position: fixed; left: 0; top: 0; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 3px; z-index: 70; pointer-events: none; background: linear-gradient(90deg, #e3d4ba, #d3c0a1); box-shadow: 0 6px 12px -4px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .7); }
-.cnt { margin-left: .2rem; padding: .16rem .5rem; border-radius: 99px; background: #fff; color: var(--leaf); font: 700 .8rem/1.2 var(--f-d); }
+.cnt { margin-left: .2rem; padding: .16rem .5rem; border-radius: 99px; background: #fff; color: var(--red); font: 700 .8rem/1.2 var(--f-d); }
 .cnt[hidden] { display: none; }
 .wow .hit { animation: hit .4s var(--ease); }
 @keyframes hit { 40% { transform: scale(1.05); } }
 .chat-b { position: relative; }
-.stamp { position: absolute; left: .9rem; bottom: 1rem; padding: .3rem .6rem; border: 2.5px solid var(--leaf); border-radius: .3rem; color: var(--leaf); font: 700 .95rem/1 var(--f-d); letter-spacing: .08em; text-transform: uppercase; opacity: 0; transform: rotate(-9deg) scale(1.7); pointer-events: none; }
+.stamp { position: absolute; left: .9rem; bottom: 1rem; padding: .3rem .6rem; border: 2.5px solid var(--red); border-radius: .3rem; color: var(--red); font: 700 .95rem/1 var(--f-d); letter-spacing: .08em; text-transform: uppercase; opacity: 0; transform: rotate(-9deg) scale(1.7); pointer-events: none; }
 .chat.ready .stamp { opacity: .92; transform: rotate(-9deg); }
 .wow .stamp { transition: opacity .18s, transform .32s cubic-bezier(.3, 1.6, .5, 1); }
-/* opiniones: a committed field of afternoon sun instead of another pale band */
-.b-o { background: var(--sun); }
-.b-o .rays { background: repeating-linear-gradient(90deg, rgba(255, 250, 235, 0) 0 1.2%, rgba(255, 250, 235, .36) 1.2% 7.4%, rgba(255, 250, 235, 0) 7.4% 8.4%); }
-.b-o .kick, .b-o .score div p, .b-o .pull + footer { color: #3b2b20; }
-.b-o .kick::before { background: repeating-linear-gradient(90deg, var(--bronze) 0 5px, transparent 5px 8px); }
-.b-o .score .stars { color: var(--bronze); }
-.b-o .rev { border-color: rgba(42, 28, 20, .2); box-shadow: 0 16px 28px -20px rgba(42, 28, 20, .7); }
-.pull span { background: linear-gradient(transparent 58%, #fff7de 58% 93%, transparent 93%) no-repeat 0 0 / 100% 100%; }
+/* opiniones: their white, their red for the stars and the line under the big quote */
+.b-o { background: var(--white); }
+.b-o .rays { background: repeating-linear-gradient(90deg, rgba(217, 200, 172, 0) 0 1.2%, rgba(217, 200, 172, .3) 1.2% 7.4%, rgba(217, 200, 172, 0) 7.4% 8.4%); }
+.b-o .kick, .b-o .score div p, .b-o .pull + footer { color: var(--ink-2); }
+.pull span { background: linear-gradient(transparent 58%, rgba(172, 34, 5, .16) 58% 92%, transparent 92%) no-repeat 0 0 / 100% 100%; }
 .wow .pull span { background-size: 0% 100%; transition: background-size 1.2s var(--ease) .55s; }
 .wow .in .pull span { background-size: 100% 100%; }
-/* close: their name cut out of their own sunlit floor */
-.big { margin: 2.8rem 0 -1.2rem -.04em; font: 700 clamp(7rem, 39vw, 23rem)/.8 var(--f-d); letter-spacing: -.04em; white-space: nowrap; color: #8a7360; user-select: none; }
-@supports ((-webkit-background-clip: text) or (background-clip: text)) {
-	.big { background: #8a7360 url("assets/img/salon-760.webp") 50% 60% / cover no-repeat; -webkit-background-clip: text; background-clip: text; color: transparent; }
-}
+/* close: «CIMA» in their own letters, very large; with motion it is drawn stroke by stroke as it comes in */
+.big { display: block; width: 100%; max-width: 46rem; height: auto; margin: 3rem 0 -.4rem; overflow: visible; }
+.motion .big path { stroke-dasharray: 1 2; stroke-dashoffset: 1; opacity: 0; }
+.motion .big.in path { animation: ink 1.1s cubic-bezier(.55, 0, .25, 1) both; }
+.motion .big.in .lg-i { animation-delay: .25s; } .motion .big.in .lg-m { animation-delay: .4s; } .motion .big.in .lg-a { animation-delay: .65s; } .motion .big.in .lg-a2 { animation-delay: 1.05s; animation-duration: .4s; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
-<a class="skip" href="#presupuesto" data-en="Skip to the quote request">Ir a pedir presupuesto</a>
+<a class="skip" href="#presupuesto" data-en="Skip to the quote request" data-it="Vai alla richiesta di preventivo">Ir a pedir presupuesto</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
 	<symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.3l-.3-.2-2.9.8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800Zm-3.500 4c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.700 1.100 2.900c.2.2 2 3.100 4.800 4.300 2.400 1 2.900.8 3.400.7.5 0 1.700-.7 1.900-1.300.2-.7.2-1.200.200-1.300l-.5-.3-1.900-.9c-.2-.1-.4-.1-.6.100l-.8 1c-.2.2-.3.2-.6.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.2-.4.700-1.300.1-.2 0-.3 0-.5l-.9-2.100c-.2-.5-.4-.5-.6-.5h-.2Z"/></symbol>
 	<symbol id="i-tel" viewBox="0 0 24 24"><path d="M5 4h3.500l1.700 4.300-2.200 1.400a11 11 0 0 0 6.300 6.300l1.400-2.200L20 15.500V19a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
@@ -522,15 +530,15 @@ dialog.zoom::backdrop { background: rgba(20, 12, 8, .92); }
 
 <header class="mast">
 	<div class="wrap">
-		<a class="brand" href="#top" aria-label="CIMA Construcción &amp; Reformas"><b>CIMA</b><span>Construcción &amp; Reformas</span></a>
-		<nav class="nav" aria-label="Secciones" data-en-label="Sections">
-			<a href="#presupuesto" data-en="Quote">Presupuesto</a>
-			<a href="#trabajos" data-en="Work">Trabajos</a>
-			<a href="#opiniones" data-en="Reviews">Opiniones</a>
-			<a href="#horario" data-en="Hours">Horario</a>
+		<a class="brand" href="#top" aria-label="CIMA Construcción &amp; Reformas"><svg class="brand-f" viewBox="219 105 572 170" aria-hidden="true" focusable="false"><g class="lg-mark"><path class="lg-bw" d="M276 136.7 313 109.8V252.6H276Z" fill="#f7f6fb"/><path class="lg-br" d="M326 154.6 363 181.6V252.6H326Z" fill="#ac2205"/><rect class="lg-ln" x="222.5" y="252.4" width="181.5" height="1.2" fill="#f7f6fb"/><g class="lg-bar"><rect class="lg-b0" x="222.5" y="264.9" width="59.7" height="6" fill="#1a7031"/><rect class="lg-b1" x="282.2" y="264.9" width="62.0" height="6" fill="#f7f6fb"/><rect class="lg-b2" x="344.2" y="264.9" width="59.8" height="6" fill="#ac2205"/></g></g><g class="lg-word" fill="none" stroke="#f7f6fb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="translate(329.28 -123.16) scale(0.88)"><path class="lg-c" d="M214.8 332.5A54 54 0 1 0 214.8 407.5" pathLength="1"/><path class="lg-i" d="M245 316V424" pathLength="1"/><path class="lg-m" d="M280.5 424V316L331.5 398.5 382.5 316V424" pathLength="1"/><path class="lg-a" d="M407.2 424 462.4 315.5 517.6 424" pathLength="1"/><path class="lg-a2" d="M422.6 392.6H502.2" pathLength="1"/></g></svg><svg class="brand-m" viewBox="214 102 198 176" aria-hidden="true" focusable="false"><g class="lg-mark"><path class="lg-bw" d="M276 136.7 313 109.8V252.6H276Z" fill="#f7f6fb"/><path class="lg-br" d="M326 154.6 363 181.6V252.6H326Z" fill="#ac2205"/><rect class="lg-ln" x="222.5" y="252.4" width="181.5" height="1.2" fill="#f7f6fb"/><g class="lg-bar"><rect class="lg-b0" x="222.5" y="264.9" width="59.7" height="6" fill="#1a7031"/><rect class="lg-b1" x="282.2" y="264.9" width="62.0" height="6" fill="#f7f6fb"/><rect class="lg-b2" x="344.2" y="264.9" width="59.8" height="6" fill="#ac2205"/></g></g></svg></a>
+		<nav class="nav" aria-label="Secciones" data-en-label="Sections" data-it-label="Sezioni">
+			<a href="#presupuesto" data-en="Quote" data-it="Preventivo">Presupuesto</a>
+			<a href="#trabajos" data-en="Work" data-it="Lavori">Trabajos</a>
+			<a href="#opiniones" data-en="Reviews" data-it="Recensioni">Opiniones</a>
+			<a href="#horario" data-en="Hours" data-it="Orari">Horario</a>
 		</nav>
-		<div class="lang" role="group" aria-label="Idioma" data-en-label="Language"><button type="button" data-lang="es" aria-pressed="true" aria-label="Español">ES</button><i aria-hidden="true">|</i><button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button></div>
-		<a class="btn btn-wa btn-sm" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="quote"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Get a quote">Pedir presupuesto</span></a>
+		<div class="lang" role="group" aria-label="Idioma" data-en-label="Language" data-it-label="Lingua"><button type="button" data-lang="es" aria-pressed="true" aria-label="Español" lang="es">ES</button><i aria-hidden="true">|</i><button type="button" data-lang="en" aria-pressed="false" aria-label="English" lang="en">EN</button><i aria-hidden="true">|</i><button type="button" data-lang="it" aria-pressed="false" aria-label="Italiano" lang="it">IT</button></div>
+		<a class="btn btn-wa btn-sm" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="quote"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Get a quote" data-it="Chieda preventivo">Pedir presupuesto</span></a>
 	</div>
 </header>
 
@@ -540,75 +548,75 @@ dialog.zoom::backdrop { background: rgba(20, 12, 8, .92); }
 	<div class="sun" aria-hidden="true"></div>
 	<div class="wrap hero-grid">
 		<div class="hero-tx">
-			<h1 class="name" id="h-name"><span class="vh">CIMA Construcción &amp; Reformas</span><span class="set" aria-hidden="true"><span class="ltr" style="--l:0">C</span><span class="ltr" style="--l:1">I</span><span class="ltr" style="--l:2">M</span><span class="ltr" style="--l:3">A</span><i class="flag"></i></span><span class="shine" aria-hidden="true">CIMA</span><small aria-hidden="true">Construcción &amp; Reformas · Tenerife</small></h1>
-			<p class="lede" data-en-html="Your quote starts with &lt;em&gt;a few photos&lt;/em&gt;.">Para su presupuesto, empezamos por <em>las fotos</em>.</p>
-			<p class="hero-p" data-en="Tell us the area and the job, and send us a few photos on WhatsApp. Then we take it from there.">Díganos la zona y el trabajo, y mándenos unas fotos por WhatsApp. Después lo vemos.</p>
-			<p class="typed"><span data-en="A quote for">Presupuesto para</span> <b data-typed="[[&quot;su baño&quot;, &quot;your bathroom&quot;], [&quot;su suelo&quot;, &quot;your floor&quot;], [&quot;su techo&quot;, &quot;your ceiling&quot;], [&quot;su apartamento&quot;, &quot;your apartment&quot;], [&quot;su reforma&quot;, &quot;your renovation&quot;]]"><span data-en="your bathroom">su baño</span></b></p>
+			<h1 class="name" id="h-name"><span class="vh">CIMA Construcción &amp; Reformas</span><svg class="logo" viewBox="70 98 516 402" aria-hidden="true" focusable="false"><g class="lg-mark"><path class="lg-bw" d="M276 136.7 313 109.8V252.6H276Z" fill="#f7f6fb"/><path class="lg-br" d="M326 154.6 363 181.6V252.6H326Z" fill="#ac2205"/><clipPath id="lg-clip"><path d="M276 136.7 313 109.8V252.6H276Z"/><path d="M326 154.6 363 181.6V252.6H326Z"/></clipPath><linearGradient id="lg-gl" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffe9c4" stop-opacity="0"/><stop offset=".5" stop-color="#ffe9c4" stop-opacity=".75"/><stop offset="1" stop-color="#ffe9c4" stop-opacity="0"/></linearGradient><g clip-path="url(#lg-clip)"><path class="lg-glint" d="M240 100h30l-44 160h-30Z" fill="url(#lg-gl)"/></g><rect class="lg-ln" x="222.5" y="252.4" width="181.5" height="1.2" fill="#f7f6fb"/><g class="lg-bar"><rect class="lg-b0" x="222.5" y="264.9" width="59.7" height="6" fill="#1a7031"/><rect class="lg-b1" x="282.2" y="264.9" width="62.0" height="6" fill="#f7f6fb"/><rect class="lg-b2" x="344.2" y="264.9" width="59.8" height="6" fill="#ac2205"/></g></g><g class="lg-word" fill="none" stroke="#f7f6fb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path class="lg-c" d="M214.8 332.5A54 54 0 1 0 214.8 407.5" pathLength="1"/><path class="lg-i" d="M245 316V424" pathLength="1"/><path class="lg-m" d="M280.5 424V316L331.5 398.5 382.5 316V424" pathLength="1"/><path class="lg-a" d="M407.2 424 462.4 315.5 517.6 424" pathLength="1"/><path class="lg-a2" d="M422.6 392.6H502.2" pathLength="1"/></g><path class="lg-sub" fill="#f7f6fb" d="M81.37 487.6V476H85.7Q87.91 476 89.18 477.05Q90.45 478.1 90.45 479.97Q90.45 481.2 89.88 482.09Q89.31 482.97 88.24 483.45Q87.18 483.92 85.7 483.92H82.04L82.58 483.36V487.6ZM89.29 487.6 86.3 483.39H87.64L90.63 487.6ZM82.58 483.46 82.04 482.88H85.68Q87.42 482.88 88.32 482.11Q89.22 481.35 89.22 479.97Q89.22 478.58 88.32 477.82Q87.42 477.07 85.68 477.07H82.04L82.58 476.47ZM104.4 487.6V476H112.36V477.07H105.62V486.53H112.6V487.6ZM105.5 482.23V481.19H111.63V482.23ZM126.02 487.6V476H133.98V477.07H127.24V487.6ZM127.11 482.68V481.61H133.25V482.68ZM152.51 487.71Q151.2 487.71 150.08 487.26Q148.96 486.82 148.14 486.02Q147.32 485.22 146.86 484.15Q146.41 483.07 146.41 481.8Q146.41 480.53 146.86 479.45Q147.32 478.38 148.14 477.58Q148.97 476.78 150.08 476.34Q151.19 475.89 152.5 475.89Q153.82 475.89 154.93 476.33Q156.04 476.78 156.86 477.57Q157.68 478.37 158.14 479.45Q158.59 480.52 158.59 481.8Q158.59 483.08 158.14 484.15Q157.68 485.23 156.86 486.03Q156.04 486.82 154.93 487.27Q153.82 487.71 152.51 487.71ZM152.5 486.61Q153.55 486.61 154.43 486.25Q155.32 485.89 155.98 485.24Q156.64 484.59 157 483.71Q157.37 482.84 157.37 481.8Q157.37 480.76 157.01 479.89Q156.64 479.02 155.98 478.36Q155.32 477.71 154.44 477.35Q153.55 476.99 152.5 476.99Q151.46 476.99 150.57 477.35Q149.68 477.71 149.02 478.36Q148.36 479.02 147.99 479.89Q147.63 480.76 147.63 481.8Q147.63 482.83 147.99 483.71Q148.36 484.58 149.02 485.24Q149.68 485.9 150.57 486.25Q151.46 486.61 152.5 486.61ZM172.37 487.6V476H176.7Q178.91 476 180.18 477.05Q181.45 478.1 181.45 479.97Q181.45 481.2 180.88 482.09Q180.31 482.97 179.24 483.45Q178.18 483.92 176.7 483.92H173.04L173.58 483.36V487.6ZM180.29 487.6 177.3 483.39H178.64L181.63 487.6ZM173.58 483.46 173.04 482.88H176.68Q178.42 482.88 179.32 482.11Q180.22 481.35 180.22 479.97Q180.22 478.58 179.32 477.82Q178.42 477.07 176.68 477.07H173.04L173.58 476.47ZM195.48 487.6V476H196.48L201.78 485.05H201.25L206.51 476H207.51L207.52 487.6H206.35L206.34 477.84H206.63L201.78 486.12H201.21L196.33 477.84H196.65V487.6ZM220.09 487.6 225.39 476H226.6L231.91 487.6H230.62L225.74 476.71H226.24L221.36 487.6ZM222.17 484.51 222.54 483.51H229.29L229.66 484.51ZM248.5 487.71Q247.2 487.71 246.02 487.28Q244.84 486.85 244.18 486.19L244.67 485.25Q245.29 485.85 246.32 486.25Q247.35 486.66 248.49 486.66Q249.58 486.66 250.27 486.39Q250.96 486.11 251.29 485.65Q251.61 485.18 251.61 484.61Q251.61 483.93 251.23 483.52Q250.84 483.11 250.2 482.86Q249.57 482.62 248.81 482.44Q248.05 482.27 247.28 482.06Q246.52 481.84 245.89 481.5Q245.25 481.16 244.86 480.58Q244.47 480 244.47 479.08Q244.47 478.23 244.93 477.5Q245.38 476.78 246.32 476.34Q247.27 475.89 248.74 475.89Q249.72 475.89 250.69 476.17Q251.65 476.45 252.35 476.94L251.92 477.91Q251.19 477.41 250.35 477.18Q249.51 476.94 248.74 476.94Q247.69 476.94 247 477.23Q246.32 477.51 246 477.98Q245.68 478.45 245.68 479.04Q245.68 479.73 246.07 480.14Q246.46 480.55 247.09 480.79Q247.73 481.03 248.49 481.21Q249.25 481.39 250.01 481.6Q250.77 481.81 251.41 482.15Q252.04 482.49 252.43 483.06Q252.82 483.63 252.82 484.53Q252.82 485.38 252.36 486.1Q251.9 486.83 250.94 487.27Q249.98 487.71 248.5 487.71ZM289.36 487.78 282.94 481.2Q282.36 480.6 282.03 480.14Q281.7 479.68 281.56 479.26Q281.43 478.84 281.43 478.39Q281.43 477.65 281.79 477.09Q282.15 476.53 282.81 476.22Q283.47 475.91 284.35 475.91Q285.18 475.91 285.78 476.19Q286.38 476.47 286.72 476.98Q287.06 477.5 287.06 478.22Q287.06 478.86 286.75 479.4Q286.44 479.94 285.75 480.46Q285.05 480.99 283.87 481.63Q282.82 482.21 282.21 482.69Q281.61 483.17 281.37 483.63Q281.12 484.09 281.12 484.64Q281.12 485.26 281.47 485.73Q281.83 486.2 282.46 486.46Q283.1 486.72 283.94 486.72Q285.09 486.72 286 486.24Q286.91 485.75 287.53 484.78Q288.15 483.8 288.43 482.32L289.39 482.63Q289.07 484.29 288.3 485.42Q287.54 486.55 286.41 487.13Q285.29 487.71 283.87 487.71Q282.74 487.71 281.86 487.33Q280.98 486.96 280.47 486.29Q279.96 485.63 279.96 484.75Q279.96 484.01 280.29 483.39Q280.63 482.77 281.37 482.16Q282.1 481.56 283.33 480.89Q284.37 480.31 284.96 479.89Q285.55 479.46 285.8 479.08Q286.05 478.69 286.05 478.24Q286.05 477.59 285.61 477.2Q285.17 476.8 284.35 476.8Q283.49 476.8 283 477.24Q282.52 477.67 282.52 478.38Q282.52 478.72 282.63 479.03Q282.74 479.34 283.05 479.73Q283.35 480.12 283.89 480.69L290.04 487ZM322.4 487.71Q321.1 487.71 319.99 487.27Q318.88 486.83 318.06 486.03Q317.25 485.23 316.79 484.15Q316.33 483.08 316.33 481.8Q316.33 480.52 316.79 479.45Q317.25 478.37 318.07 477.57Q318.89 476.77 320 476.33Q321.11 475.89 322.41 475.89Q323.69 475.89 324.79 476.32Q325.89 476.75 326.67 477.59L325.89 478.37Q325.18 477.65 324.31 477.32Q323.45 476.99 322.46 476.99Q321.41 476.99 320.51 477.35Q319.62 477.71 318.95 478.36Q318.29 479.01 317.92 479.89Q317.56 480.76 317.56 481.8Q317.56 482.84 317.92 483.71Q318.29 484.59 318.95 485.24Q319.62 485.89 320.51 486.25Q321.41 486.61 322.46 486.61Q323.45 486.61 324.31 486.28Q325.18 485.95 325.89 485.21L326.67 485.99Q325.89 486.84 324.79 487.27Q323.69 487.71 322.4 487.71ZM345.51 487.71Q344.2 487.71 343.08 487.26Q341.96 486.82 341.14 486.02Q340.32 485.22 339.86 484.15Q339.41 483.07 339.41 481.8Q339.41 480.53 339.86 479.45Q340.32 478.38 341.14 477.58Q341.97 476.78 343.08 476.34Q344.19 475.89 345.5 475.89Q346.82 475.89 347.93 476.33Q349.04 476.78 349.86 477.57Q350.68 478.37 351.14 479.45Q351.59 480.52 351.59 481.8Q351.59 483.08 351.14 484.15Q350.68 485.23 349.86 486.03Q349.04 486.82 347.93 487.27Q346.82 487.71 345.51 487.71ZM345.5 486.61Q346.55 486.61 347.43 486.25Q348.32 485.89 348.98 485.24Q349.64 484.59 350 483.71Q350.37 482.84 350.37 481.8Q350.37 480.76 350.01 479.89Q349.64 479.02 348.98 478.36Q348.32 477.71 347.44 477.35Q346.55 476.99 345.5 476.99Q344.46 476.99 343.57 477.35Q342.68 477.71 342.02 478.36Q341.36 479.02 340.99 479.89Q340.63 480.76 340.63 481.8Q340.63 482.83 340.99 483.71Q341.36 484.58 342.02 485.24Q342.68 485.9 343.57 486.25Q344.46 486.61 345.5 486.61ZM365.66 487.6V476H366.66L374.66 486.08H374.13V476H375.34V487.6H374.34L366.34 477.52H366.87V487.6ZM393.5 487.71Q392.2 487.71 391.02 487.28Q389.84 486.85 389.18 486.19L389.67 485.25Q390.29 485.85 391.32 486.25Q392.35 486.66 393.49 486.66Q394.58 486.66 395.27 486.39Q395.96 486.11 396.29 485.65Q396.61 485.18 396.61 484.61Q396.61 483.93 396.23 483.52Q395.84 483.11 395.2 482.86Q394.57 482.62 393.81 482.44Q393.05 482.27 392.28 482.06Q391.52 481.84 390.89 481.5Q390.25 481.16 389.86 480.58Q389.47 480 389.47 479.08Q389.47 478.23 389.93 477.5Q390.38 476.78 391.32 476.34Q392.27 475.89 393.74 475.89Q394.72 475.89 395.69 476.17Q396.65 476.45 397.35 476.94L396.92 477.91Q396.19 477.41 395.35 477.18Q394.51 476.94 393.74 476.94Q392.69 476.94 392 477.23Q391.32 477.51 391 477.98Q390.68 478.45 390.68 479.04Q390.68 479.73 391.07 480.14Q391.46 480.55 392.09 480.79Q392.73 481.03 393.49 481.21Q394.25 481.39 395.01 481.6Q395.77 481.81 396.41 482.15Q397.04 482.49 397.43 483.06Q397.82 483.63 397.82 484.53Q397.82 485.38 397.36 486.1Q396.9 486.83 395.94 487.27Q394.98 487.71 393.5 487.71ZM413.39 487.6V477.07H409.31V476H418.69V477.07H414.61V487.6ZM431.37 487.6V476H435.7Q437.91 476 439.18 477.05Q440.45 478.1 440.45 479.97Q440.45 481.2 439.88 482.09Q439.31 482.97 438.24 483.45Q437.18 483.92 435.7 483.92H432.04L432.58 483.36V487.6ZM439.29 487.6 436.3 483.39H437.64L440.63 487.6ZM432.58 483.46 432.04 482.88H435.68Q437.42 482.88 438.32 482.11Q439.22 481.35 439.22 479.97Q439.22 478.58 438.32 477.82Q437.42 477.07 435.68 477.07H432.04L432.58 476.47ZM459 487.71Q456.78 487.71 455.51 486.42Q454.23 485.14 454.23 482.64V476H455.45V482.6Q455.45 484.65 456.38 485.63Q457.31 486.61 459.01 486.61Q460.71 486.61 461.64 485.63Q462.57 484.65 462.57 482.6V476H463.77V482.64Q463.77 485.14 462.49 486.42Q461.22 487.71 459 487.71ZM483.4 487.71Q482.1 487.71 480.99 487.27Q479.88 486.83 479.06 486.03Q478.25 485.23 477.79 484.15Q477.33 483.08 477.33 481.8Q477.33 480.52 477.79 479.45Q478.25 478.37 479.07 477.57Q479.89 476.77 481 476.33Q482.11 475.89 483.41 475.89Q484.69 475.89 485.79 476.32Q486.89 476.75 487.67 477.59L486.89 478.37Q486.18 477.65 485.31 477.32Q484.45 476.99 483.46 476.99Q482.41 476.99 481.51 477.35Q480.62 477.71 479.95 478.36Q479.29 479.01 478.92 479.89Q478.56 480.76 478.56 481.8Q478.56 482.84 478.92 483.71Q479.29 484.59 479.95 485.24Q480.62 485.89 481.51 486.25Q482.41 486.61 483.46 486.61Q484.45 486.61 485.31 486.28Q486.18 485.95 486.89 485.21L487.67 485.99Q486.89 486.84 485.79 487.27Q484.69 487.71 483.4 487.71ZM506.4 487.71Q505.1 487.71 503.99 487.27Q502.88 486.83 502.06 486.03Q501.25 485.23 500.79 484.15Q500.33 483.08 500.33 481.8Q500.33 480.52 500.79 479.45Q501.25 478.37 502.07 477.57Q502.89 476.77 504 476.33Q505.11 475.89 506.41 475.89Q507.69 475.89 508.79 476.32Q509.89 476.75 510.67 477.59L509.89 478.37Q509.18 477.65 508.31 477.32Q507.45 476.99 506.46 476.99Q505.41 476.99 504.51 477.35Q503.62 477.71 502.95 478.36Q502.29 479.01 501.92 479.89Q501.56 480.76 501.56 481.8Q501.56 482.84 501.92 483.71Q502.29 484.59 502.95 485.24Q503.62 485.89 504.51 486.25Q505.41 486.61 506.46 486.61Q507.45 486.61 508.31 486.28Q509.18 485.95 509.89 485.21L510.67 485.99Q509.89 486.84 508.79 487.27Q507.69 487.71 506.4 487.71ZM524.39 487.6V476H525.61V487.6ZM544.51 487.71Q543.2 487.71 542.08 487.26Q540.96 486.82 540.14 486.02Q539.32 485.22 538.86 484.15Q538.41 483.07 538.41 481.8Q538.41 480.53 538.86 479.45Q539.32 478.38 540.14 477.58Q540.97 476.78 542.08 476.34Q543.19 475.89 544.5 475.89Q545.82 475.89 546.93 476.33Q548.04 476.78 548.86 477.57Q549.68 478.37 550.14 479.45Q550.59 480.52 550.59 481.8Q550.59 483.08 550.14 484.15Q549.68 485.23 548.86 486.03Q548.04 486.82 546.93 487.27Q545.82 487.71 544.51 487.71ZM544.5 486.61Q545.55 486.61 546.43 486.25Q547.32 485.89 547.98 485.24Q548.64 484.59 549 483.71Q549.37 482.84 549.37 481.8Q549.37 480.76 549.01 479.89Q548.64 479.02 547.98 478.36Q547.32 477.71 546.44 477.35Q545.55 476.99 544.5 476.99Q543.46 476.99 542.57 477.35Q541.68 477.71 541.02 478.36Q540.36 479.02 539.99 479.89Q539.63 480.76 539.63 481.8Q539.63 482.83 539.99 483.71Q540.36 484.58 541.02 485.24Q541.68 485.9 542.57 486.25Q543.46 486.61 544.5 486.61ZM564.66 487.6V476H565.66L573.66 486.08H573.13V476H574.34V487.6H573.34L565.34 477.52H565.87V487.6Z"/></svg><small aria-hidden="true">Tenerife</small></h1>
+			<p class="lede" data-en-html="Your quote starts with &lt;em&gt;a few photos&lt;/em&gt;." data-it-html="Il suo preventivo comincia da &lt;em&gt;qualche foto&lt;/em&gt;.">Para su presupuesto, empezamos por <em>las fotos</em>.</p>
+			<p class="hero-p" data-en="Tell us the area and the job, and send us a few photos on WhatsApp. Then we take it from there." data-it="Ci dica la zona e il lavoro e ci mandi qualche foto su WhatsApp. Poi vediamo insieme.">Díganos la zona y el trabajo, y mándenos unas fotos por WhatsApp. Después lo vemos.</p>
+			<p class="typed"><span data-en="A quote for" data-it="Preventivo per">Presupuesto para</span> <b data-typed="[[&quot;su baño&quot;, &quot;your bathroom&quot;, &quot;il suo bagno&quot;], [&quot;su suelo&quot;, &quot;your floor&quot;, &quot;il suo pavimento&quot;], [&quot;su techo&quot;, &quot;your ceiling&quot;, &quot;il suo soffitto&quot;], [&quot;su apartamento&quot;, &quot;your apartment&quot;, &quot;il suo appartamento&quot;], [&quot;su reforma&quot;, &quot;your renovation&quot;, &quot;la sua ristrutturazione&quot;]]"><span data-en="your bathroom" data-it="il suo bagno">su baño</span></b></p>
 			<div class="cta">
-				<a class="btn btn-wa" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="quote"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Get a quote">Pedir presupuesto</span></a>
-				<a class="btn btn-round" href="tel:+34742091368" aria-label="Llamar al 742 09 13 68" data-en-label="Call 742 09 13 68"><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg></a>
+				<a class="btn btn-wa" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="quote"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Get a quote" data-it="Chieda preventivo">Pedir presupuesto</span></a>
+				<a class="btn btn-round" href="tel:+34742091368" aria-label="Llamar al 742 09 13 68" data-en-label="Call 742 09 13 68" data-it-label="Chiami il 742 09 13 68"><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg></a>
 			</div>
-			<p class="cta-note" data-en="WhatsApp opens with the message written: area, job and photos.">Se abre WhatsApp con el mensaje ya escrito: zona, trabajo y fotos.</p>
+			<p class="cta-note" data-en="WhatsApp opens with the message written: area, job and photos." data-it="Si apre WhatsApp con il messaggio già scritto: zona, lavoro e foto.">Se abre WhatsApp con el mensaje ya escrito: zona, trabajo y fotos.</p>
 		</div>
 		<div class="cards">
 			<figure class="card card-a">
-				<button type="button" data-zoom="assets/img/bano-full-1200.webp" data-cap="Baño terminado" data-cap-en="Finished bathroom" aria-label="Ampliar la foto: baño terminado" data-en-label="Enlarge the photo: finished bathroom">
-					<img src="assets/img/bano-480.webp" srcset="assets/img/bano-480.webp 480w, assets/img/bano-800.webp 800w" sizes="(min-width: 960px) 24rem, 56vw" width="480" height="600" fetchpriority="high" alt="Baño terminado con paredes y suelo en acabado efecto piedra, mampara de cristal y lavabo integrado" data-en-alt="Finished bathroom with stone-look walls and floor, a glass screen and a basin set into the countertop">
+				<button type="button" data-zoom="assets/img/bano-full-1200.webp" data-cap="Baño terminado" data-cap-en="Finished bathroom" data-cap-it="Bagno ultimato" aria-label="Ampliar la foto: baño terminado" data-en-label="Enlarge the photo: finished bathroom" data-it-label="Ingrandisca la foto: bagno ultimato">
+					<img src="assets/img/bano-480.webp" srcset="assets/img/bano-480.webp 480w, assets/img/bano-800.webp 800w" sizes="(min-width: 960px) 24rem, 56vw" width="480" height="600" fetchpriority="high" alt="Baño terminado con paredes y suelo en acabado efecto piedra, mampara de cristal y lavabo integrado" data-en-alt="Finished bathroom with stone-look walls and floor, a glass screen and a basin set into the countertop" data-it-alt="Bagno ultimato con pareti e pavimento effetto pietra, parete doccia in vetro e lavabo integrato nel piano">
 				</button>
 			</figure>
 			<figure class="card card-b">
-				<button type="button" data-zoom="assets/img/salon-1086.webp" data-cap="Suelo de gran formato en un salón con galería acristalada" data-cap-en="Large-format floor in a living room with a glazed gallery" aria-label="Ampliar la foto: suelo de gran formato" data-en-label="Enlarge the photo: large-format floor">
-					<img src="assets/img/salon-420.webp" srcset="assets/img/salon-420.webp 420w, assets/img/salon-760.webp 760w" sizes="(min-width: 960px) 17rem, 44vw" width="420" height="525" alt="Salón amplio con suelo claro de gran formato y el sol entrando por la galería acristalada" data-en-alt="Wide living room with a pale large-format floor and the sun coming in through the glazed gallery">
+				<button type="button" data-zoom="assets/img/salon-1086.webp" data-cap="Suelo de gran formato en un salón con galería acristalada" data-cap-en="Large-format floor in a living room with a glazed gallery" data-cap-it="Pavimento di grande formato in un soggiorno con veranda vetrata" aria-label="Ampliar la foto: suelo de gran formato" data-en-label="Enlarge the photo: large-format floor" data-it-label="Ingrandisca la foto: pavimento di grande formato">
+					<img src="assets/img/salon-420.webp" srcset="assets/img/salon-420.webp 420w, assets/img/salon-760.webp 760w" sizes="(min-width: 960px) 17rem, 44vw" width="420" height="525" alt="Salón amplio con suelo claro de gran formato y el sol entrando por la galería acristalada" data-en-alt="Wide living room with a pale large-format floor and the sun coming in through the glazed gallery" data-it-alt="Ampio soggiorno con pavimento chiaro di grande formato e il sole che entra dalla veranda vetrata">
 				</button>
 			</figure>
 			<div class="glass">
-				<p class="glass-r"><span>5,0</span><span class="stars" role="img" aria-label="5 estrellas" data-en-label="5 stars"><svg class="ico fill" style="--i:0" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:1" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:2" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:3" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:4" aria-hidden="true"><use href="#i-star"/></svg></span><a href="#opiniones"><span data-en="4 Google reviews">4 opiniones en Google</span></a></p>
-				<p class="status" data-status><i></i><span data-en="Mon–Fri 8:30–17:00 · Sat 9:00–14:00">L–V 8:30–17:00 · S 9:00–14:00</span></p>
+				<p class="glass-r"><span>5,0</span><span class="stars" role="img" aria-label="5 estrellas" data-en-label="5 stars" data-it-label="5 stelle"><svg class="ico fill" style="--i:0" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:1" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:2" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:3" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:4" aria-hidden="true"><use href="#i-star"/></svg></span><a href="#opiniones"><span data-en="4 Google reviews" data-it="4 recensioni su Google">4 opiniones en Google</span></a></p>
+				<p class="status" data-status><i></i><span data-en="Mon–Fri 8:30–17:00 · Sat 9:00–14:00" data-it="Lun–Ven 8:30–17:00 · Sab 9:00–14:00">L–V 8:30–17:00 · S 9:00–14:00</span></p>
 			</div>
 		</div>
 	</div>
 </section>
 
-<div class="ribbon" aria-hidden="true"><div class="ribbon-t"><span><b data-en="“Everything was completed on time”">«Todo se completó a tiempo»</b><i></i><b data-en="“The team was professional, punctual”">«El equipo fue profesional, puntual»</b><i></i><b data-en="“Great attention to detail”">«Gran atención a los detalles»</b><i></i><b data-en="“Excellent service from start to finish”">«Excelente servicio de principio a fin»</b><i></i><b data-en="“Highly recommended!”">«¡Muy recomendable!»</b><i></i><b data-en="5.0 ★ on Google">5,0 ★ en Google</b><i></i></span><span><b data-en="“Everything was completed on time”">«Todo se completó a tiempo»</b><i></i><b data-en="“The team was professional, punctual”">«El equipo fue profesional, puntual»</b><i></i><b data-en="“Great attention to detail”">«Gran atención a los detalles»</b><i></i><b data-en="“Excellent service from start to finish”">«Excelente servicio de principio a fin»</b><i></i><b data-en="“Highly recommended!”">«¡Muy recomendable!»</b><i></i><b data-en="5.0 ★ on Google">5,0 ★ en Google</b><i></i></span></div></div>
+<div class="ribbon" aria-hidden="true"><div class="ribbon-t"><span><b data-en="“Everything was completed on time”" data-it="«Tutto è stato completato nei tempi»">«Todo se completó a tiempo»</b><i></i><b data-en="“The team was professional, punctual”" data-it="«La squadra è stata professionale, puntuale»">«El equipo fue profesional, puntual»</b><i></i><b data-en="“Great attention to detail”" data-it="«Grande attenzione ai dettagli»">«Gran atención a los detalles»</b><i></i><b data-en="“Excellent service from start to finish”" data-it="«Servizio eccellente dall’inizio alla fine»">«Excelente servicio de principio a fin»</b><i></i><b data-en="“Highly recommended!”" data-it="«Consigliatissimo!»">«¡Muy recomendable!»</b><i></i><b data-en="5.0 ★ on Google" data-it="5,0 ★ su Google">5,0 ★ en Google</b><i></i></span><span><b data-en="“Everything was completed on time”" data-it="«Tutto è stato completato nei tempi»">«Todo se completó a tiempo»</b><i></i><b data-en="“The team was professional, punctual”" data-it="«La squadra è stata professionale, puntuale»">«El equipo fue profesional, puntual»</b><i></i><b data-en="“Great attention to detail”" data-it="«Grande attenzione ai dettagli»">«Gran atención a los detalles»</b><i></i><b data-en="“Excellent service from start to finish”" data-it="«Servizio eccellente dall’inizio alla fine»">«Excelente servicio de principio a fin»</b><i></i><b data-en="“Highly recommended!”" data-it="«Consigliatissimo!»">«¡Muy recomendable!»</b><i></i><b data-en="5.0 ★ on Google" data-it="5,0 ★ su Google">5,0 ★ en Google</b><i></i></span></div></div>
 
 <section class="band b-q dark" id="presupuesto" aria-labelledby="h-q">
 	<div class="wrap">
-		<p class="kick" data-rv><span data-en="01 · Get a quote">01 · Pedir presupuesto</span></p>
-		<h2 class="h" id="h-q" data-rv data-en="Your quote, in three steps">Su presupuesto, en tres pasos</h2>
-		<p class="sub" data-rv data-en="This is how we work: photos first, then we take it from there. Fill in what you can; your message writes itself alongside.">Así trabajamos: primero las fotos y después lo vemos. Rellene lo que pueda; su mensaje se va escribiendo solo.</p>
+		<p class="kick" data-rv><span data-en="01 · Get a quote" data-it="01 · Chieda preventivo">01 · Pedir presupuesto</span></p>
+		<h2 class="h" id="h-q" data-rv data-en="Your quote, in three steps" data-it="Il suo preventivo, in tre passi">Su presupuesto, en tres pasos</h2>
+		<p class="sub" data-rv data-en="This is how we work: photos first, then we take it from there. Fill in what you can; your message writes itself alongside." data-it="Lavoriamo così: prima le foto, poi vediamo insieme. Compili quello che può: il suo messaggio si scrive da solo, qui accanto.">Así trabajamos: primero las fotos y después lo vemos. Rellene lo que pueda; su mensaje se va escribiendo solo.</p>
 		<div class="q">
 			<div class="steps">
 				<div class="step" data-step="zona" data-rv>
 					<span class="tile" aria-hidden="true"><b>1</b><svg class="ico"><use href="#i-check"/></svg></span>
-					<h3 data-en="Where is the job?">¿Dónde es la obra?</h3>
+					<h3 data-en="Where is the job?" data-it="Dove dobbiamo venire?">¿Dónde es la obra?</h3>
 					<div class="ctl">
-						<label class="vh" for="f-zona" data-en="Town or area of Tenerife">Municipio o zona de Tenerife</label>
-						<input class="field" id="f-zona" list="munis" autocomplete="address-level2" enterkeyhint="next" placeholder="Municipio o zona de Tenerife" data-en-ph="Town or area of Tenerife">
+						<label class="vh" for="f-zona" data-en="Town or area of Tenerife" data-it="Comune o zona di Tenerife">Municipio o zona de Tenerife</label>
+						<input class="field" id="f-zona" list="munis" autocomplete="address-level2" enterkeyhint="next" placeholder="Municipio o zona de Tenerife" data-en-ph="Town or area of Tenerife" data-it-ph="Comune o zona di Tenerife">
 						<datalist id="munis"><option value="Adeje"><option value="Arafo"><option value="Arico"><option value="Arona"><option value="Buenavista del Norte"><option value="Candelaria"><option value="El Rosario"><option value="El Sauzal"><option value="El Tanque"><option value="Fasnia"><option value="Garachico"><option value="Granadilla de Abona"><option value="Guía de Isora"><option value="Güímar"><option value="Icod de los Vinos"><option value="La Guancha"><option value="La Matanza de Acentejo"><option value="La Orotava"><option value="La Victoria de Acentejo"><option value="Los Realejos"><option value="Los Silos"><option value="Puerto de la Cruz"><option value="San Cristóbal de La Laguna"><option value="San Juan de la Rambla"><option value="San Miguel de Abona"><option value="Santa Cruz de Tenerife"><option value="Santa Úrsula"><option value="Santiago del Teide"><option value="Tacoronte"><option value="Tegueste"><option value="Vilaflor de Chasna"></datalist>
 					</div>
 				</div>
 				<div class="step" data-step="trabajo" data-rv style="--d:80ms">
 					<span class="tile" aria-hidden="true"><b>2</b><svg class="ico"><use href="#i-check"/></svg></span>
-					<h3 data-en="What do you need done?">¿Qué trabajo necesita?</h3>
+					<h3 data-en="What do you need done?" data-it="Che lavoro le serve?">¿Qué trabajo necesita?</h3>
 					<div class="ctl">
-						<div class="chips" role="group" aria-label="Tipo de trabajo" data-en-label="Type of job" data-group="job"><button class="chip" type="button" aria-pressed="false" data-id="bano" data-en="Bathroom">Baño</button><button class="chip" type="button" aria-pressed="false" data-id="suelos" data-en="Flooring">Suelos</button><button class="chip" type="button" aria-pressed="false" data-id="pladur" data-en="Plasterboard ceilings">Techos de pladur</button><button class="chip" type="button" aria-pressed="false" data-id="electricidad" data-en="Electrics">Instalación eléctrica</button><button class="chip" type="button" aria-pressed="false" data-id="integral" data-en="Full renovation">Reforma completa</button><button class="chip" type="button" aria-pressed="false" data-id="obra" data-en="Building work">Construcción</button><button class="chip" type="button" aria-pressed="false" data-id="otro" data-en="Something else">Otro trabajo</button></div>
-						<label class="vh" for="f-det" data-en="Tell us a little more (optional)">Cuéntenos algo más (opcional)</label>
-						<textarea class="field" id="f-det" rows="2" placeholder="Cuéntenos algo más (opcional): qué hay ahora, medidas aproximadas, para cuándo…" data-en-ph="Tell us a little more (optional): what is there now, rough measurements, when…"></textarea>
+						<div class="chips" role="group" aria-label="Tipo de trabajo" data-en-label="Type of job" data-it-label="Tipo di lavoro" data-group="job"><button class="chip" type="button" aria-pressed="false" data-id="bano" data-en="Bathroom" data-it="Bagno">Baño</button><button class="chip" type="button" aria-pressed="false" data-id="suelos" data-en="Flooring" data-it="Pavimenti">Suelos</button><button class="chip" type="button" aria-pressed="false" data-id="pladur" data-en="Plasterboard ceilings" data-it="Controsoffitti in cartongesso">Techos de pladur</button><button class="chip" type="button" aria-pressed="false" data-id="electricidad" data-en="Electrics" data-it="Impianto elettrico">Instalación eléctrica</button><button class="chip" type="button" aria-pressed="false" data-id="integral" data-en="Full renovation" data-it="Ristrutturazione completa">Reforma completa</button><button class="chip" type="button" aria-pressed="false" data-id="obra" data-en="Building work" data-it="Lavori edili">Construcción</button><button class="chip" type="button" aria-pressed="false" data-id="otro" data-en="Something else" data-it="Altro lavoro">Otro trabajo</button></div>
+						<label class="vh" for="f-det" data-en="Tell us a little more (optional)" data-it="Ci racconti qualcosa in più (facoltativo)">Cuéntenos algo más (opcional)</label>
+						<textarea class="field" id="f-det" rows="2" placeholder="Cuéntenos algo más (opcional): qué hay ahora, medidas aproximadas, para cuándo…" data-en-ph="Tell us a little more (optional): what is there now, rough measurements, when…" data-it-ph="Ci racconti qualcosa in più (facoltativo): cosa c’è adesso, misure indicative, per quando…"></textarea>
 					</div>
 				</div>
 				<div class="step" data-step="fotos" data-rv style="--d:160ms">
 					<span class="tile" aria-hidden="true"><b>3</b><svg class="ico"><use href="#i-check"/></svg></span>
-					<h3 data-en="The photos">Las fotos</h3>
-					<p class="hint" data-en="They go in the same WhatsApp chat, right after your message. What will you send?">Van en el mismo chat de WhatsApp, justo después de su mensaje. ¿Qué nos va a enviar?</p>
+					<h3 data-en="The photos" data-it="Le foto">Las fotos</h3>
+					<p class="hint" data-en="They go in the same WhatsApp chat, right after your message. What will you send?" data-it="Vanno nella stessa chat di WhatsApp, subito dopo il suo messaggio. Cosa ci invierà?">Van en el mismo chat de WhatsApp, justo después de su mensaje. ¿Qué nos va a enviar?</p>
 					<div class="ctl">
-						<div class="chips" role="group" aria-label="Fotos que va a enviar" data-en-label="Photos you will send" data-group="shot"><button class="chip" type="button" aria-pressed="false" data-id="general" data-en="The whole room">Vista general</button><button class="chip" type="button" aria-pressed="false" data-id="detalle" data-en="Close-up of the job">Detalle de lo que hay que hacer</button><button class="chip" type="button" aria-pressed="false" data-id="medidas" data-en="Measurements or a plan">Medidas o plano</button><button class="chip" type="button" aria-pressed="false" data-id="video" data-en="A short video">Un vídeo corto</button></div>
-						<label class="lab" for="f-nom" data-en="Your name (optional)">Su nombre (opcional)</label>
+						<div class="chips" role="group" aria-label="Fotos que va a enviar" data-en-label="Photos you will send" data-it-label="Foto che invierà" data-group="shot"><button class="chip" type="button" aria-pressed="false" data-id="general" data-en="The whole room" data-it="Vista d’insieme">Vista general</button><button class="chip" type="button" aria-pressed="false" data-id="detalle" data-en="Close-up of the job" data-it="Dettaglio del lavoro da fare">Detalle de lo que hay que hacer</button><button class="chip" type="button" aria-pressed="false" data-id="medidas" data-en="Measurements or a plan" data-it="Misure o una pianta">Medidas o plano</button><button class="chip" type="button" aria-pressed="false" data-id="video" data-en="A short video" data-it="Un breve video">Un vídeo corto</button></div>
+						<label class="lab" for="f-nom" data-en="Your name (optional)" data-it="Il suo nome (facoltativo)">Su nombre (opcional)</label>
 						<input class="field" id="f-nom" autocomplete="given-name" enterkeyhint="done">
 					</div>
 				</div>
 			</div>
-			<aside class="chat" data-rv style="--d:120ms" aria-label="Su mensaje de WhatsApp" data-en-label="Your WhatsApp message">
-				<div class="chat-h"><i aria-hidden="true">C</i><p><b>CIMA Construcción &amp; Reformas</b><span>+34 742 09 13 68</span></p></div>
+			<aside class="chat" data-rv style="--d:120ms" aria-label="Su mensaje de WhatsApp" data-en-label="Your WhatsApp message" data-it-label="Il suo messaggio WhatsApp">
+				<div class="chat-h"><span class="av" aria-hidden="true"><svg viewBox="0 0 640 640" aria-hidden="true" focusable="false"><rect x="0" y="0" width="640" height="640" fill="#2e2e2e"/><g class="lg-mark"><path class="lg-bw" d="M276 136.7 313 109.8V252.6H276Z" fill="#f7f6fb"/><path class="lg-br" d="M326 154.6 363 181.6V252.6H326Z" fill="#ac2205"/><rect class="lg-ln" x="222.5" y="252.4" width="181.5" height="1.2" fill="#f7f6fb"/><g class="lg-bar"><rect class="lg-b0" x="222.5" y="264.9" width="59.7" height="6" fill="#1a7031"/><rect class="lg-b1" x="282.2" y="264.9" width="62.0" height="6" fill="#f7f6fb"/><rect class="lg-b2" x="344.2" y="264.9" width="59.8" height="6" fill="#ac2205"/></g></g><g class="lg-word" fill="none" stroke="#f7f6fb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path class="lg-c" d="M214.8 332.5A54 54 0 1 0 214.8 407.5" pathLength="1"/><path class="lg-i" d="M245 316V424" pathLength="1"/><path class="lg-m" d="M280.5 424V316L331.5 398.5 382.5 316V424" pathLength="1"/><path class="lg-a" d="M407.2 424 462.4 315.5 517.6 424" pathLength="1"/><path class="lg-a2" d="M422.6 392.6H502.2" pathLength="1"/></g><path class="lg-sub" fill="#f7f6fb" d="M81.37 487.6V476H85.7Q87.91 476 89.18 477.05Q90.45 478.1 90.45 479.97Q90.45 481.2 89.88 482.09Q89.31 482.97 88.24 483.45Q87.18 483.92 85.7 483.92H82.04L82.58 483.36V487.6ZM89.29 487.6 86.3 483.39H87.64L90.63 487.6ZM82.58 483.46 82.04 482.88H85.68Q87.42 482.88 88.32 482.11Q89.22 481.35 89.22 479.97Q89.22 478.58 88.32 477.82Q87.42 477.07 85.68 477.07H82.04L82.58 476.47ZM104.4 487.6V476H112.36V477.07H105.62V486.53H112.6V487.6ZM105.5 482.23V481.19H111.63V482.23ZM126.02 487.6V476H133.98V477.07H127.24V487.6ZM127.11 482.68V481.61H133.25V482.68ZM152.51 487.71Q151.2 487.71 150.08 487.26Q148.96 486.82 148.14 486.02Q147.32 485.22 146.86 484.15Q146.41 483.07 146.41 481.8Q146.41 480.53 146.86 479.45Q147.32 478.38 148.14 477.58Q148.97 476.78 150.08 476.34Q151.19 475.89 152.5 475.89Q153.82 475.89 154.93 476.33Q156.04 476.78 156.86 477.57Q157.68 478.37 158.14 479.45Q158.59 480.52 158.59 481.8Q158.59 483.08 158.14 484.15Q157.68 485.23 156.86 486.03Q156.04 486.82 154.93 487.27Q153.82 487.71 152.51 487.71ZM152.5 486.61Q153.55 486.61 154.43 486.25Q155.32 485.89 155.98 485.24Q156.64 484.59 157 483.71Q157.37 482.84 157.37 481.8Q157.37 480.76 157.01 479.89Q156.64 479.02 155.98 478.36Q155.32 477.71 154.44 477.35Q153.55 476.99 152.5 476.99Q151.46 476.99 150.57 477.35Q149.68 477.71 149.02 478.36Q148.36 479.02 147.99 479.89Q147.63 480.76 147.63 481.8Q147.63 482.83 147.99 483.71Q148.36 484.58 149.02 485.24Q149.68 485.9 150.57 486.25Q151.46 486.61 152.5 486.61ZM172.37 487.6V476H176.7Q178.91 476 180.18 477.05Q181.45 478.1 181.45 479.97Q181.45 481.2 180.88 482.09Q180.31 482.97 179.24 483.45Q178.18 483.92 176.7 483.92H173.04L173.58 483.36V487.6ZM180.29 487.6 177.3 483.39H178.64L181.63 487.6ZM173.58 483.46 173.04 482.88H176.68Q178.42 482.88 179.32 482.11Q180.22 481.35 180.22 479.97Q180.22 478.58 179.32 477.82Q178.42 477.07 176.68 477.07H173.04L173.58 476.47ZM195.48 487.6V476H196.48L201.78 485.05H201.25L206.51 476H207.51L207.52 487.6H206.35L206.34 477.84H206.63L201.78 486.12H201.21L196.33 477.84H196.65V487.6ZM220.09 487.6 225.39 476H226.6L231.91 487.6H230.62L225.74 476.71H226.24L221.36 487.6ZM222.17 484.51 222.54 483.51H229.29L229.66 484.51ZM248.5 487.71Q247.2 487.71 246.02 487.28Q244.84 486.85 244.18 486.19L244.67 485.25Q245.29 485.85 246.32 486.25Q247.35 486.66 248.49 486.66Q249.58 486.66 250.27 486.39Q250.96 486.11 251.29 485.65Q251.61 485.18 251.61 484.61Q251.61 483.93 251.23 483.52Q250.84 483.11 250.2 482.86Q249.57 482.62 248.81 482.44Q248.05 482.27 247.28 482.06Q246.52 481.84 245.89 481.5Q245.25 481.16 244.86 480.58Q244.47 480 244.47 479.08Q244.47 478.23 244.93 477.5Q245.38 476.78 246.32 476.34Q247.27 475.89 248.74 475.89Q249.72 475.89 250.69 476.17Q251.65 476.45 252.35 476.94L251.92 477.91Q251.19 477.41 250.35 477.18Q249.51 476.94 248.74 476.94Q247.69 476.94 247 477.23Q246.32 477.51 246 477.98Q245.68 478.45 245.68 479.04Q245.68 479.73 246.07 480.14Q246.46 480.55 247.09 480.79Q247.73 481.03 248.49 481.21Q249.25 481.39 250.01 481.6Q250.77 481.81 251.41 482.15Q252.04 482.49 252.43 483.06Q252.82 483.63 252.82 484.53Q252.82 485.38 252.36 486.1Q251.9 486.83 250.94 487.27Q249.98 487.71 248.5 487.71ZM289.36 487.78 282.94 481.2Q282.36 480.6 282.03 480.14Q281.7 479.68 281.56 479.26Q281.43 478.84 281.43 478.39Q281.43 477.65 281.79 477.09Q282.15 476.53 282.81 476.22Q283.47 475.91 284.35 475.91Q285.18 475.91 285.78 476.19Q286.38 476.47 286.72 476.98Q287.06 477.5 287.06 478.22Q287.06 478.86 286.75 479.4Q286.44 479.94 285.75 480.46Q285.05 480.99 283.87 481.63Q282.82 482.21 282.21 482.69Q281.61 483.17 281.37 483.63Q281.12 484.09 281.12 484.64Q281.12 485.26 281.47 485.73Q281.83 486.2 282.46 486.46Q283.1 486.72 283.94 486.72Q285.09 486.72 286 486.24Q286.91 485.75 287.53 484.78Q288.15 483.8 288.43 482.32L289.39 482.63Q289.07 484.29 288.3 485.42Q287.54 486.55 286.41 487.13Q285.29 487.71 283.87 487.71Q282.74 487.71 281.86 487.33Q280.98 486.96 280.47 486.29Q279.96 485.63 279.96 484.75Q279.96 484.01 280.29 483.39Q280.63 482.77 281.37 482.16Q282.1 481.56 283.33 480.89Q284.37 480.31 284.96 479.89Q285.55 479.46 285.8 479.08Q286.05 478.69 286.05 478.24Q286.05 477.59 285.61 477.2Q285.17 476.8 284.35 476.8Q283.49 476.8 283 477.24Q282.52 477.67 282.52 478.38Q282.52 478.72 282.63 479.03Q282.74 479.34 283.05 479.73Q283.35 480.12 283.89 480.69L290.04 487ZM322.4 487.71Q321.1 487.71 319.99 487.27Q318.88 486.83 318.06 486.03Q317.25 485.23 316.79 484.15Q316.33 483.08 316.33 481.8Q316.33 480.52 316.79 479.45Q317.25 478.37 318.07 477.57Q318.89 476.77 320 476.33Q321.11 475.89 322.41 475.89Q323.69 475.89 324.79 476.32Q325.89 476.75 326.67 477.59L325.89 478.37Q325.18 477.65 324.31 477.32Q323.45 476.99 322.46 476.99Q321.41 476.99 320.51 477.35Q319.62 477.71 318.95 478.36Q318.29 479.01 317.92 479.89Q317.56 480.76 317.56 481.8Q317.56 482.84 317.92 483.71Q318.29 484.59 318.95 485.24Q319.62 485.89 320.51 486.25Q321.41 486.61 322.46 486.61Q323.45 486.61 324.31 486.28Q325.18 485.95 325.89 485.21L326.67 485.99Q325.89 486.84 324.79 487.27Q323.69 487.71 322.4 487.71ZM345.51 487.71Q344.2 487.71 343.08 487.26Q341.96 486.82 341.14 486.02Q340.32 485.22 339.86 484.15Q339.41 483.07 339.41 481.8Q339.41 480.53 339.86 479.45Q340.32 478.38 341.14 477.58Q341.97 476.78 343.08 476.34Q344.19 475.89 345.5 475.89Q346.82 475.89 347.93 476.33Q349.04 476.78 349.86 477.57Q350.68 478.37 351.14 479.45Q351.59 480.52 351.59 481.8Q351.59 483.08 351.14 484.15Q350.68 485.23 349.86 486.03Q349.04 486.82 347.93 487.27Q346.82 487.71 345.51 487.71ZM345.5 486.61Q346.55 486.61 347.43 486.25Q348.32 485.89 348.98 485.24Q349.64 484.59 350 483.71Q350.37 482.84 350.37 481.8Q350.37 480.76 350.01 479.89Q349.64 479.02 348.98 478.36Q348.32 477.71 347.44 477.35Q346.55 476.99 345.5 476.99Q344.46 476.99 343.57 477.35Q342.68 477.71 342.02 478.36Q341.36 479.02 340.99 479.89Q340.63 480.76 340.63 481.8Q340.63 482.83 340.99 483.71Q341.36 484.58 342.02 485.24Q342.68 485.9 343.57 486.25Q344.46 486.61 345.5 486.61ZM365.66 487.6V476H366.66L374.66 486.08H374.13V476H375.34V487.6H374.34L366.34 477.52H366.87V487.6ZM393.5 487.71Q392.2 487.71 391.02 487.28Q389.84 486.85 389.18 486.19L389.67 485.25Q390.29 485.85 391.32 486.25Q392.35 486.66 393.49 486.66Q394.58 486.66 395.27 486.39Q395.96 486.11 396.29 485.65Q396.61 485.18 396.61 484.61Q396.61 483.93 396.23 483.52Q395.84 483.11 395.2 482.86Q394.57 482.62 393.81 482.44Q393.05 482.27 392.28 482.06Q391.52 481.84 390.89 481.5Q390.25 481.16 389.86 480.58Q389.47 480 389.47 479.08Q389.47 478.23 389.93 477.5Q390.38 476.78 391.32 476.34Q392.27 475.89 393.74 475.89Q394.72 475.89 395.69 476.17Q396.65 476.45 397.35 476.94L396.92 477.91Q396.19 477.41 395.35 477.18Q394.51 476.94 393.74 476.94Q392.69 476.94 392 477.23Q391.32 477.51 391 477.98Q390.68 478.45 390.68 479.04Q390.68 479.73 391.07 480.14Q391.46 480.55 392.09 480.79Q392.73 481.03 393.49 481.21Q394.25 481.39 395.01 481.6Q395.77 481.81 396.41 482.15Q397.04 482.49 397.43 483.06Q397.82 483.63 397.82 484.53Q397.82 485.38 397.36 486.1Q396.9 486.83 395.94 487.27Q394.98 487.71 393.5 487.71ZM413.39 487.6V477.07H409.31V476H418.69V477.07H414.61V487.6ZM431.37 487.6V476H435.7Q437.91 476 439.18 477.05Q440.45 478.1 440.45 479.97Q440.45 481.2 439.88 482.09Q439.31 482.97 438.24 483.45Q437.18 483.92 435.7 483.92H432.04L432.58 483.36V487.6ZM439.29 487.6 436.3 483.39H437.64L440.63 487.6ZM432.58 483.46 432.04 482.88H435.68Q437.42 482.88 438.32 482.11Q439.22 481.35 439.22 479.97Q439.22 478.58 438.32 477.82Q437.42 477.07 435.68 477.07H432.04L432.58 476.47ZM459 487.71Q456.78 487.71 455.51 486.42Q454.23 485.14 454.23 482.64V476H455.45V482.6Q455.45 484.65 456.38 485.63Q457.31 486.61 459.01 486.61Q460.71 486.61 461.64 485.63Q462.57 484.65 462.57 482.6V476H463.77V482.64Q463.77 485.14 462.49 486.42Q461.22 487.71 459 487.71ZM483.4 487.71Q482.1 487.71 480.99 487.27Q479.88 486.83 479.06 486.03Q478.25 485.23 477.79 484.15Q477.33 483.08 477.33 481.8Q477.33 480.52 477.79 479.45Q478.25 478.37 479.07 477.57Q479.89 476.77 481 476.33Q482.11 475.89 483.41 475.89Q484.69 475.89 485.79 476.32Q486.89 476.75 487.67 477.59L486.89 478.37Q486.18 477.65 485.31 477.32Q484.45 476.99 483.46 476.99Q482.41 476.99 481.51 477.35Q480.62 477.71 479.95 478.36Q479.29 479.01 478.92 479.89Q478.56 480.76 478.56 481.8Q478.56 482.84 478.92 483.71Q479.29 484.59 479.95 485.24Q480.62 485.89 481.51 486.25Q482.41 486.61 483.46 486.61Q484.45 486.61 485.31 486.28Q486.18 485.95 486.89 485.21L487.67 485.99Q486.89 486.84 485.79 487.27Q484.69 487.71 483.4 487.71ZM506.4 487.71Q505.1 487.71 503.99 487.27Q502.88 486.83 502.06 486.03Q501.25 485.23 500.79 484.15Q500.33 483.08 500.33 481.8Q500.33 480.52 500.79 479.45Q501.25 478.37 502.07 477.57Q502.89 476.77 504 476.33Q505.11 475.89 506.41 475.89Q507.69 475.89 508.79 476.32Q509.89 476.75 510.67 477.59L509.89 478.37Q509.18 477.65 508.31 477.32Q507.45 476.99 506.46 476.99Q505.41 476.99 504.51 477.35Q503.62 477.71 502.95 478.36Q502.29 479.01 501.92 479.89Q501.56 480.76 501.56 481.8Q501.56 482.84 501.92 483.71Q502.29 484.59 502.95 485.24Q503.62 485.89 504.51 486.25Q505.41 486.61 506.46 486.61Q507.45 486.61 508.31 486.28Q509.18 485.95 509.89 485.21L510.67 485.99Q509.89 486.84 508.79 487.27Q507.69 487.71 506.4 487.71ZM524.39 487.6V476H525.61V487.6ZM544.51 487.71Q543.2 487.71 542.08 487.26Q540.96 486.82 540.14 486.02Q539.32 485.22 538.86 484.15Q538.41 483.07 538.41 481.8Q538.41 480.53 538.86 479.45Q539.32 478.38 540.14 477.58Q540.97 476.78 542.08 476.34Q543.19 475.89 544.5 475.89Q545.82 475.89 546.93 476.33Q548.04 476.78 548.86 477.57Q549.68 478.37 550.14 479.45Q550.59 480.52 550.59 481.8Q550.59 483.08 550.14 484.15Q549.68 485.23 548.86 486.03Q548.04 486.82 546.93 487.27Q545.82 487.71 544.51 487.71ZM544.5 486.61Q545.55 486.61 546.43 486.25Q547.32 485.89 547.98 485.24Q548.64 484.59 549 483.71Q549.37 482.84 549.37 481.8Q549.37 480.76 549.01 479.89Q548.64 479.02 547.98 478.36Q547.32 477.71 546.44 477.35Q545.55 476.99 544.5 476.99Q543.46 476.99 542.57 477.35Q541.68 477.71 541.02 478.36Q540.36 479.02 539.99 479.89Q539.63 480.76 539.63 481.8Q539.63 482.83 539.99 483.71Q540.36 484.58 541.02 485.24Q541.68 485.9 542.57 486.25Q543.46 486.61 544.5 486.61ZM564.66 487.6V476H565.66L573.66 486.08H573.13V476H574.34V487.6H573.34L565.34 477.52H565.87V487.6Z"/></svg></span><p><b>CIMA Construcción &amp; Reformas</b><span>+34 742 09 13 68</span></p></div>
 				<div class="chat-b">
 					<div class="bub">
 						<p id="msg" lang="es" aria-live="polite">Hola, quisiera pedir un presupuesto.
@@ -619,13 +627,13 @@ Gracias.</p>
 						<div class="bub-m"><span id="msg-t"></span><svg class="ticks" viewBox="0 0 23 16" aria-hidden="true"><path d="m1.500 8.500 4.500 4.500L15 3.500"/><path d="m9 11.500 1.500 1.500L21 3.500"/></svg></div>
 					</div>
 					<div class="att" aria-hidden="true"><i><svg class="ico"><use href="#i-cam"/></svg></i><i><svg class="ico"><use href="#i-cam"/></svg></i><i><svg class="ico"><use href="#i-cam"/></svg></i></div>
-					<p class="att-l" data-en="+ your photos, in this chat">+ sus fotos, en este chat</p>
-					<span class="stamp" aria-hidden="true" data-en="Ready">Listo</span>
+					<p class="att-l" data-en="+ your photos, in this chat" data-it="+ le sue foto, in questa chat">+ sus fotos, en este chat</p>
+					<span class="stamp" aria-hidden="true" data-en="Ready" data-it="Pronto">Listo</span>
 				</div>
 				<div class="chat-f">
-					<a class="btn btn-wa" id="send" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="send"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Send on WhatsApp">Enviar por WhatsApp</span></a>
-					<p class="prog" aria-hidden="true"><i></i><i></i><i></i><span id="prog-t" data-en="Area, job and photos">Zona, trabajo y fotos</span></p>
-					<p data-en="WhatsApp opens with this message written (in Spanish, for the team). You send it and add your photos in the chat. You can also send it as it is and tell us there.">Se abre WhatsApp con este mensaje escrito. Usted lo envía y añade las fotos en el chat. También puede enviarlo tal cual y contárnoslo allí.</p>
+					<a class="btn btn-wa" id="send" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="send"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Send on WhatsApp" data-it="Invia su WhatsApp">Enviar por WhatsApp</span></a>
+					<p class="prog" aria-hidden="true"><i></i><i></i><i></i><span id="prog-t" data-en="Area, job and photos" data-it="Zona, lavoro e foto">Zona, trabajo y fotos</span></p>
+					<p data-en="WhatsApp opens with this message written (in Spanish, for the team). You send it and add your photos in the chat. You can also send it as it is and tell us there." data-it="Si apre WhatsApp con questo messaggio già scritto (in spagnolo, per la squadra). Lei lo invia e aggiunge le foto nella chat. Può anche inviarlo così com’è e raccontarci tutto lì.">Se abre WhatsApp con este mensaje escrito. Usted lo envía y añade las fotos en el chat. También puede enviarlo tal cual y contárnoslo allí.</p>
 				</div>
 			</aside>
 		</div>
@@ -635,83 +643,83 @@ Gracias.</p>
 <section class="band b-w" id="trabajos" aria-labelledby="h-w" data-rvg>
 	<div class="rays" aria-hidden="true"></div>
 	<div class="wrap">
-		<p class="kick" data-rv><span data-en="02 · Our work">02 · Trabajos</span></p>
-		<h2 class="h" id="h-w" data-rv data-en="Finished work, in full light">Obra terminada, a plena luz</h2>
-		<p class="sub" data-rv data-en="Photos of our own jobs. Tap the numbers to see what is in the bathroom.">Fotos de nuestros trabajos. Toque los números para ver qué hay en el baño.</p>
+		<p class="kick" data-rv><span data-en="02 · Our work" data-it="02 · I nostri lavori">02 · Trabajos</span></p>
+		<h2 class="h" id="h-w" data-rv data-en="Finished work, in full light" data-it="Lavori finiti, in piena luce">Obra terminada, a plena luz</h2>
+		<p class="sub" data-rv data-en="Photos of our own jobs. Tap the numbers to see what is in the bathroom." data-it="Foto dei nostri lavori. Tocchi i numeri per vedere cosa c’è nel bagno.">Fotos de nuestros trabajos. Toque los números para ver qué hay en el baño.</p>
 		<div class="work">
 			<figure class="spot" data-rv>
 				<div class="spot-ph">
-					<img src="assets/img/bano-800.webp" srcset="assets/img/bano-480.webp 480w, assets/img/bano-800.webp 800w, assets/img/bano-1200.webp 1200w" sizes="(min-width: 960px) 25rem, 92vw" width="800" height="1000" loading="lazy" decoding="async" alt="Baño terminado: ducha con mampara de cristal y hornacina, lavabo integrado en la encimera, paredes y suelo en acabado efecto piedra" data-en-alt="Finished bathroom: shower with a glass screen and a niche, a basin set into the countertop, stone-look walls and floor">
-					<button class="pin" type="button" style="--x:59;--y:9;--i:0" aria-pressed="false" aria-label="1: Ducha de techo" data-en-label="1: Overhead shower"><i aria-hidden="true">1</i><span class="tag" data-en="Overhead shower">Ducha de techo</span></button><button class="pin" type="button" style="--x:73;--y:31;--i:1" data-side="l" aria-pressed="false" aria-label="2: Hornacina en la pared de la ducha" data-en-label="2: Niche in the shower wall"><i aria-hidden="true">2</i><span class="tag" data-en="Niche in the shower wall">Hornacina en la pared de la ducha</span></button><button class="pin" type="button" style="--x:49;--y:40;--i:2" aria-pressed="false" aria-label="3: Mampara de cristal fija" data-en-label="3: Fixed glass screen"><i aria-hidden="true">3</i><span class="tag" data-en="Fixed glass screen">Mampara de cristal fija</span></button><button class="pin" type="button" style="--x:27;--y:53;--i:3" data-side="r" aria-pressed="false" aria-label="4: Lavabo integrado en la encimera" data-en-label="4: Basin set into the countertop"><i aria-hidden="true">4</i><span class="tag" data-en="Basin set into the countertop">Lavabo integrado en la encimera</span></button><button class="pin" type="button" style="--x:47;--y:84;--i:4" aria-pressed="false" aria-label="5: Paredes y suelo con el mismo acabado efecto piedra" data-en-label="5: Walls and floor in the same stone-look finish"><i aria-hidden="true">5</i><span class="tag" data-en="Walls and floor in the same stone-look finish">Paredes y suelo con el mismo acabado efecto piedra</span></button>
-					<button class="zoom-b" type="button" data-zoom="assets/img/bano-full-1200.webp" data-cap="Baño terminado" data-cap-en="Finished bathroom"><svg class="ico" aria-hidden="true"><use href="#i-zoom"/></svg><span data-en="Enlarge">Ampliar</span></button>
+					<img src="assets/img/bano-800.webp" srcset="assets/img/bano-480.webp 480w, assets/img/bano-800.webp 800w, assets/img/bano-1200.webp 1200w" sizes="(min-width: 960px) 25rem, 92vw" width="800" height="1000" loading="lazy" decoding="async" alt="Baño terminado: ducha con mampara de cristal y hornacina, lavabo integrado en la encimera, paredes y suelo en acabado efecto piedra" data-en-alt="Finished bathroom: shower with a glass screen and a niche, a basin set into the countertop, stone-look walls and floor" data-it-alt="Bagno ultimato: doccia con parete in vetro e nicchia, lavabo integrato nel piano, pareti e pavimento effetto pietra">
+					<button class="pin" type="button" style="--x:59;--y:9;--i:0" aria-pressed="false" aria-label="1: Ducha de techo" data-en-label="1: Overhead shower" data-it-label="1: Soffione a soffitto"><i aria-hidden="true">1</i><span class="tag" data-en="Overhead shower" data-it="Soffione a soffitto">Ducha de techo</span></button><button class="pin" type="button" style="--x:73;--y:31;--i:1" data-side="l" aria-pressed="false" aria-label="2: Hornacina en la pared de la ducha" data-en-label="2: Niche in the shower wall" data-it-label="2: Nicchia nella parete della doccia"><i aria-hidden="true">2</i><span class="tag" data-en="Niche in the shower wall" data-it="Nicchia nella parete della doccia">Hornacina en la pared de la ducha</span></button><button class="pin" type="button" style="--x:49;--y:40;--i:2" aria-pressed="false" aria-label="3: Mampara de cristal fija" data-en-label="3: Fixed glass screen" data-it-label="3: Parete doccia in vetro fissa"><i aria-hidden="true">3</i><span class="tag" data-en="Fixed glass screen" data-it="Parete doccia in vetro fissa">Mampara de cristal fija</span></button><button class="pin" type="button" style="--x:27;--y:53;--i:3" data-side="r" aria-pressed="false" aria-label="4: Lavabo integrado en la encimera" data-en-label="4: Basin set into the countertop" data-it-label="4: Lavabo integrato nel piano"><i aria-hidden="true">4</i><span class="tag" data-en="Basin set into the countertop" data-it="Lavabo integrato nel piano">Lavabo integrado en la encimera</span></button><button class="pin" type="button" style="--x:47;--y:84;--i:4" aria-pressed="false" aria-label="5: Paredes y suelo con el mismo acabado efecto piedra" data-en-label="5: Walls and floor in the same stone-look finish" data-it-label="5: Pareti e pavimento con la stessa finitura effetto pietra"><i aria-hidden="true">5</i><span class="tag" data-en="Walls and floor in the same stone-look finish" data-it="Pareti e pavimento con la stessa finitura effetto pietra">Paredes y suelo con el mismo acabado efecto piedra</span></button>
+					<button class="zoom-b" type="button" data-zoom="assets/img/bano-full-1200.webp" data-cap="Baño terminado" data-cap-en="Finished bathroom" data-cap-it="Bagno ultimato"><svg class="ico" aria-hidden="true"><use href="#i-zoom"/></svg><span data-en="Enlarge" data-it="Ingrandisca">Ampliar</span></button>
 				</div>
 			</figure>
 			<div class="legend" data-rv style="--d:120ms">
-				<h3 data-en="Finished bathroom">Baño terminado</h3>
-				<p data-en="What the photo shows, point by point.">Lo que se ve en la foto, punto por punto.</p>
-				<ol><li><button type="button" aria-pressed="false"><i aria-hidden="true">1</i><span data-en="Overhead shower">Ducha de techo</span></button></li><li><button type="button" aria-pressed="false"><i aria-hidden="true">2</i><span data-en="Niche in the shower wall">Hornacina en la pared de la ducha</span></button></li><li><button type="button" aria-pressed="false"><i aria-hidden="true">3</i><span data-en="Fixed glass screen">Mampara de cristal fija</span></button></li><li><button type="button" aria-pressed="false"><i aria-hidden="true">4</i><span data-en="Basin set into the countertop">Lavabo integrado en la encimera</span></button></li><li><button type="button" aria-pressed="false"><i aria-hidden="true">5</i><span data-en="Walls and floor in the same stone-look finish">Paredes y suelo con el mismo acabado efecto piedra</span></button></li></ol>
+				<h3 data-en="Finished bathroom" data-it="Bagno ultimato">Baño terminado</h3>
+				<p data-en="What the photo shows, point by point." data-it="Cosa si vede nella foto, punto per punto.">Lo que se ve en la foto, punto por punto.</p>
+				<ol><li><button type="button" aria-pressed="false"><i aria-hidden="true">1</i><span data-en="Overhead shower" data-it="Soffione a soffitto">Ducha de techo</span></button></li><li><button type="button" aria-pressed="false"><i aria-hidden="true">2</i><span data-en="Niche in the shower wall" data-it="Nicchia nella parete della doccia">Hornacina en la pared de la ducha</span></button></li><li><button type="button" aria-pressed="false"><i aria-hidden="true">3</i><span data-en="Fixed glass screen" data-it="Parete doccia in vetro fissa">Mampara de cristal fija</span></button></li><li><button type="button" aria-pressed="false"><i aria-hidden="true">4</i><span data-en="Basin set into the countertop" data-it="Lavabo integrato nel piano">Lavabo integrado en la encimera</span></button></li><li><button type="button" aria-pressed="false"><i aria-hidden="true">5</i><span data-en="Walls and floor in the same stone-look finish" data-it="Pareti e pavimento con la stessa finitura effetto pietra">Paredes y suelo con el mismo acabado efecto piedra</span></button></li></ol>
 			</div>
 		</div>
 		<div class="strip-w" data-rv>
 			<ul class="strip" id="strip">
-				<li class="shot"><figure><button type="button" data-zoom="assets/img/salon-1086.webp" data-cap="Suelo de gran formato en un salón con galería acristalada" data-cap-en="Large-format floor in a living room with a glazed gallery" aria-label="Ampliar la foto" data-en-label="Enlarge the photo"><img src="assets/img/salon-420.webp" srcset="assets/img/salon-420.webp 420w, assets/img/salon-760.webp 760w" sizes="(min-width: 960px) 22rem, 74vw" width="420" height="525" loading="lazy" decoding="async" alt="Salón amplio con suelo claro de gran formato; el sol dibuja franjas al entrar por la galería" data-en-alt="Wide living room with a pale large-format floor; the sun draws stripes through the gallery"></button><figcaption data-en="Large-format floor in a living room with a glazed gallery">Suelo de gran formato en un salón con galería acristalada</figcaption></figure></li>
-				<li class="shot"><figure><button type="button" data-zoom="assets/img/galeria-1086.webp" data-cap="Suelo de gran formato junto a la cristalera" data-cap-en="Large-format tiles along the glazing" aria-label="Ampliar la foto" data-en-label="Enlarge the photo"><img src="assets/img/galeria-420.webp" srcset="assets/img/galeria-420.webp 420w, assets/img/galeria-760.webp 760w" sizes="(min-width: 960px) 22rem, 74vw" width="420" height="525" loading="lazy" decoding="async" alt="Suelo claro de gran formato junto a una cristalera con carpintería oscura; fuera, plataneras" data-en-alt="Pale large-format floor along dark-framed glazing; banana plants outside"></button><figcaption data-en="Large-format tiles along the glazing">Suelo de gran formato junto a la cristalera</figcaption></figure></li>
-				<li class="shot soon"><div><svg class="ico" aria-hidden="true"><use href="#i-cam"/></svg><b data-en="More jobs, soon">Más obras, pronto</b><span data-en="The next finished jobs will go here.">Aquí irán las próximas obras terminadas.</span></div></li>
+				<li class="shot"><figure><button type="button" data-zoom="assets/img/salon-1086.webp" data-cap="Suelo de gran formato en un salón con galería acristalada" data-cap-en="Large-format floor in a living room with a glazed gallery" data-cap-it="Pavimento di grande formato in un soggiorno con veranda vetrata" aria-label="Ampliar la foto" data-en-label="Enlarge the photo" data-it-label="Ingrandisca la foto"><img src="assets/img/salon-420.webp" srcset="assets/img/salon-420.webp 420w, assets/img/salon-760.webp 760w" sizes="(min-width: 960px) 22rem, 74vw" width="420" height="525" loading="lazy" decoding="async" alt="Salón amplio con suelo claro de gran formato; el sol dibuja franjas al entrar por la galería" data-en-alt="Wide living room with a pale large-format floor; the sun draws stripes through the gallery" data-it-alt="Ampio soggiorno con pavimento chiaro di grande formato; il sole disegna strisce entrando dalla veranda"></button><figcaption data-en="Large-format floor in a living room with a glazed gallery" data-it="Pavimento di grande formato in un soggiorno con veranda vetrata">Suelo de gran formato en un salón con galería acristalada</figcaption></figure></li>
+				<li class="shot"><figure><button type="button" data-zoom="assets/img/galeria-1086.webp" data-cap="Suelo de gran formato junto a la cristalera" data-cap-en="Large-format tiles along the glazing" data-cap-it="Pavimento di grande formato lungo la vetrata" aria-label="Ampliar la foto" data-en-label="Enlarge the photo" data-it-label="Ingrandisca la foto"><img src="assets/img/galeria-420.webp" srcset="assets/img/galeria-420.webp 420w, assets/img/galeria-760.webp 760w" sizes="(min-width: 960px) 22rem, 74vw" width="420" height="525" loading="lazy" decoding="async" alt="Suelo claro de gran formato junto a una cristalera con carpintería oscura; fuera, plataneras" data-en-alt="Pale large-format floor along dark-framed glazing; banana plants outside" data-it-alt="Pavimento chiaro di grande formato lungo una vetrata con infissi scuri; fuori, piante di banano"></button><figcaption data-en="Large-format tiles along the glazing" data-it="Pavimento di grande formato lungo la vetrata">Suelo de gran formato junto a la cristalera</figcaption></figure></li>
+				<li class="shot soon"><div><svg class="ico" aria-hidden="true"><use href="#i-cam"/></svg><b data-en="More jobs, soon" data-it="Altri lavori, presto">Más obras, pronto</b><span data-en="The next finished jobs will go here." data-it="Qui arriveranno i prossimi lavori finiti.">Aquí irán las próximas obras terminadas.</span></div></li>
 			</ul>
-			<p class="count" aria-hidden="true"><span id="strip-n">1 / 3</span><i id="strip-p"></i><span data-en="swipe">deslice</span></p>
+			<p class="count" aria-hidden="true"><span id="strip-n">1 / 3</span><i id="strip-p"></i><span data-en="swipe" data-it="scorra">deslice</span></p>
 		</div>
 	</div>
 </section>
 
 <section class="band b-n dark" id="clientes" aria-labelledby="h-n">
 	<div class="wrap">
-		<p class="kick" data-rv><span data-en="03 · In our clients’ words">03 · Lo cuentan los clientes</span></p>
-		<h2 class="h" id="h-n" data-rv data-en="What our clients say we did">Lo que nuestros clientes cuentan que hicimos</h2>
-		<p class="sub" data-rv data-en="Jobs named in their Google reviews, in their own words. Is yours not here? Ask us anyway.">Trabajos que nombran en sus opiniones de Google, con sus palabras. ¿El suyo no está? Pregúntenos igual.</p>
-		<ul class="named"><li class="nm" data-rv style="--d:0ms"><svg class="il" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5" fill="#d9c8ac"/><path d="M6 20h36M6 31h36" stroke="#b9a384" stroke-width="1.5"/><path d="M15 12h12v5" fill="none" stroke="#2a1c14" stroke-width="2.6" stroke-linecap="round"/><rect x="21" y="16" width="12" height="4" rx="2" fill="#2a1c14"/><path d="M24 24v4M27.500 25v5M31 24v4" stroke="#7cc4e8" stroke-width="2.4" stroke-linecap="round"/><rect x="10" y="33" width="28" height="5" rx="2.500" fill="#f9f6f0"/></svg><h3 data-en="Bathroom renovation">Reforma de baño</h3><blockquote><span data-en="“We are very happy with our bathroom renovation.”">«Estamos muy contentos con la renovación de nuestro baño.»</span> <cite>Carlotta S. · Manuel C.</cite></blockquote><button class="add" type="button" data-job="bano" aria-pressed="false"><span data-en="Ask for a quote for this">Pedir presupuesto de esto</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></li><li class="nm" data-rv style="--d:70ms"><svg class="il" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5" fill="#f9f6f0"/><path d="M11 11h26v26H11z" fill="none" stroke="#2a1c14" stroke-width="2.6"/><path d="M24 11v10M24 27v10M11 24h7M24 24h13" stroke="#2a1c14" stroke-width="2.200"/><path d="M24 21a6 6 0 0 1 6 6" fill="none" stroke="#f2c463" stroke-width="2.200"/><rect x="13.500" y="27.500" width="8" height="7" fill="#d9c8ac"/><rect x="27" y="13.500" width="7.500" height="7.500" fill="#cfe3d3"/></svg><h3 data-en="A whole apartment">Un apartamento, de arriba abajo</h3><blockquote><span data-en="“They completely transformed our apartment.”">«Transformaron por completo nuestro apartamento.»</span> <cite>Thais C.</cite></blockquote><button class="add" type="button" data-job="integral" aria-pressed="false"><span data-en="Ask for a quote for this">Pedir presupuesto de esto</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></li><li class="nm" data-rv style="--d:140ms"><svg class="il" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5" fill="#cfe3d3"/><path d="M24 12 42 24 24 36 6 24Z" fill="#e9dec9"/><path d="M15 18 33 30M33 18 15 30" stroke="#b9a384" stroke-width="1.6"/><path d="M24 12 42 24 24 36 6 24Z" fill="none" stroke="#2a1c14" stroke-width="2.400" stroke-linejoin="round"/><path d="M27 15.500 37 22l-5 3.500-10-6.500Z" fill="#f2c463"/></svg><h3 data-en="New flooring">Suelos nuevos</h3><blockquote><span data-en="“…with new flooring…”">«…con suelos nuevos…»</span> <cite>Thais C.</cite></blockquote><button class="add" type="button" data-job="suelos" aria-pressed="false"><span data-en="Ask for a quote for this">Pedir presupuesto de esto</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></li><li class="nm" data-rv style="--d:210ms"><svg class="il" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5" fill="#f2c463"/><path d="M6 11a5 5 0 0 1 5-5h26a5 5 0 0 1 5 5v9H6Z" fill="#f9f6f0"/><path d="M6 20h36" stroke="#2a1c14" stroke-width="2.400"/><path d="M19 13h10" stroke="#b9a384" stroke-width="2"/><circle cx="16" cy="20" r="3" fill="#2a1c14"/><circle cx="32" cy="20" r="3" fill="#2a1c14"/><path d="m16 25-4 12h8Zm16 0-4 12h8Z" fill="#fff3d6"/></svg><h3 data-en="Plasterboard ceilings">Techos de pladur</h3><blockquote><span data-en="“…plasterboard ceilings…”">«…techos de pladur…»</span> <cite>Thais C.</cite></blockquote><button class="add" type="button" data-job="pladur" aria-pressed="false"><span data-en="Ask for a quote for this">Pedir presupuesto de esto</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></li><li class="nm" data-rv style="--d:280ms"><svg class="il" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5" fill="#2a1c14"/><rect x="12" y="12" width="24" height="24" rx="4" fill="#f9f6f0"/><circle cx="24" cy="24" r="8" fill="#d9c8ac"/><circle cx="20.500" cy="24" r="1.800" fill="#2a1c14"/><circle cx="27.500" cy="24" r="1.800" fill="#2a1c14"/><path d="m33 8-4 6h4l-3 6" fill="none" stroke="#f2c463" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><h3 data-en="Electrics">Instalación eléctrica</h3><blockquote><span data-en="“…electrical upgrades…”">«…mejoras en la instalación eléctrica…»</span> <cite>Thais C.</cite></blockquote><button class="add" type="button" data-job="electricidad" aria-pressed="false"><span data-en="Ask for a quote for this">Pedir presupuesto de esto</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></li></ul>
+		<p class="kick" data-rv><span data-en="03 · In our clients’ words" data-it="03 · Lo raccontano i clienti">03 · Lo cuentan los clientes</span></p>
+		<h2 class="h" id="h-n" data-rv data-en="What our clients say we did" data-it="Cosa raccontano i clienti dei nostri lavori">Lo que nuestros clientes cuentan que hicimos</h2>
+		<p class="sub" data-rv data-en="Jobs named in their Google reviews, in their own words. Is yours not here? Ask us anyway." data-it="I lavori citati nelle loro recensioni su Google, con le loro parole. Il suo non c’è? Ce lo chieda comunque.">Trabajos que nombran en sus opiniones de Google, con sus palabras. ¿El suyo no está? Pregúntenos igual.</p>
+		<ul class="named"><li class="nm" data-rv style="--d:0ms"><svg class="il" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5" fill="#d9c8ac"/><path d="M6 20h36M6 31h36" stroke="#b9a384" stroke-width="1.5"/><path d="M15 12h12v5" fill="none" stroke="#2e2e2e" stroke-width="2.6" stroke-linecap="round"/><rect x="21" y="16" width="12" height="4" rx="2" fill="#2e2e2e"/><path d="M24 24v4M27.500 25v5M31 24v4" stroke="#7cc4e8" stroke-width="2.4" stroke-linecap="round"/><rect x="10" y="33" width="28" height="5" rx="2.500" fill="#f7f6fb"/></svg><h3 data-en="Bathroom renovation" data-it="Ristrutturazione del bagno">Reforma de baño</h3><blockquote><span data-en="“We are very happy with our bathroom renovation.”" data-it="«Siamo molto contenti della ristrutturazione del nostro bagno.»">«Estamos muy contentos con la renovación de nuestro baño.»</span> <cite>Carlotta S. · Manuel C.</cite></blockquote><button class="add" type="button" data-job="bano" aria-pressed="false"><span data-en="Ask for a quote for this" data-it="Chieda un preventivo per questo">Pedir presupuesto de esto</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></li><li class="nm" data-rv style="--d:70ms"><svg class="il" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5" fill="#f7f6fb"/><path d="M11 11h26v26H11z" fill="none" stroke="#2e2e2e" stroke-width="2.6"/><path d="M24 11v10M24 27v10M11 24h7M24 24h13" stroke="#2e2e2e" stroke-width="2.200"/><path d="M24 21a6 6 0 0 1 6 6" fill="none" stroke="#ac2205" stroke-width="2.200"/><rect x="13.500" y="27.500" width="8" height="7" fill="#d9c8ac"/><rect x="27" y="13.500" width="7.500" height="7.500" fill="#e4e2e8"/></svg><h3 data-en="A whole apartment" data-it="Un appartamento, da cima a fondo">Un apartamento, de arriba abajo</h3><blockquote><span data-en="“They completely transformed our apartment.”" data-it="«Hanno trasformato completamente il nostro appartamento.»">«Transformaron por completo nuestro apartamento.»</span> <cite>Thais C.</cite></blockquote><button class="add" type="button" data-job="integral" aria-pressed="false"><span data-en="Ask for a quote for this" data-it="Chieda un preventivo per questo">Pedir presupuesto de esto</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></li><li class="nm" data-rv style="--d:140ms"><svg class="il" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5" fill="#e4e2e8"/><path d="M24 12 42 24 24 36 6 24Z" fill="#e9dec9"/><path d="M15 18 33 30M33 18 15 30" stroke="#b9a384" stroke-width="1.6"/><path d="M24 12 42 24 24 36 6 24Z" fill="none" stroke="#2e2e2e" stroke-width="2.400" stroke-linejoin="round"/><path d="M27 15.500 37 22l-5 3.500-10-6.500Z" fill="#ac2205"/></svg><h3 data-en="New flooring" data-it="Pavimenti nuovi">Suelos nuevos</h3><blockquote><span data-en="“…with new flooring…”" data-it="«…con pavimenti nuovi…»">«…con suelos nuevos…»</span> <cite>Thais C.</cite></blockquote><button class="add" type="button" data-job="suelos" aria-pressed="false"><span data-en="Ask for a quote for this" data-it="Chieda un preventivo per questo">Pedir presupuesto de esto</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></li><li class="nm" data-rv style="--d:210ms"><svg class="il" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5" fill="#ac2205"/><path d="M6 11a5 5 0 0 1 5-5h26a5 5 0 0 1 5 5v9H6Z" fill="#f7f6fb"/><path d="M6 20h36" stroke="#2e2e2e" stroke-width="2.400"/><path d="M19 13h10" stroke="#b9a384" stroke-width="2"/><circle cx="16" cy="20" r="3" fill="#2e2e2e"/><circle cx="32" cy="20" r="3" fill="#2e2e2e"/><path d="m16 25-4 12h8Zm16 0-4 12h8Z" fill="#f6d6cd"/></svg><h3 data-en="Plasterboard ceilings" data-it="Controsoffitti in cartongesso">Techos de pladur</h3><blockquote><span data-en="“…plasterboard ceilings…”" data-it="«…controsoffitti in cartongesso…»">«…techos de pladur…»</span> <cite>Thais C.</cite></blockquote><button class="add" type="button" data-job="pladur" aria-pressed="false"><span data-en="Ask for a quote for this" data-it="Chieda un preventivo per questo">Pedir presupuesto de esto</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></li><li class="nm" data-rv style="--d:280ms"><svg class="il" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5" fill="#2e2e2e"/><rect x="12" y="12" width="24" height="24" rx="4" fill="#f7f6fb"/><circle cx="24" cy="24" r="8" fill="#d9c8ac"/><circle cx="20.500" cy="24" r="1.800" fill="#2e2e2e"/><circle cx="27.500" cy="24" r="1.800" fill="#2e2e2e"/><path d="m33 8-4 6h4l-3 6" fill="none" stroke="#ac2205" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><h3 data-en="Electrics" data-it="Impianto elettrico">Instalación eléctrica</h3><blockquote><span data-en="“…electrical upgrades…”" data-it="«…migliorie all’impianto elettrico…»">«…mejoras en la instalación eléctrica…»</span> <cite>Thais C.</cite></blockquote><button class="add" type="button" data-job="electricidad" aria-pressed="false"><span data-en="Ask for a quote for this" data-it="Chieda un preventivo per questo">Pedir presupuesto de esto</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></li></ul>
 	</div>
 </section>
 
 <section class="band b-o" id="opiniones" aria-labelledby="h-o" data-rvg>
 	<div class="rays" aria-hidden="true"></div>
 	<div class="wrap">
-		<p class="kick" data-rv><span data-en="04 · Reviews">04 · Opiniones</span></p>
-		<h2 class="vh" id="h-o" data-en="Google reviews">Opiniones en Google</h2>
+		<p class="kick" data-rv><span data-en="04 · Reviews" data-it="04 · Recensioni">04 · Opiniones</span></p>
+		<h2 class="vh" id="h-o" data-en="Google reviews" data-it="Recensioni su Google">Opiniones en Google</h2>
 		<div class="op">
 			<div class="op-l">
 				<div class="score" data-rv>
 					<p class="num" aria-hidden="true"><span class="odo"><span class="col" style="--n:5;--k:0"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></span><span>,</span><span class="col" style="--n:10;--k:2"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></span></span></p>
 					<div>
-						<span class="stars" role="img" aria-label="5,0 de 5 en Google" data-en-label="5.0 out of 5 on Google"><svg class="ico fill" style="--i:0" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:1" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:2" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:3" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:4" aria-hidden="true"><use href="#i-star"/></svg></span>
-						<p><span data-en="4 reviews on Google.">4 opiniones en Google.</span> <a href="https://maps.google.com/?cid=1074917146767639524" rel="noopener" data-en="See them on Google">Verlas en Google</a></p>
+						<span class="stars" role="img" aria-label="5,0 de 5 en Google" data-en-label="5.0 out of 5 on Google" data-it-label="5,0 su 5 su Google"><svg class="ico fill" style="--i:0" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:1" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:2" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:3" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" style="--i:4" aria-hidden="true"><use href="#i-star"/></svg></span>
+						<p><span data-en="4 reviews on Google." data-it="4 recensioni su Google.">4 opiniones en Google.</span> <a href="https://maps.google.com/?cid=1074917146767639524" rel="noopener" data-en="See them on Google" data-it="Le legga su Google">Verlas en Google</a></p>
 					</div>
 				</div>
 				<blockquote data-rv style="--d:120ms">
-					<p class="pull" lang="es" data-en-lang="en"><span data-en="“Everything was completed on time with great attention to detail.”">«Todo se completó a tiempo con gran atención a los detalles.»</span></p>
-					<footer>Carlotta S. · Google</footer>
+					<p class="pull" lang="es" data-en-lang="en" data-it-lang="it"><span data-en="“Everything was completed on time with great attention to detail.”" data-it="«Tutto è stato completato nei tempi, con grande attenzione ai dettagli.»">«Todo se completó a tiempo con gran atención a los detalles.»</span></p>
+					<footer><span data-en="Carlotta S. · Google · our translation" data-it="Carlotta S. · Google · traduzione nostra">Carlotta S. · Google</span></footer>
 				</blockquote>
 			</div>
-			<div class="revs"><blockquote class="rev" data-rv style="--d:0ms"><span class="stars" role="img" aria-label="5 estrellas" data-en-label="5 stars"><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg></span><p lang="es" data-en-lang="en" data-en="I had an excellent experience with CIMA Reformas &amp; Construction. The team was professional, punctual, and paid great attention to every detail throughout the renovation. They completely transformed our apartment with new flooring, plasterboard ceilings, electrical upgrades, and beautiful finishing touches. Communication was clear from start to finish, and the project was completed on time. I highly recommend CIMA to anyone looking for high-quality renovation services in Tenerife.">Tuve una experiencia excelente con CIMA Reformas &amp; Construction. El equipo fue profesional, puntual y cuidó cada detalle durante toda la reforma. Transformaron por completo nuestro apartamento con suelos nuevos, techos de pladur, mejoras en la instalación eléctrica y unos acabados preciosos. La comunicación fue clara de principio a fin y la obra se terminó a tiempo. Recomiendo CIMA a cualquiera que busque una reforma de calidad en Tenerife.</p><footer><b>Thais C.</b><span data-en="Google · August 2026">Google · agosto de 2026</span><span class="tr" data-en="Original review, in English.">Traducida del inglés (la original está en la versión EN).</span></footer></blockquote><blockquote class="rev" data-rv style="--d:70ms"><span class="stars" role="img" aria-label="5 estrellas" data-en-label="5 stars"><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg></span><p lang="es" data-en-lang="en" data-en="Excellent service from start to finish. The team was professional, punctual and delivered exceptional quality. Highly recommended! We are very happy with our bathroom renovation. Everything was completed on time with great attention to detail. Thank you, CIMA!">Excelente servicio de principio a fin. El equipo fue profesional, puntual y ofreció una calidad excepcional. ¡Muy recomendable! Estamos muy contentos con la renovación de nuestro baño. Todo se completó a tiempo con gran atención a los detalles. ¡Gracias, CIMA!</p><footer><b>Carlotta S.</b><span data-en="Google · September 2026">Google · septiembre de 2026</span><span class="tr" data-en="Translated from Spanish.">Opinión original, en español.</span></footer></blockquote><blockquote class="rev" data-rv style="--d:140ms"><span class="stars" role="img" aria-label="5 estrellas" data-en-label="5 stars"><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg></span><p lang="es" data-en-lang="en" data-en="We are very happy with our bathroom renovation. Everything was completed on time with great attention to detail. Thank you, CIMA!">Estamos muy contentos con la reforma de nuestro baño. Todo se terminó a tiempo y con mucha atención al detalle. ¡Gracias, CIMA!</p><footer><b>Manuel C.</b><span data-en="Google · September 2026">Google · septiembre de 2026</span><span class="tr" data-en="Original review, in English.">Traducida del inglés (la original está en la versión EN).</span></footer></blockquote><blockquote class="rev" data-rv style="--d:210ms"><span class="stars" role="img" aria-label="5 estrellas" data-en-label="5 stars"><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg></span><p lang="it">Eccelenti</p><footer><b>Ida C.</b><span data-en="Google · September 2026">Google · septiembre de 2026</span></footer></blockquote></div>
+			<div class="revs"><blockquote class="rev" data-rv style="--d:0ms"><span class="stars" role="img" aria-label="5 estrellas" data-en-label="5 stars" data-it-label="5 stelle"><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg></span><p lang="es" data-en-lang="en" data-it-lang="it" data-en="I had an excellent experience with CIMA Reformas &amp; Construction. The team was professional, punctual, and paid great attention to every detail throughout the renovation. They completely transformed our apartment with new flooring, plasterboard ceilings, electrical upgrades, and beautiful finishing touches. Communication was clear from start to finish, and the project was completed on time. I highly recommend CIMA to anyone looking for high-quality renovation services in Tenerife." data-it="Ho avuto un’esperienza eccellente con CIMA Reformas &amp; Construction. La squadra è stata professionale, puntuale e ha curato ogni dettaglio durante tutta la ristrutturazione. Hanno trasformato completamente il nostro appartamento con pavimenti nuovi, controsoffitti in cartongesso, migliorie all’impianto elettrico e finiture bellissime. La comunicazione è stata chiara dall’inizio alla fine e il lavoro è stato completato nei tempi. Consiglio CIMA a chiunque cerchi una ristrutturazione di qualità a Tenerife.">Tuve una experiencia excelente con CIMA Reformas &amp; Construction. El equipo fue profesional, puntual y cuidó cada detalle durante toda la reforma. Transformaron por completo nuestro apartamento con suelos nuevos, techos de pladur, mejoras en la instalación eléctrica y unos acabados preciosos. La comunicación fue clara de principio a fin y la obra se terminó a tiempo. Recomiendo CIMA a cualquiera que busque una reforma de calidad en Tenerife.</p><footer><b>Thais C.</b><span data-en="Google · August 2026" data-it="Google · agosto 2026">Google · agosto de 2026</span><span class="tr" data-en="Original review, in English." data-it="Traduzione nostra dall’inglese (l’originale è nella versione EN).">Traducida del inglés (la original está en la versión EN).</span></footer></blockquote><blockquote class="rev" data-rv style="--d:70ms"><span class="stars" role="img" aria-label="5 estrellas" data-en-label="5 stars" data-it-label="5 stelle"><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg></span><p lang="es" data-en-lang="en" data-it-lang="it" data-en="Excellent service from start to finish. The team was professional, punctual and delivered exceptional quality. Highly recommended! We are very happy with our bathroom renovation. Everything was completed on time with great attention to detail. Thank you, CIMA!" data-it="Servizio eccellente dall’inizio alla fine. La squadra è stata professionale, puntuale e ha offerto una qualità eccezionale. Consigliatissimo! Siamo molto contenti della ristrutturazione del nostro bagno. Tutto è stato completato nei tempi, con grande attenzione ai dettagli. Grazie, CIMA!">Excelente servicio de principio a fin. El equipo fue profesional, puntual y ofreció una calidad excepcional. ¡Muy recomendable! Estamos muy contentos con la renovación de nuestro baño. Todo se completó a tiempo con gran atención a los detalles. ¡Gracias, CIMA!</p><footer><b>Carlotta S.</b><span data-en="Google · September 2026" data-it="Google · settembre 2026">Google · septiembre de 2026</span><span class="tr" data-en="Translated from Spanish." data-it="Traduzione nostra dallo spagnolo.">Opinión original, en español.</span></footer></blockquote><blockquote class="rev" data-rv style="--d:140ms"><span class="stars" role="img" aria-label="5 estrellas" data-en-label="5 stars" data-it-label="5 stelle"><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg></span><p lang="es" data-en-lang="en" data-it-lang="it" data-en="We are very happy with our bathroom renovation. Everything was completed on time with great attention to detail. Thank you, CIMA!" data-it="Siamo molto contenti della ristrutturazione del nostro bagno. Tutto è stato completato nei tempi e con grande attenzione ai dettagli. Grazie, CIMA!">Estamos muy contentos con la reforma de nuestro baño. Todo se terminó a tiempo y con mucha atención al detalle. ¡Gracias, CIMA!</p><footer><b>Manuel C.</b><span data-en="Google · September 2026" data-it="Google · settembre 2026">Google · septiembre de 2026</span><span class="tr" data-en="Original review, in English." data-it="Traduzione nostra dall’inglese (l’originale è nella versione EN).">Traducida del inglés (la original está en la versión EN).</span></footer></blockquote><blockquote class="rev" data-rv style="--d:210ms"><span class="stars" role="img" aria-label="5 estrellas" data-en-label="5 stars" data-it-label="5 stelle"><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg></span><p lang="it">Eccelenti</p><footer><b>Ida C.</b><span data-en="Google · September 2026" data-it="Google · settembre 2026">Google · septiembre de 2026</span></footer></blockquote></div>
 		</div>
 	</div>
 </section>
 
 <section class="band b-h" id="horario" aria-labelledby="h-h">
 	<div class="wrap">
-		<p class="kick" data-rv><span data-en="05 · Hours and contact">05 · Horario y contacto</span></p>
-		<h2 class="h" id="h-h" data-rv data-en="When to find us">Cuándo nos encuentra</h2>
+		<p class="kick" data-rv><span data-en="05 · Hours and contact" data-it="05 · Orari e contatti">05 · Horario y contacto</span></p>
+		<h2 class="h" id="h-h" data-rv data-en="When to find us" data-it="Quando trovarci">Cuándo nos encuentra</h2>
 		<div class="hr">
 			<div data-rv>
-				<p class="now" data-now><i></i><span data-en="Mon–Fri 8:30–17:00 · Sat 9:00–14:00">L–V 8:30–17:00 · S 9:00–14:00</span></p>
-				<p data-en="WhatsApp takes your message at any time.">Por WhatsApp puede dejarnos su mensaje a cualquier hora.</p>
-				<ul class="week" data-week data-lo="480" data-hi="1080"><li data-d="1" style="--i:0"><span data-en="Mon">Lun</span><span class="track"><b style="--a:0.0500;--w:0.8500"></b></span><span class="hrs">8:30–17:00</span></li><li data-d="2" style="--i:1"><span data-en="Tue">Mar</span><span class="track"><b style="--a:0.0500;--w:0.8500"></b></span><span class="hrs">8:30–17:00</span></li><li data-d="3" style="--i:2"><span data-en="Wed">Mié</span><span class="track"><b style="--a:0.0500;--w:0.8500"></b></span><span class="hrs">8:30–17:00</span></li><li data-d="4" style="--i:3"><span data-en="Thu">Jue</span><span class="track"><b style="--a:0.0500;--w:0.8500"></b></span><span class="hrs">8:30–17:00</span></li><li data-d="5" style="--i:4"><span data-en="Fri">Vie</span><span class="track"><b style="--a:0.0500;--w:0.8500"></b></span><span class="hrs">8:30–17:00</span></li><li data-d="6" style="--i:5"><span data-en="Sat">Sáb</span><span class="track"><b style="--a:0.1000;--w:0.5000"></b></span><span class="hrs">9:00–14:00</span></li><li class="shut" data-d="0" style="--i:6"><span data-en="Sun">Dom</span><span class="track"></span><span class="hrs" data-en="Closed">Cerrado</span></li></ul>
+				<p class="now" data-now><i></i><span data-en="Mon–Fri 8:30–17:00 · Sat 9:00–14:00" data-it="Lun–Ven 8:30–17:00 · Sab 9:00–14:00">L–V 8:30–17:00 · S 9:00–14:00</span></p>
+				<p data-en="WhatsApp takes your message at any time." data-it="Su WhatsApp può lasciarci un messaggio a qualsiasi ora.">Por WhatsApp puede dejarnos su mensaje a cualquier hora.</p>
+				<ul class="week" data-week data-lo="480" data-hi="1080"><li data-d="1" style="--i:0"><span data-en="Mon" data-it="Lun">Lun</span><span class="track"><b style="--a:0.0500;--w:0.8500"></b></span><span class="hrs">8:30–17:00</span></li><li data-d="2" style="--i:1"><span data-en="Tue" data-it="Mar">Mar</span><span class="track"><b style="--a:0.0500;--w:0.8500"></b></span><span class="hrs">8:30–17:00</span></li><li data-d="3" style="--i:2"><span data-en="Wed" data-it="Mer">Mié</span><span class="track"><b style="--a:0.0500;--w:0.8500"></b></span><span class="hrs">8:30–17:00</span></li><li data-d="4" style="--i:3"><span data-en="Thu" data-it="Gio">Jue</span><span class="track"><b style="--a:0.0500;--w:0.8500"></b></span><span class="hrs">8:30–17:00</span></li><li data-d="5" style="--i:4"><span data-en="Fri" data-it="Ven">Vie</span><span class="track"><b style="--a:0.0500;--w:0.8500"></b></span><span class="hrs">8:30–17:00</span></li><li data-d="6" style="--i:5"><span data-en="Sat" data-it="Sab">Sáb</span><span class="track"><b style="--a:0.1000;--w:0.5000"></b></span><span class="hrs">9:00–14:00</span></li><li class="shut" data-d="0" style="--i:6"><span data-en="Sun" data-it="Dom">Dom</span><span class="track"></span><span class="hrs" data-en="Closed" data-it="Chiuso">Cerrado</span></li></ul>
 			</div>
 			<div class="contact" data-rv style="--d:120ms">
-				<h3 data-en="We come to the job">Vamos a su obra</h3>
-				<p data-en="We work at your home or wherever the job is, in Tenerife: tell us the area and we will tell you.">Trabajamos en su casa o donde esté la obra, en Tenerife: díganos la zona y le decimos.</p>
-				<a class="btn btn-wa" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="quote"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Get a quote on WhatsApp">Pedir presupuesto por WhatsApp</span></a>
+				<h3 data-en="We come to the job" data-it="Veniamo noi sul posto">Vamos a su obra</h3>
+				<p data-en="We work at your home or wherever the job is, in Tenerife: tell us the area and we will tell you." data-it="Lavoriamo a casa sua o dovunque siano i lavori, a Tenerife: ci dica la zona e le rispondiamo.">Trabajamos en su casa o donde esté la obra, en Tenerife: díganos la zona y le decimos.</p>
+				<a class="btn btn-wa" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="quote"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Get a quote on WhatsApp" data-it="Chieda preventivo su WhatsApp">Pedir presupuesto por WhatsApp</span></a>
 				<a class="btn btn-ghost" href="tel:+34742091368"><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg><span>742 09 13 68</span></a>
-				<small><a href="https://maps.google.com/?cid=1074917146767639524" rel="noopener" data-en="Our Google listing">Nuestra ficha en Google</a></small>
+				<small><a href="https://maps.google.com/?cid=1074917146767639524" rel="noopener" data-en="Our Google listing" data-it="La nostra scheda su Google">Nuestra ficha en Google</a></small>
 			</div>
 		</div>
 	</div>
@@ -719,33 +727,33 @@ Gracias.</p>
 
 <section class="band b-c dark" aria-labelledby="h-c">
 	<div class="wrap">
-		<h2 class="h" id="h-c" data-rv data-en="Shall we start with the photos?">¿Empezamos por las fotos?</h2>
-		<p class="sub" data-rv data-en="Area, job and a few photos on WhatsApp. That is all we need for your quote.">Zona, trabajo y unas fotos por WhatsApp. Es lo que necesitamos para su presupuesto.</p>
+		<h2 class="h" id="h-c" data-rv data-en="Shall we start with the photos?" data-it="Cominciamo dalle foto?">¿Empezamos por las fotos?</h2>
+		<p class="sub" data-rv data-en="Area, job and a few photos on WhatsApp. That is all we need for your quote." data-it="Zona, lavoro e qualche foto su WhatsApp. È tutto ciò che ci serve per il suo preventivo.">Zona, trabajo y unas fotos por WhatsApp. Es lo que necesitamos para su presupuesto.</p>
 		<div class="cta" data-rv>
-			<a class="btn btn-wa" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="quote"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Get a quote">Pedir presupuesto</span></a>
-			<a class="tel" href="tel:+34742091368"><span data-en="or call">o llame al</span> <b>742 09 13 68</b></a>
+			<a class="btn btn-wa" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="quote"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Get a quote" data-it="Chieda preventivo">Pedir presupuesto</span></a>
+			<a class="tel" href="tel:+34742091368"><span data-en="or call" data-it="oppure chiami il">o llame al</span> <b>742 09 13 68</b></a>
 		</div>
-		<p class="big" aria-hidden="true">CIMA</p>
+		<svg class="big" viewBox="113 310 411 120" aria-hidden="true" focusable="false"><g class="lg-word" fill="none" stroke="#f7f6fb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path class="lg-c" d="M214.8 332.5A54 54 0 1 0 214.8 407.5" pathLength="1"/><path class="lg-i" d="M245 316V424" pathLength="1"/><path class="lg-m" d="M280.5 424V316L331.5 398.5 382.5 316V424" pathLength="1"/><path class="lg-a" d="M407.2 424 462.4 315.5 517.6 424" pathLength="1"/><path class="lg-a2" d="M422.6 392.6H502.2" pathLength="1"/></g></svg>
 	</div>
 </section>
 </main>
 
 <footer class="foot">
 	<div class="wrap">
-		<p><b>CIMA</b><span>Construcción &amp; Reformas · Tenerife</span></p>
-		<p><a href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="quote">WhatsApp</a> · <a href="tel:+34742091368">742 09 13 68</a><br><span data-en="Monday to Friday 8:30–17:00 · Saturdays 9:00–14:00">Lunes a viernes 8:30–17:00 · Sábados 9:00–14:00</span></p>
-		<p class="fine"><span>© 2026 CIMA Construcción &amp; Reformas</span><span><span data-en="Website by">Diseño web:</span> <a href="https://teide-digital.com/" style="white-space:nowrap">Teide Digital</a></span></p>
+		<p><svg class="logo" viewBox="70 98 516 402" role="img" aria-label="CIMA Reformas &amp; Construcción"><g class="lg-mark"><path class="lg-bw" d="M276 136.7 313 109.8V252.6H276Z" fill="#f7f6fb"/><path class="lg-br" d="M326 154.6 363 181.6V252.6H326Z" fill="#ac2205"/><rect class="lg-ln" x="222.5" y="252.4" width="181.5" height="1.2" fill="#f7f6fb"/><g class="lg-bar"><rect class="lg-b0" x="222.5" y="264.9" width="59.7" height="6" fill="#1a7031"/><rect class="lg-b1" x="282.2" y="264.9" width="62.0" height="6" fill="#f7f6fb"/><rect class="lg-b2" x="344.2" y="264.9" width="59.8" height="6" fill="#ac2205"/></g></g><g class="lg-word" fill="none" stroke="#f7f6fb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path class="lg-c" d="M214.8 332.5A54 54 0 1 0 214.8 407.5" pathLength="1"/><path class="lg-i" d="M245 316V424" pathLength="1"/><path class="lg-m" d="M280.5 424V316L331.5 398.5 382.5 316V424" pathLength="1"/><path class="lg-a" d="M407.2 424 462.4 315.5 517.6 424" pathLength="1"/><path class="lg-a2" d="M422.6 392.6H502.2" pathLength="1"/></g><path class="lg-sub" fill="#f7f6fb" d="M81.37 487.6V476H85.7Q87.91 476 89.18 477.05Q90.45 478.1 90.45 479.97Q90.45 481.2 89.88 482.09Q89.31 482.97 88.24 483.45Q87.18 483.92 85.7 483.92H82.04L82.58 483.36V487.6ZM89.29 487.6 86.3 483.39H87.64L90.63 487.6ZM82.58 483.46 82.04 482.88H85.68Q87.42 482.88 88.32 482.11Q89.22 481.35 89.22 479.97Q89.22 478.58 88.32 477.82Q87.42 477.07 85.68 477.07H82.04L82.58 476.47ZM104.4 487.6V476H112.36V477.07H105.62V486.53H112.6V487.6ZM105.5 482.23V481.19H111.63V482.23ZM126.02 487.6V476H133.98V477.07H127.24V487.6ZM127.11 482.68V481.61H133.25V482.68ZM152.51 487.71Q151.2 487.71 150.08 487.26Q148.96 486.82 148.14 486.02Q147.32 485.22 146.86 484.15Q146.41 483.07 146.41 481.8Q146.41 480.53 146.86 479.45Q147.32 478.38 148.14 477.58Q148.97 476.78 150.08 476.34Q151.19 475.89 152.5 475.89Q153.82 475.89 154.93 476.33Q156.04 476.78 156.86 477.57Q157.68 478.37 158.14 479.45Q158.59 480.52 158.59 481.8Q158.59 483.08 158.14 484.15Q157.68 485.23 156.86 486.03Q156.04 486.82 154.93 487.27Q153.82 487.71 152.51 487.71ZM152.5 486.61Q153.55 486.61 154.43 486.25Q155.32 485.89 155.98 485.24Q156.64 484.59 157 483.71Q157.37 482.84 157.37 481.8Q157.37 480.76 157.01 479.89Q156.64 479.02 155.98 478.36Q155.32 477.71 154.44 477.35Q153.55 476.99 152.5 476.99Q151.46 476.99 150.57 477.35Q149.68 477.71 149.02 478.36Q148.36 479.02 147.99 479.89Q147.63 480.76 147.63 481.8Q147.63 482.83 147.99 483.71Q148.36 484.58 149.02 485.24Q149.68 485.9 150.57 486.25Q151.46 486.61 152.5 486.61ZM172.37 487.6V476H176.7Q178.91 476 180.18 477.05Q181.45 478.1 181.45 479.97Q181.45 481.2 180.88 482.09Q180.31 482.97 179.24 483.45Q178.18 483.92 176.7 483.92H173.04L173.58 483.36V487.6ZM180.29 487.6 177.3 483.39H178.64L181.63 487.6ZM173.58 483.46 173.04 482.88H176.68Q178.42 482.88 179.32 482.11Q180.22 481.35 180.22 479.97Q180.22 478.58 179.32 477.82Q178.42 477.07 176.68 477.07H173.04L173.58 476.47ZM195.48 487.6V476H196.48L201.78 485.05H201.25L206.51 476H207.51L207.52 487.6H206.35L206.34 477.84H206.63L201.78 486.12H201.21L196.33 477.84H196.65V487.6ZM220.09 487.6 225.39 476H226.6L231.91 487.6H230.62L225.74 476.71H226.24L221.36 487.6ZM222.17 484.51 222.54 483.51H229.29L229.66 484.51ZM248.5 487.71Q247.2 487.71 246.02 487.28Q244.84 486.85 244.18 486.19L244.67 485.25Q245.29 485.85 246.32 486.25Q247.35 486.66 248.49 486.66Q249.58 486.66 250.27 486.39Q250.96 486.11 251.29 485.65Q251.61 485.18 251.61 484.61Q251.61 483.93 251.23 483.52Q250.84 483.11 250.2 482.86Q249.57 482.62 248.81 482.44Q248.05 482.27 247.28 482.06Q246.52 481.84 245.89 481.5Q245.25 481.16 244.86 480.58Q244.47 480 244.47 479.08Q244.47 478.23 244.93 477.5Q245.38 476.78 246.32 476.34Q247.27 475.89 248.74 475.89Q249.72 475.89 250.69 476.17Q251.65 476.45 252.35 476.94L251.92 477.91Q251.19 477.41 250.35 477.18Q249.51 476.94 248.74 476.94Q247.69 476.94 247 477.23Q246.32 477.51 246 477.98Q245.68 478.45 245.68 479.04Q245.68 479.73 246.07 480.14Q246.46 480.55 247.09 480.79Q247.73 481.03 248.49 481.21Q249.25 481.39 250.01 481.6Q250.77 481.81 251.41 482.15Q252.04 482.49 252.43 483.06Q252.82 483.63 252.82 484.53Q252.82 485.38 252.36 486.1Q251.9 486.83 250.94 487.27Q249.98 487.71 248.5 487.71ZM289.36 487.78 282.94 481.2Q282.36 480.6 282.03 480.14Q281.7 479.68 281.56 479.26Q281.43 478.84 281.43 478.39Q281.43 477.65 281.79 477.09Q282.15 476.53 282.81 476.22Q283.47 475.91 284.35 475.91Q285.18 475.91 285.78 476.19Q286.38 476.47 286.72 476.98Q287.06 477.5 287.06 478.22Q287.06 478.86 286.75 479.4Q286.44 479.94 285.75 480.46Q285.05 480.99 283.87 481.63Q282.82 482.21 282.21 482.69Q281.61 483.17 281.37 483.63Q281.12 484.09 281.12 484.64Q281.12 485.26 281.47 485.73Q281.83 486.2 282.46 486.46Q283.1 486.72 283.94 486.72Q285.09 486.72 286 486.24Q286.91 485.75 287.53 484.78Q288.15 483.8 288.43 482.32L289.39 482.63Q289.07 484.29 288.3 485.42Q287.54 486.55 286.41 487.13Q285.29 487.71 283.87 487.71Q282.74 487.71 281.86 487.33Q280.98 486.96 280.47 486.29Q279.96 485.63 279.96 484.75Q279.96 484.01 280.29 483.39Q280.63 482.77 281.37 482.16Q282.1 481.56 283.33 480.89Q284.37 480.31 284.96 479.89Q285.55 479.46 285.8 479.08Q286.05 478.69 286.05 478.24Q286.05 477.59 285.61 477.2Q285.17 476.8 284.35 476.8Q283.49 476.8 283 477.24Q282.52 477.67 282.52 478.38Q282.52 478.72 282.63 479.03Q282.74 479.34 283.05 479.73Q283.35 480.12 283.89 480.69L290.04 487ZM322.4 487.71Q321.1 487.71 319.99 487.27Q318.88 486.83 318.06 486.03Q317.25 485.23 316.79 484.15Q316.33 483.08 316.33 481.8Q316.33 480.52 316.79 479.45Q317.25 478.37 318.07 477.57Q318.89 476.77 320 476.33Q321.11 475.89 322.41 475.89Q323.69 475.89 324.79 476.32Q325.89 476.75 326.67 477.59L325.89 478.37Q325.18 477.65 324.31 477.32Q323.45 476.99 322.46 476.99Q321.41 476.99 320.51 477.35Q319.62 477.71 318.95 478.36Q318.29 479.01 317.92 479.89Q317.56 480.76 317.56 481.8Q317.56 482.84 317.92 483.71Q318.29 484.59 318.95 485.24Q319.62 485.89 320.51 486.25Q321.41 486.61 322.46 486.61Q323.45 486.61 324.31 486.28Q325.18 485.95 325.89 485.21L326.67 485.99Q325.89 486.84 324.79 487.27Q323.69 487.71 322.4 487.71ZM345.51 487.71Q344.2 487.71 343.08 487.26Q341.96 486.82 341.14 486.02Q340.32 485.22 339.86 484.15Q339.41 483.07 339.41 481.8Q339.41 480.53 339.86 479.45Q340.32 478.38 341.14 477.58Q341.97 476.78 343.08 476.34Q344.19 475.89 345.5 475.89Q346.82 475.89 347.93 476.33Q349.04 476.78 349.86 477.57Q350.68 478.37 351.14 479.45Q351.59 480.52 351.59 481.8Q351.59 483.08 351.14 484.15Q350.68 485.23 349.86 486.03Q349.04 486.82 347.93 487.27Q346.82 487.71 345.51 487.71ZM345.5 486.61Q346.55 486.61 347.43 486.25Q348.32 485.89 348.98 485.24Q349.64 484.59 350 483.71Q350.37 482.84 350.37 481.8Q350.37 480.76 350.01 479.89Q349.64 479.02 348.98 478.36Q348.32 477.71 347.44 477.35Q346.55 476.99 345.5 476.99Q344.46 476.99 343.57 477.35Q342.68 477.71 342.02 478.36Q341.36 479.02 340.99 479.89Q340.63 480.76 340.63 481.8Q340.63 482.83 340.99 483.71Q341.36 484.58 342.02 485.24Q342.68 485.9 343.57 486.25Q344.46 486.61 345.5 486.61ZM365.66 487.6V476H366.66L374.66 486.08H374.13V476H375.34V487.6H374.34L366.34 477.52H366.87V487.6ZM393.5 487.71Q392.2 487.71 391.02 487.28Q389.84 486.85 389.18 486.19L389.67 485.25Q390.29 485.85 391.32 486.25Q392.35 486.66 393.49 486.66Q394.58 486.66 395.27 486.39Q395.96 486.11 396.29 485.65Q396.61 485.18 396.61 484.61Q396.61 483.93 396.23 483.52Q395.84 483.11 395.2 482.86Q394.57 482.62 393.81 482.44Q393.05 482.27 392.28 482.06Q391.52 481.84 390.89 481.5Q390.25 481.16 389.86 480.58Q389.47 480 389.47 479.08Q389.47 478.23 389.93 477.5Q390.38 476.78 391.32 476.34Q392.27 475.89 393.74 475.89Q394.72 475.89 395.69 476.17Q396.65 476.45 397.35 476.94L396.92 477.91Q396.19 477.41 395.35 477.18Q394.51 476.94 393.74 476.94Q392.69 476.94 392 477.23Q391.32 477.51 391 477.98Q390.68 478.45 390.68 479.04Q390.68 479.73 391.07 480.14Q391.46 480.55 392.09 480.79Q392.73 481.03 393.49 481.21Q394.25 481.39 395.01 481.6Q395.77 481.81 396.41 482.15Q397.04 482.49 397.43 483.06Q397.82 483.63 397.82 484.53Q397.82 485.38 397.36 486.1Q396.9 486.83 395.94 487.27Q394.98 487.71 393.5 487.71ZM413.39 487.6V477.07H409.31V476H418.69V477.07H414.61V487.6ZM431.37 487.6V476H435.7Q437.91 476 439.18 477.05Q440.45 478.1 440.45 479.97Q440.45 481.2 439.88 482.09Q439.31 482.97 438.24 483.45Q437.18 483.92 435.7 483.92H432.04L432.58 483.36V487.6ZM439.29 487.6 436.3 483.39H437.64L440.63 487.6ZM432.58 483.46 432.04 482.88H435.68Q437.42 482.88 438.32 482.11Q439.22 481.35 439.22 479.97Q439.22 478.58 438.32 477.82Q437.42 477.07 435.68 477.07H432.04L432.58 476.47ZM459 487.71Q456.78 487.71 455.51 486.42Q454.23 485.14 454.23 482.64V476H455.45V482.6Q455.45 484.65 456.38 485.63Q457.31 486.61 459.01 486.61Q460.71 486.61 461.64 485.63Q462.57 484.65 462.57 482.6V476H463.77V482.64Q463.77 485.14 462.49 486.42Q461.22 487.71 459 487.71ZM483.4 487.71Q482.1 487.71 480.99 487.27Q479.88 486.83 479.06 486.03Q478.25 485.23 477.79 484.15Q477.33 483.08 477.33 481.8Q477.33 480.52 477.79 479.45Q478.25 478.37 479.07 477.57Q479.89 476.77 481 476.33Q482.11 475.89 483.41 475.89Q484.69 475.89 485.79 476.32Q486.89 476.75 487.67 477.59L486.89 478.37Q486.18 477.65 485.31 477.32Q484.45 476.99 483.46 476.99Q482.41 476.99 481.51 477.35Q480.62 477.71 479.95 478.36Q479.29 479.01 478.92 479.89Q478.56 480.76 478.56 481.8Q478.56 482.84 478.92 483.71Q479.29 484.59 479.95 485.24Q480.62 485.89 481.51 486.25Q482.41 486.61 483.46 486.61Q484.45 486.61 485.31 486.28Q486.18 485.95 486.89 485.21L487.67 485.99Q486.89 486.84 485.79 487.27Q484.69 487.71 483.4 487.71ZM506.4 487.71Q505.1 487.71 503.99 487.27Q502.88 486.83 502.06 486.03Q501.25 485.23 500.79 484.15Q500.33 483.08 500.33 481.8Q500.33 480.52 500.79 479.45Q501.25 478.37 502.07 477.57Q502.89 476.77 504 476.33Q505.11 475.89 506.41 475.89Q507.69 475.89 508.79 476.32Q509.89 476.75 510.67 477.59L509.89 478.37Q509.18 477.65 508.31 477.32Q507.45 476.99 506.46 476.99Q505.41 476.99 504.51 477.35Q503.62 477.71 502.95 478.36Q502.29 479.01 501.92 479.89Q501.56 480.76 501.56 481.8Q501.56 482.84 501.92 483.71Q502.29 484.59 502.95 485.24Q503.62 485.89 504.51 486.25Q505.41 486.61 506.46 486.61Q507.45 486.61 508.31 486.28Q509.18 485.95 509.89 485.21L510.67 485.99Q509.89 486.84 508.79 487.27Q507.69 487.71 506.4 487.71ZM524.39 487.6V476H525.61V487.6ZM544.51 487.71Q543.2 487.71 542.08 487.26Q540.96 486.82 540.14 486.02Q539.32 485.22 538.86 484.15Q538.41 483.07 538.41 481.8Q538.41 480.53 538.86 479.45Q539.32 478.38 540.14 477.58Q540.97 476.78 542.08 476.34Q543.19 475.89 544.5 475.89Q545.82 475.89 546.93 476.33Q548.04 476.78 548.86 477.57Q549.68 478.37 550.14 479.45Q550.59 480.52 550.59 481.8Q550.59 483.08 550.14 484.15Q549.68 485.23 548.86 486.03Q548.04 486.82 546.93 487.27Q545.82 487.71 544.51 487.71ZM544.5 486.61Q545.55 486.61 546.43 486.25Q547.32 485.89 547.98 485.24Q548.64 484.59 549 483.71Q549.37 482.84 549.37 481.8Q549.37 480.76 549.01 479.89Q548.64 479.02 547.98 478.36Q547.32 477.71 546.44 477.35Q545.55 476.99 544.5 476.99Q543.46 476.99 542.57 477.35Q541.68 477.71 541.02 478.36Q540.36 479.02 539.99 479.89Q539.63 480.76 539.63 481.8Q539.63 482.83 539.99 483.71Q540.36 484.58 541.02 485.24Q541.68 485.9 542.57 486.25Q543.46 486.61 544.5 486.61ZM564.66 487.6V476H565.66L573.66 486.08H573.13V476H574.34V487.6H573.34L565.34 477.52H565.87V487.6Z"/></svg><span>Tenerife</span></p>
+		<p><a href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="quote">WhatsApp</a> · <a href="tel:+34742091368">742 09 13 68</a><br><span data-en="Monday to Friday 8:30–17:00 · Saturdays 9:00–14:00" data-it="Dal lunedì al venerdì 8:30–17:00 · Sabato 9:00–14:00">Lunes a viernes 8:30–17:00 · Sábados 9:00–14:00</span></p>
+		<p class="fine"><span>© 2026 CIMA Construcción &amp; Reformas</span><span><span data-en="Website by" data-it="Sito web:">Diseño web:</span> <a href="https://teide-digital.com/" style="white-space:nowrap">Teide Digital</a></span></p>
 	</div>
 </footer>
 
 <div id="bar">
-	<a class="btn btn-wa" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="quote"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Get a quote">Pedir presupuesto</span></a>
-	<a class="btn btn-round" href="tel:+34742091368" aria-label="Llamar al 742 09 13 68" data-en-label="Call 742 09 13 68"><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg></a>
+	<a class="btn btn-wa" href="https://wa.me/34742091368?text=Hola%2C%20quisiera%20pedir%20un%20presupuesto.%0A%E2%80%A2%20Zona%3A%20%0A%E2%80%A2%20Trabajo%3A%20%0A%E2%80%A2%20Fotos%3A%20se%20las%20env%C3%ADo%20ahora%20por%20este%20chat.%0AGracias." data-wa="quote"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Get a quote" data-it="Chieda preventivo">Pedir presupuesto</span></a>
+	<a class="btn btn-round" href="tel:+34742091368" aria-label="Llamar al 742 09 13 68" data-en-label="Call 742 09 13 68" data-it-label="Chiami il 742 09 13 68"><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg></a>
 </div>
 
-<dialog class="zoom" id="zoom" aria-label="Foto ampliada" data-en-label="Enlarged photo">
+<dialog class="zoom" id="zoom" aria-label="Foto ampliada" data-en-label="Enlarged photo" data-it-label="Foto ingrandita">
 	<figure id="zoom-fig"><figcaption id="zoom-cap"></figcaption></figure>
-	<button class="x" type="button" aria-label="Cerrar" data-en-label="Close"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+	<button class="x" type="button" aria-label="Cerrar" data-en-label="Close" data-it-label="Chiudi"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
 </dialog>
 
 <script>
@@ -755,26 +763,27 @@ Gracias.</p>
 	var motion = root.classList.contains('motion');
 	var HOURS = [[], [[510, 1020]], [[510, 1020]], [[510, 1020]], [[510, 1020]], [[510, 1020]], [[540, 840]]], JOBS = [["bano", "Baño"], ["suelos", "Suelos"], ["pladur", "Techos de pladur"], ["electricidad", "Instalación eléctrica"], ["integral", "Reforma completa"], ["obra", "Construcción"], ["otro", "Otro trabajo"]], SHOTS = [["general", "vista general"], ["detalle", "detalle de lo que hay que hacer"], ["medidas", "medidas o plano"], ["video", "un vídeo corto"]], WA = '34742091368';
 
-	/* ---------- language (ES | EN): data-en swaps, nothing stored on the device ---------- */
+	/* ---------- language (ES | EN | IT): data-en / data-it swaps, nothing stored on the device ---------- */
 	var lang = 'es';
+	function pickT(el, base) { var v = el.dataset[lang + base]; return v != null ? v : el.dataset['en' + base]; }   /* base '' | 'Html' | 'Label' … */
 	function setLang(l) {
 		lang = l; root.lang = l;
-		$$('[data-en]').forEach(function (el) { if (el.dataset.es == null) el.dataset.es = el.textContent; el.textContent = l === 'en' ? el.dataset.en : el.dataset.es; });
-		$$('[data-en-html]').forEach(function (el) { if (el.dataset.esHtml == null) el.dataset.esHtml = el.innerHTML; el.innerHTML = l === 'en' ? el.dataset.enHtml : el.dataset.esHtml; });
-		[['enLabel', 'aria-label', 'esLabel'], ['enAlt', 'alt', 'esAlt'], ['enPh', 'placeholder', 'esPh']].forEach(function (t) {
-			$$('[data-' + t[0].replace(/[A-Z]/g, function (m) { return '-' + m.toLowerCase(); }) + ']').forEach(function (el) {
-				if (el.dataset[t[2]] == null) el.dataset[t[2]] = el.getAttribute(t[1]) || '';
-				el.setAttribute(t[1], l === 'en' ? el.dataset[t[0]] : el.dataset[t[2]]);
+		$$('[data-en]').forEach(function (el) { if (el.dataset.es == null) el.dataset.es = el.textContent; el.textContent = l === 'es' ? el.dataset.es : pickT(el, ''); });
+		$$('[data-en-html]').forEach(function (el) { if (el.dataset.esHtml == null) el.dataset.esHtml = el.innerHTML; el.innerHTML = l === 'es' ? el.dataset.esHtml : pickT(el, 'Html'); });
+		[['Label', 'aria-label'], ['Alt', 'alt'], ['Ph', 'placeholder']].forEach(function (t) {
+			$$('[data-en-' + t[0].toLowerCase() + ']').forEach(function (el) {
+				if (el.dataset['es' + t[0]] == null) el.dataset['es' + t[0]] = el.getAttribute(t[1]) || '';
+				el.setAttribute(t[1], l === 'es' ? el.dataset['es' + t[0]] : pickT(el, t[0]));
 			});
 		});
-		$$('[data-en-lang]').forEach(function (el) { if (el.dataset.esLang == null) el.dataset.esLang = el.getAttribute('lang') || 'es'; el.setAttribute('lang', l === 'en' ? el.dataset.enLang : el.dataset.esLang); });
+		$$('[data-en-lang]').forEach(function (el) { if (el.dataset.esLang == null) el.dataset.esLang = el.getAttribute('lang') || 'es'; el.setAttribute('lang', l === 'es' ? el.dataset.esLang : pickT(el, 'Lang')); });
 		$$('[data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === l ? 'true' : 'false'); });
 		status(); compose(); stripCount();
 	}
 	$$('[data-lang]').forEach(function (b) {
 		b.addEventListener('click', function () {
 			var l = b.dataset.lang; if (l === lang) return; setLang(l);
-			try { history.replaceState(null, '', l === 'en' ? '?lang=en' : location.pathname); } catch (err) {}
+			try { history.replaceState(null, '', l === 'es' ? location.pathname : '?lang=' + l); } catch (err) {}
 		});
 	});
 
@@ -787,15 +796,18 @@ Gracias.</p>
 		} catch (e) { var n = new Date(); return { d: n.getDay(), m: n.getHours() * 60 + n.getMinutes() }; }
 	}
 	function hm(m) { return Math.floor(m / 60) + ':' + ('0' + m % 60).slice(-2); }
-	var DAYS = { es: ['el domingo', 'el lunes', 'el martes', 'el miércoles', 'el jueves', 'el viernes', 'el sábado'], en: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'] };
+	var DAYS = { es: ['el domingo', 'el lunes', 'el martes', 'el miércoles', 'el jueves', 'el viernes', 'el sábado'], en: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+		it: ['domenica', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato'] };
+	var ST = { es: ['Atendemos ahora · hasta las ', 'hoy', 'mañana', 'Ahora cerrado · volvemos ', ' a las '], en: ['Open now · until ', 'today', 'tomorrow', 'Closed now · back ', ' at '],
+		it: ['Aperti ora · fino alle ', 'oggi', 'domani', 'Ora chiusi · riapriamo ', ' alle '] };
 	function status() {
-		var t = canary(), slot = (HOURS[t.d] || [])[0], open = slot && t.m >= slot[0] && t.m < slot[1], txt;
-		if (open) txt = lang === 'en' ? 'Open now · until ' + hm(slot[1]) : 'Atendemos ahora · hasta las ' + hm(slot[1]);
+		var t = canary(), slot = (HOURS[t.d] || [])[0], open = slot && t.m >= slot[0] && t.m < slot[1], txt, S = ST[lang];
+		if (open) txt = S[0] + hm(slot[1]);
 		else {
 			var k = 0, d = t.d, s = null;
 			if (slot && t.m < slot[0]) s = slot; else for (k = 1; k <= 7; k++) { d = (t.d + k) % 7; if ((HOURS[d] || [])[0]) { s = HOURS[d][0]; break; } }
-			var when = k === 0 ? (lang === 'en' ? 'today' : 'hoy') : k === 1 ? (lang === 'en' ? 'tomorrow' : 'mañana') : DAYS[lang][d];
-			txt = s ? (lang === 'en' ? 'Closed now · back ' + when + ' at ' + hm(s[0]) : 'Ahora cerrado · volvemos ' + when + ' a las ' + hm(s[0])) : '';
+			var when = k === 0 ? S[1] : k === 1 ? S[2] : DAYS[lang][d];
+			txt = s ? S[3] + when + S[4] + hm(s[0]) : '';
 		}
 		$$('[data-status], [data-now]').forEach(function (el) { el.classList.toggle('open', !!open); var sp = $('span', el); if (sp && txt && sp.dataset.t !== txt) { sp.dataset.t = txt; sp.textContent = txt; document.dispatchEvent(new CustomEvent('cima:status', { detail: sp })); } });
 		var wk = $('[data-week]');
@@ -808,7 +820,8 @@ Gracias.</p>
 	}
 	setInterval(function () { if (!document.hidden) status(); }, 60000);
 
-	/* ---------- the quote: three answers -> the WhatsApp message (always written in Spanish) ---------- */
+	/* ---------- the quote: three answers -> the WhatsApp message (always written in Spanish; from the Italian
+	   page it carries one more line so the team knows) ---------- */
 	var st = { zona: '', job: [], det: '', shot: [], nom: '' }, lastMsg = '', touched = false;
 	var fZona = $('#f-zona'), fDet = $('#f-det'), fNom = $('#f-nom'), msgEl = $('#msg'), send = $('#send'), chat = $('.chat');
 	function listEs(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' y ' + a[a.length - 1]; }
@@ -819,6 +832,7 @@ Gracias.</p>
 		if (st.det) L.push('• Detalles: ' + st.det);
 		L.push(shots.length ? '• Fotos: ahora le envío por este chat ' + listEs(shots) + '.' : '• Fotos: se las envío ahora por este chat.');
 		L.push(st.nom ? 'Me llamo ' + st.nom + '. Gracias.' : 'Gracias.');
+		if (lang === 'it') L.push('(Escrito desde la web en italiano)');
 		return L.join('\n');
 	}
 	function compose(ev) {
@@ -835,15 +849,17 @@ Gracias.</p>
 				else msgEl.appendChild(document.createTextNode(line));
 			});
 			send.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(m);
-			/* once the visitor has answered something, every «Pedir presupuesto» button carries the same message */
+			/* once the visitor has answered something (or reads the page in Italian), every «Pedir presupuesto» button
+			   carries the same message */
 			if (st.zona || st.job.length || st.det || st.shot.length || st.nom) touched = true;
-			if (touched) $$('[data-wa="quote"]').forEach(function (a) { a.href = send.href; });
+			$$('[data-wa="quote"]').forEach(function (a) { if (a.dataset.h0 == null) a.dataset.h0 = a.getAttribute('href'); a.href = touched || lang === 'it' ? send.href : a.dataset.h0; });
 		}
 		chat.classList.toggle('ready', n === 3);
 		$$('.prog i').forEach(function (i, k) { i.classList.toggle('on', k < n); });
 		$$('.att i').forEach(function (i, k) { i.classList.toggle('on', k < st.shot.length); });
 		var pt = $('#prog-t');
-		if (pt) pt.textContent = n === 3 ? (lang === 'en' ? 'Ready to send' : 'Listo para enviar') : (lang === 'en' ? n + ' of 3 · you can send it at any point' : n + ' de 3 · puede enviarlo cuando quiera');
+		if (pt) pt.textContent = n === 3 ? { es: 'Listo para enviar', en: 'Ready to send', it: 'Pronto da inviare' }[lang]
+			: n + { es: ' de 3 · puede enviarlo cuando quiera', en: ' of 3 · you can send it at any point', it: ' di 3 · può inviarlo quando vuole' }[lang];
 		document.dispatchEvent(new CustomEvent('cima:quote', { detail: { n: n, touched: touched } }));
 	}
 	[fZona, fDet, fNom].forEach(function (f) { if (f) f.addEventListener('input', compose); });
@@ -889,7 +905,7 @@ Gracias.</p>
 	if (dlg && dlg.showModal) {
 		$$('[data-zoom]').forEach(function (b) {
 			b.addEventListener('click', function () {
-				var cap = lang === 'en' ? b.dataset.capEn : b.dataset.cap;
+				var cap = lang === 'es' ? b.dataset.cap : (b.dataset[lang === 'it' ? 'capIt' : 'capEn'] || b.dataset.capEn);
 				var zi = $('#zoom-img'); if (!zi) { zi = new Image(); zi.id = 'zoom-img'; $('#zoom-fig').insertBefore(zi, $('#zoom-cap')); }
 				zi.src = b.dataset.zoom; zi.alt = cap || ''; $('#zoom-cap').textContent = cap || '';
 				dlg.showModal();
@@ -907,7 +923,7 @@ Gracias.</p>
 	}
 
 	/* ---------- reveals ---------- */
-	var rv = $$('[data-rv], [data-rvg], .rays, [data-week], .spot');
+	var rv = $$('[data-rv], [data-rvg], .rays, [data-week], .spot, .big');
 	if (motion && 'IntersectionObserver' in window) {
 		var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); if (e.target.classList.contains('strip-w') && strip) strip.classList.add('nudge'); } }); }, { rootMargin: '0px 0px -8% 0px', threshold: .08 });
 		rv.forEach(function (el) { io.observe(el); });
@@ -934,13 +950,13 @@ Gracias.</p>
 		var next = function () {
 			tmr = 0;
 			if (document.hidden || Date.now() - last > 12000 || scrollY > innerHeight) { tmr = Date.now() - last > 12000 ? 0 : setTimeout(next, 1500); return; }   /* idle: stop until the next touch */
-			wi = (wi + 1) % words.length; type(words[wi][lang === 'en' ? 1 : 0], 0);
+			wi = (wi + 1) % words.length; type(words[wi][{ es: 0, en: 1, it: 2 }[lang]], 0);
 		};
 		tmr = setTimeout(next, 3600);
 	}
 
-	var q = /[?&]lang=en\b/.test(location.search);
-	if (q) setLang('en'); else { status(); compose(); stripCount(); }
+	var q = /[?&]lang=(en|it)\b/.exec(location.search);
+	if (q) setLang(q[1]); else { status(); compose(); stripCount(); }
 	if (window.__safe) clearTimeout(window.__safe);
 })();
 </script>
@@ -1091,7 +1107,7 @@ Gracias.</p>
 </style>
 <script>
 (function () {
-	var C = {"name": "CIMA Construcción & Reformas", "short": "CIMA", "register": "ustedes", "includes": false, "avoid": ["#bar"], "colors": {"bg": "#2a1c14", "fg": "#f9f6f0", "mute": "#d9c9b6", "line": "rgba(242,196,99,.3)", "btn_bg": "#f2c463", "btn_fg": "#2a1c14"}, "end_after": "footer.foot"};
+	var C = {"name": "CIMA Construcción & Reformas", "short": "CIMA", "register": "ustedes", "includes": false, "avoid": ["#bar"], "colors": {"bg": "#2e2e2e", "fg": "#f7f6fb", "mute": "#d0ced3", "line": "rgba(247,246,251,.24)", "btn_bg": "#f7f6fb", "btn_fg": "#2e2e2e"}, "end_after": "footer.foot"};
 	var ENDPOINT = 'https://teide-demo-views.pages.dev/v', PHONE = '34643514240';
 	var d = document, root = d.documentElement;
 	var R = { ustedes: ['¿Qué les parece? Escríbanme', 'hemos visto', "we've seen"],
