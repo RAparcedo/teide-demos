@@ -7,7 +7,7 @@
 <title>Herbolario El Olivo · Avda. de Taco, 184 · La Laguna</title>
 <meta name="description" content="Herbolario El Olivo, en la Avenida de Taco, 184, La Laguna: complementos naturales, acupuntura, reiki, auriculoterapia, moxibustión, flores de Bach y estética con radiofrecuencia. 5,0 ★ en Google.">
 <meta property="og:title" content="Herbolario El Olivo · Taco, La Laguna">
-<meta property="og:description" content="Herbolario y terapias naturales en la Avenida de Taco, 184, La Laguna. 5,0 ★ en Google. Pregunte por WhatsApp o reserve en Booksy.">
+<meta property="og:description" content="Herbolario y terapias naturales en la Avenida de Taco, 184, La Laguna. 5,0 ★ en Google. Pregunte o pida cita por WhatsApp.">
 <meta property="og:image" content="https://raparcedo.github.io/teide-demos/herbolario-el-olivo/assets/og-v1.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -34,8 +34,8 @@
   Sources (all read 11 Dec 2026): their Google listing, read by place id (name, address, phone/WhatsApp, hours,
   5,0 · 17 reviews, the three reviews word for word); their own Google listing photos (the shop front with the 184,
   inside, the counter, the shelves, their business card); their business card (the six services, address, e-mail,
-  Instagram); their Instagram @elolivo_herbolario (bio: the therapies + Flores de Bach, the Booksy link; the protein
-  bars post). The mark is keyed from their card, never redrawn. The olive tree in the hero is a drawing in its colours.
+  Instagram); their Instagram @elolivo_herbolario (bio: the therapies + Flores de Bach; the protein
+  bars post). Appointments: by WhatsApp (their word, 11 Dec 2026). The mark is keyed from their card, never redrawn. The olive tree in the hero is a drawing in its colours.
   Not on this page: prices, durations, names or roles of the people, qualifications, years.
 -->
 <style>
@@ -523,6 +523,51 @@ main, .foot { margin-left: var(--rail); }
 .fab.on { transform: none; }
 html:not(.js) .fab { transform: none; }
 
+/* ---------- «Pedir cita»: their business card's mint with its lime band; three steps that write the WhatsApp message ---------- */
+.svc-acts { display: flex; flex-wrap: wrap; gap: 0 22px; margin-top: 6px; }
+.svc-acts .svc-ask { margin-top: 0; }
+.svc-book { color: var(--granate); }
+html.lock { overflow: hidden; }
+.cita { width: 100%; max-width: 600px; max-height: 94dvh; margin: auto auto 0; padding: 0; border: 0; border-radius: 24px 24px 0 0; background: var(--menta); color: var(--tinta); box-shadow: 0 -20px 60px -20px rgba(0, 0, 0, .5); overflow: hidden; }
+.cita[open] { display: flex; flex-direction: column; }
+.cita::backdrop { background: rgba(20, 36, 25, .66); }
+@media (min-width: 700px) { .cita { margin: auto; max-height: min(92dvh, 880px); border-radius: 24px; } }
+.motion .cita[open] { animation: citaUp .55s var(--spring); }
+@keyframes citaUp { from { transform: translateY(70px); opacity: 0; } }
+.cita-head { display: flex; align-items: center; gap: 12px; padding: 16px 14px 14px 18px; border-bottom: 1px solid rgba(29, 43, 32, .1); }
+.cita-head img { width: 50px; height: auto; flex: none; }
+.cita-head h2 { font: 500 italic 34px/1 var(--disp); color: var(--granate); }
+.cita-head p { margin-top: 4px; font: 500 12.5px/1.3 var(--mono); letter-spacing: .04em; color: var(--tinta-2); }
+.cita-x { margin-left: auto; flex: none; width: 48px; height: 48px; border: 0; border-radius: 50%; background: #fff; color: var(--tinta); font: 500 26px/1 var(--sans); cursor: pointer; }
+.cita-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px 18px 24px; }
+.paso { padding-top: 22px; }
+.paso h3 { display: flex; align-items: center; gap: 10px; font: 600 15px/1.2 var(--sans); letter-spacing: .06em; text-transform: uppercase; }
+.paso h3 i { display: grid; place-items: center; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--granate); color: #fff; font: 600 14px/1 var(--mono); font-style: normal; transition: background-color .3s; }
+.paso.done h3 i { background: var(--olivo); font-size: 0; }
+.paso.done h3 i::after { content: "✓"; font: 600 16px/1 var(--sans); }
+.cks { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.ck { position: relative; min-height: 44px; padding: 10px 14px 10px 27px; border: 0; border-radius: 6px 14px 14px 6px; background: var(--papel); color: var(--tinta); font: 500 15px/1.2 var(--sans); font-variant-numeric: tabular-nums; cursor: pointer; box-shadow: 0 6px 12px -8px rgba(29, 43, 32, .55), inset 0 0 0 1px rgba(29, 43, 32, .08); transition: background-color .25s, color .25s, transform .35s var(--spring); }
+.ck::before { content: ""; position: absolute; left: 10px; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--roble-3); }
+.ck[aria-pressed="true"], .dia[aria-pressed="true"] { background: var(--olivo); color: #fff; }
+.ck[aria-pressed="true"]::before { background: var(--lima); box-shadow: none; }
+.motion .ck[aria-pressed="true"], .motion .dia[aria-pressed="true"] { animation: pop .45s var(--spring); }
+.dias { display: flex; gap: 8px; margin: 12px -18px 0; padding: 4px 18px 10px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 0 18px; scrollbar-width: thin; }
+.dia { flex: none; scroll-snap-align: start; display: grid; justify-items: center; gap: 3px; width: 72px; padding: 10px 0 11px; border: 0; border-radius: 14px; background: var(--papel); color: var(--tinta); cursor: pointer; box-shadow: 0 6px 12px -8px rgba(29, 43, 32, .55), inset 0 0 0 1px rgba(29, 43, 32, .08); transition: background-color .25s, color .25s; }
+.dia small { font: 500 11.5px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-2); }
+.dia b { font: 500 34px/1 var(--disp); font-variant-numeric: lining-nums; }
+.dia[aria-pressed="true"] small { color: var(--lima-l); }
+.horas .lbl { margin-top: 14px; font: 500 12px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-2); }
+.horas .lbl + .cks { margin-top: 8px; }
+.horas .ck { padding: 10px 12px 10px 25px; }
+.horas-vacio { margin-top: 8px; font-size: 15px; color: var(--tinta-2); }
+.cita-name { display: block; width: 100%; min-height: 50px; margin-top: 12px; padding: 0 14px; border: 0; border-radius: 12px; background: var(--papel); font: 400 16px var(--sans); color: var(--tinta); box-shadow: inset 0 0 0 1.5px rgba(29, 43, 32, .25); }
+.preview { margin-top: 26px; }
+.preview .lbl { font: 500 12px/1.3 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-2); }
+.bubble { margin: 10px 0 0 auto; width: fit-content; max-width: 94%; padding: 10px 14px 12px; border-radius: 14px 4px 14px 14px; background: #d9fdd3; color: #111b21; font: 400 15px/1.45 var(--sans); white-space: pre-wrap; overflow-wrap: anywhere; box-shadow: 0 2px 3px rgba(0, 0, 0, .1); }
+.cita-foot { padding: 14px 18px calc(14px + env(safe-area-inset-bottom)); background: var(--lima-l); }
+.cita-foot .btn { width: 100%; }
+.cita-foot p { margin-top: 8px; font-size: 13.5px; line-height: 1.35; text-align: center; color: #34401f; }
+
 /* ---------- lightbox ---------- */
 .lb { position: fixed; z-index: 80; inset: 0; display: none; place-items: center; padding: 16px; background: rgba(20, 36, 25, .93); }
 .lb.open { display: grid; }
@@ -552,7 +597,7 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 	<a class="brand" href="#inicio" aria-label="Herbolario El Olivo, inicio" data-en-label="Herbolario El Olivo, top"><img src="assets/img/arbol-72.webp" width="72" height="61" alt="">El Olivo</a>
 	<span class="st-dot js-only" data-st><i></i><span data-st-w>·</span></span>
 	<span class="lang js-only" role="group" aria-label="Idioma" data-en-label="Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></span>
-	<a class="btn btn-main tb-cta" href="https://herbolarioelolivo.booksy.com/" data-en="Book">Reservar</a>
+	<a class="btn btn-main tb-cta" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quisiera%20pedir%20cita." data-book data-en="Book">Reservar</a>
 	<i class="progress" aria-hidden="true"></i>
 </header>
 
@@ -574,7 +619,7 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 	<div class="rail-foot">
 		<span class="st-dot js-only" data-st><i></i><span data-st-w>·</span></span>
 		<span class="lang js-only" role="group" aria-label="Idioma" data-en-label="Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></span>
-		<a class="btn btn-main" href="https://herbolarioelolivo.booksy.com/"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span data-en="Book an appointment">Reservar cita</span></a>
+		<a class="btn btn-main" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quisiera%20pedir%20cita." data-book><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span data-en="Book an appointment">Reservar cita</span></a>
 	</div>
 </nav>
 
@@ -585,9 +630,9 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 			<p class="kick">Avda. de Taco, 184 · Taco · La Laguna</p>
 			<h1 class="name" id="t-hero"><span class="sr">Herbolario El Olivo</span><span class="n-her"><span class="w" aria-hidden="true"><span class="ltr" style="--l:0">H</span><span class="ltr" style="--l:1">e</span><span class="ltr" style="--l:2">r</span><span class="ltr" style="--l:3">b</span><span class="ltr" style="--l:4">o</span><span class="ltr" style="--l:5">l</span><span class="ltr" style="--l:6">a</span><span class="ltr" style="--l:7">r</span><span class="ltr" style="--l:8">i</span><span class="ltr" style="--l:9">o</span></span></span><span class="n-oli"><span class="w" aria-hidden="true"><span class="ltr" style="--l:10">E</span><span class="ltr" style="--l:11">l</span></span> <span class="w" aria-hidden="true"><span class="ltr" style="--l:12">O</span><span class="ltr" style="--l:13">l</span><span class="ltr" style="--l:14">i</span><span class="ltr" style="--l:15">v</span><span class="ltr" style="--l:16">o</span></span></span></h1>
 			<p class="typed" data-words="[[&quot;acupuntura&quot;, &quot;acupuncture&quot;], [&quot;reiki&quot;, &quot;reiki&quot;], [&quot;auriculoterapia&quot;, &quot;auriculotherapy&quot;], [&quot;moxibustión&quot;, &quot;moxibustion&quot;], [&quot;flores de Bach&quot;, &quot;Bach flowers&quot;], [&quot;estética con radiofrecuencia&quot;, &quot;radiofrequency skin care&quot;]]"><span data-en="Natural supplements,">Complementos naturales,</span> <span class="typed-w" data-en="acupuncture">acupuntura</span></p>
-			<p class="lead" data-en="An herbal shop on Avenida de Taco, in La Laguna, with natural therapies under the same roof. Ask on WhatsApp or book your appointment on Booksy.">Un herbolario en la Avenida de Taco, en La Laguna, con terapias naturales en el mismo sitio. Pregunte por WhatsApp o reserve su cita en Booksy.</p>
+			<p class="lead" data-en="An herbal shop on Avenida de Taco, in La Laguna, with natural therapies under the same roof. Ask, or book your appointment, on WhatsApp.">Un herbolario en la Avenida de Taco, en La Laguna, con terapias naturales en el mismo sitio. Pregunte, o pida su cita, por WhatsApp.</p>
 			<div class="ctas">
-				<a class="btn btn-main" href="https://herbolarioelolivo.booksy.com/"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span data-en="Book an appointment">Reservar cita</span></a>
+				<a class="btn btn-main" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quisiera%20pedir%20cita." data-book><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span data-en="Book an appointment">Reservar cita</span></a>
 				<a class="btn btn-wa" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Les%20escribo%20desde%20su%20web."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
 			</div>
 			<p class="hint" aria-hidden="true"><i></i><span class="fine" data-en="Run the mouse through the leaves, click the tree">Pase el ratón por las hojas, haga clic en el olivo</span><span class="touch" data-en="Tap the olive tree">Toque el olivo</span></p>
@@ -658,16 +703,16 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 	<div class="wrap">
 		<p class="ch-n up" data-en="Herbal shop and therapies">Herbolario y terapias</p>
 		<h2 id="t-terapias" data-en="What you'll find<br>at El Olivo">Lo que encontrará<br>en El Olivo</h2>
-		<p class="txt up" style="--d:1" data-en="Everything on their business card, plus Bach flowers. Ask about any of them on WhatsApp or book on Booksy. Tap a drawing to set it moving.">Todo lo de su tarjeta, y además las flores de Bach. Pregunte por cualquiera por WhatsApp o reserve en Booksy. Toque un dibujo y se mueve.</p>
+		<p class="txt up" style="--d:1" data-en="Everything on their business card, plus Bach flowers. Ask about any of them, or book, on WhatsApp. Tap a drawing to set it moving.">Todo lo de su tarjeta, y además las flores de Bach. Pregunte por cualquiera, o reserve, por WhatsApp. Toque un dibujo y se mueve.</p>
 		<div class="ter-grid">
 			<div class="card-side up" style="--d:2">
 				<figure class="bizcard"><img id="bizcard" src="assets/img/tarjeta-640.webp" srcset="assets/img/tarjeta-640.webp 640w, assets/img/tarjeta-960.webp 960w" sizes="(min-width: 1000px) 440px, calc(100vw - 40px)" width="640" height="402" loading="lazy" decoding="async" alt="La tarjeta de Herbolario El Olivo: herbolario, acupuntura, reiki, auriculoterapia, moxibustión, estética con radiofrecuencia; Avda. de Taco 184, correo, Instagram y teléfono" data-en-alt="Herbolario El Olivo's business card: herbal shop, acupuncture, reiki, auriculotherapy, moxibustion, radiofrequency skin care; Avda. de Taco 184, e-mail, Instagram and phone"></figure>
 				<div class="btns">
-					<a class="btn btn-main" href="https://herbolarioelolivo.booksy.com/"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span data-en="Book on Booksy">Reservar en Booksy</span></a>
+					<a class="btn btn-main" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quisiera%20pedir%20cita." data-book><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span data-en="Book an appointment">Reservar cita</span></a>
 					<button type="button" class="replay js-only" id="replay"><svg class="ico" aria-hidden="true"><use href="#i-redo"/></svg><span data-en="Unfold the card again">Desplegar otra vez</span></button>
 				</div>
 			</div>
-			<ul class="svcs" id="svcs"><li class="svc" data-k="herbolario" data-wx="17.4" data-wy="10.6" data-ww="28" style="--c:#8d4a93;--ink:#7a3c80;--i:0"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Herbolario" data-en-label="Animate the drawing: Herbal shop"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><ellipse cx="48" cy="84" rx="30" ry="5" fill="#000" opacity=".08"/><g class="sway"><path d="M0 0Q8 -5 16 0Q8 5 0 0z" fill="#3f8a72" transform="translate(52 30) rotate(-70) scale(1)"/><path d="M0 0Q8 -5 16 0Q8 5 0 0z" fill="#5fa98c" transform="translate(54 22) rotate(-40) scale(1)"/><path d="M0 0Q8 -5 16 0Q8 5 0 0z" fill="#2f6d5c" transform="translate(50 26) rotate(-120) scale(1)"/><path d="M0 0Q8 -5 16 0Q8 5 0 0z" fill="#5fa98c" transform="translate(56 36) rotate(-20) scale(1)"/><path d="M52 44Q54 30 54 18" stroke="#6a5f55" stroke-width="2" fill="none"/><circle cx="38" cy="30" r="5" fill="#b77bc0"/><circle cx="38" cy="30" r="2" fill="#f4d35e"/><path d="M38 35Q40 42 44 46" stroke="#3f8a72" stroke-width="2" fill="none"/></g><path class="pestle" d="M62 20l10 -12a4 4 0 0 1 6 5l-12 11z" fill="#a3825c"/><path d="M18 46h60a2 2 0 0 1 2 2q-2 26 -32 30q-30 -4 -32 -30a2 2 0 0 1 2 -2z" fill="#c9a170"/><path d="M18 46h60a2 2 0 0 1 2 2v2H16v-2a2 2 0 0 1 2 -2z" fill="#a3825c"/><path d="M28 58q20 8 40 0" stroke="#e2c49a" stroke-width="3" fill="none" stroke-linecap="round"/></svg></button><h3 data-en="Herbal shop">Herbolario</h3><p class="svc-b" data-en="Natural supplements, herbs, royal jelly, natural cosmetics: full shelves, and advice at the counter.">Complementos naturales, plantas, jalea real, cosmética natural: estantes llenos, y se le aconseja en el mostrador.</p><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20el%20herbolario."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a></li><li class="svc" data-k="acupuntura" data-wx="18.8" data-wy="19.1" data-ww="30.6" style="--c:#e1874a;--ink:#a5521c;--i:1"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Acupuntura" data-en-label="Animate the drawing: Acupuncture"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><path d="M8 88q2 -40 26 -52q14 -6 28 0q24 12 26 52z" fill="#efc4a0"/><path d="M48 40v48" stroke="#d9a17c" stroke-width="2" opacity=".6"/><path d="M30 44q-6 10 -6 22" stroke="#d9a17c" stroke-width="2" fill="none" opacity=".5"/><g class="nd" style="--i:0"><path d="M34 54v-26" stroke="#8d969e" stroke-width="1.6"/><rect x="31.5" y="20" width="5" height="10" rx="2" fill="#e1874a"/></g><g class="nd" style="--i:1"><path d="M50 62v-26" stroke="#8d969e" stroke-width="1.6"/><rect x="47.5" y="28" width="5" height="10" rx="2" fill="#e1874a"/></g><g class="nd" style="--i:2"><path d="M64 50v-26" stroke="#8d969e" stroke-width="1.6"/><rect x="61.5" y="16" width="5" height="10" rx="2" fill="#e1874a"/></g><circle cx="34" cy="55" r="2" fill="#e1874a" opacity=".5"/><circle cx="50" cy="63" r="2" fill="#e1874a" opacity=".5"/><circle cx="64" cy="51" r="2" fill="#e1874a" opacity=".5"/></svg></button><h3 data-en="Acupuncture">Acupuntura</h3><p class="svc-b" data-en="Acute pain · Lower-back pain · Neck pain · Muscle injuries.">Dolor agudo · Lumbalgias · Cervicalgias · Lesiones musculares.</p><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20la%20acupuntura."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a></li><li class="svc" data-k="reiki" data-wx="8.6" data-wy="27.5" data-ww="10.2" style="--c:#dba6d3;--ink:#97508c;--i:2"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Reiki" data-en-label="Animate the drawing: Reiki"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="ring" cx="48" cy="46" r="10" fill="none" stroke="#dba6d3" stroke-width="3"/><circle class="ring r2" cx="48" cy="46" r="10" fill="none" stroke="#c98bc0" stroke-width="2"/><circle cx="48" cy="46" r="7" fill="#f3d6ec"/><path d="M10 70q8 -22 22 -26l10 -2q4 0 2 4l-8 6h10q4 1 2 5l-14 10q-10 8 -24 5z" fill="#efc4a0"/><path d="M86 70q-8 -22 -22 -26l-10 -2q-4 0 -2 4l8 6h-10q-4 1 -2 5l14 10q10 8 24 5z" fill="#f7dcc4"/><path d="M22 22l3 6M74 22l-3 6M48 12v7" stroke="#97508c" stroke-width="2.4" stroke-linecap="round"/></svg></button><h3>Reiki</h3><p class="svc-b" data-en="Laying on of hands.">Imposición de manos.</p><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20el%20reiki."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a></li><li class="svc" data-k="auriculoterapia" data-wx="23.7" data-wy="35.7" data-ww="40.5" style="--c:#12876a;--ink:#0d6b54;--i:3"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Auriculoterapia" data-en-label="Animate the drawing: Auriculotherapy"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><path d="M56 10c-20 -2 -36 14 -34 34c1 10 6 14 8 22c2 9 0 18 10 22c10 4 16 -4 16 -12c0 -8 8 -10 12 -20c6 -14 10 -44 -12 -46z" fill="#efc4a0"/><path d="M54 22c-12 -2 -22 8 -20 20c1 8 8 10 8 18c0 6 4 8 7 6" stroke="#d9a17c" stroke-width="4" fill="none" stroke-linecap="round"/><circle class="pt" style="--i:0" cx="62" cy="24" r="3.4" fill="#12876a"/><circle class="pt" style="--i:1" cx="50" cy="34" r="3.4" fill="#12876a"/><circle class="pt" style="--i:2" cx="58" cy="46" r="3.4" fill="#12876a"/><circle class="pt" style="--i:3" cx="44" cy="58" r="3.4" fill="#12876a"/><circle class="pt" style="--i:4" cx="50" cy="80" r="3.4" fill="#12876a"/></svg></button><h3 data-en="Auriculotherapy">Auriculoterapia</h3><p class="svc-b" data-en="Stimulating specific points on the ear.">Estímulo de puntos concretos de la oreja.</p><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20la%20auriculoterapia."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a></li><li class="svc" data-k="moxibustion" data-wx="18.5" data-wy="43.7" data-ww="30" style="--c:#3d97de;--ink:#1d6aa6;--i:4"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Moxibustión" data-en-label="Animate the drawing: Moxibustion"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><path class="smoke" pathLength="1" d="M60 34q-8 -6 0 -12t0 -14" stroke="#9fc5e8" stroke-width="3" fill="none" stroke-linecap="round"/><path class="smoke s2" pathLength="1" d="M66 36q8 -8 2 -16t4 -14" stroke="#c4dcf1" stroke-width="2.4" fill="none" stroke-linecap="round"/><g transform="rotate(-38 48 62)"><rect x="40" y="38" width="16" height="50" rx="3" fill="#d8b48a"/><rect x="40" y="52" width="16" height="5" fill="#3d97de"/><rect x="40" y="38" width="16" height="7" rx="3" fill="#ff7a3d"/><rect class="ember" x="42" y="37" width="12" height="4" rx="2" fill="#ffd166"/></g><ellipse cx="44" cy="88" rx="26" ry="4" fill="#000" opacity=".08"/></svg></button><h3 data-en="Moxibustion">Moxibustión</h3><p class="svc-b" data-en="The warmth of moxa (mugwort) on specific points.">El calor de la moxa (artemisa) sobre puntos concretos.</p><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20la%20moxibusti%C3%B3n."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a></li><li class="svc" data-k="estetica" data-wx="33.1" data-wy="51.8" data-ww="59" style="--c:#2f3c8c;--ink:#2f3c8c;--i:5"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Estética con radiofrecuencia" data-en-label="Animate the drawing: Radiofrequency skin care"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><path d="M30 12c18 -4 32 8 32 24l6 12c1 2 0 3 -2 3h-4v8c0 4 -2 6 -6 6h-6v14H22V62c-8 -6 -12 -16 -10 -28c2 -12 8 -20 18 -22z" fill="#efc4a0"/><path d="M24 16c10 -6 26 -4 32 6c-10 0 -18 4 -22 10c-2 -8 -6 -12 -10 -16z" fill="#6b4b3e"/><circle cx="50" cy="34" r="2" fill="#4a3a33"/><g class="wv"><path d="M70 40q6 6 0 12" stroke="#3d97de" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M76 36q10 10 0 20" stroke="#3d97de" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".7"/><path d="M82 32q14 14 0 28" stroke="#3d97de" stroke-width="1.8" fill="none" stroke-linecap="round" opacity=".45"/></g><g transform="rotate(30 76 70)"><rect x="70" y="52" width="12" height="38" rx="6" fill="#2f3c8c"/><circle cx="76" cy="52" r="6" fill="#6f7fd6"/></g></svg></button><h3 data-en="Radiofrequency skin care">Estética con radiofrecuencia</h3><p class="svc-b" data-en="Skin treatments with radiofrequency.">Tratamientos estéticos con radiofrecuencia.</p><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20la%20est%C3%A9tica%20con%20radiofrecuencia."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a></li><li class="svc" data-k="bach" data-wx="29.6" data-wy="85.8" data-ww="53" style="--c:#c9a227;--ink:#86680c;--i:6"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Flores de Bach" data-en-label="Animate the drawing: Bach flowers"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle cx="70" cy="70" r="13" fill="#f6c6d8"/><circle cx="70" cy="58" r="7" fill="#f6c6d8"/><circle cx="82" cy="70" r="7" fill="#f6c6d8"/><circle cx="58" cy="70" r="7" fill="#f6c6d8"/><circle cx="70" cy="82" r="7" fill="#f6c6d8"/><circle cx="70" cy="70" r="6" fill="#f4d35e"/><rect x="20" y="40" width="28" height="44" rx="6" fill="#b8741d"/><rect x="24" y="52" width="20" height="20" rx="2" fill="#f7efe0"/><path d="M28 62h12" stroke="#c9a227" stroke-width="2.4"/><rect x="27" y="30" width="14" height="12" rx="2" fill="#3a3a3a"/><rect x="30" y="16" width="8" height="16" rx="4" fill="#5a5a5a"/><path class="drop" d="M70 30q-4 6 -4 9a4 4 0 0 0 8 0q0 -3 -4 -9z" fill="#c9a227"/></svg></button><h3 data-en="Bach flowers">Flores de Bach</h3><p class="svc-b" data-en="Dr Bach&#x27;s flower remedies.">Los remedios florales del doctor Bach.</p><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20las%20flores%20de%20Bach."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a></li></ul>
+			<ul class="svcs" id="svcs"><li class="svc" data-k="herbolario" data-wx="17.4" data-wy="10.6" data-ww="28" style="--c:#8d4a93;--ink:#7a3c80;--i:0"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Herbolario" data-en-label="Animate the drawing: Herbal shop"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><ellipse cx="48" cy="84" rx="30" ry="5" fill="#000" opacity=".08"/><g class="sway"><path d="M0 0Q8 -5 16 0Q8 5 0 0z" fill="#3f8a72" transform="translate(52 30) rotate(-70) scale(1)"/><path d="M0 0Q8 -5 16 0Q8 5 0 0z" fill="#5fa98c" transform="translate(54 22) rotate(-40) scale(1)"/><path d="M0 0Q8 -5 16 0Q8 5 0 0z" fill="#2f6d5c" transform="translate(50 26) rotate(-120) scale(1)"/><path d="M0 0Q8 -5 16 0Q8 5 0 0z" fill="#5fa98c" transform="translate(56 36) rotate(-20) scale(1)"/><path d="M52 44Q54 30 54 18" stroke="#6a5f55" stroke-width="2" fill="none"/><circle cx="38" cy="30" r="5" fill="#b77bc0"/><circle cx="38" cy="30" r="2" fill="#f4d35e"/><path d="M38 35Q40 42 44 46" stroke="#3f8a72" stroke-width="2" fill="none"/></g><path class="pestle" d="M62 20l10 -12a4 4 0 0 1 6 5l-12 11z" fill="#a3825c"/><path d="M18 46h60a2 2 0 0 1 2 2q-2 26 -32 30q-30 -4 -32 -30a2 2 0 0 1 2 -2z" fill="#c9a170"/><path d="M18 46h60a2 2 0 0 1 2 2v2H16v-2a2 2 0 0 1 2 -2z" fill="#a3825c"/><path d="M28 58q20 8 40 0" stroke="#e2c49a" stroke-width="3" fill="none" stroke-linecap="round"/></svg></button><h3 data-en="Herbal shop">Herbolario</h3><p class="svc-b" data-en="Natural supplements, herbs, royal jelly, natural cosmetics: full shelves, and advice at the counter.">Complementos naturales, plantas, jalea real, cosmética natural: estantes llenos, y se le aconseja en el mostrador.</p><p class="svc-acts"><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20el%20herbolario."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a></p></li><li class="svc" data-k="acupuntura" data-wx="18.8" data-wy="19.1" data-ww="30.6" style="--c:#e1874a;--ink:#a5521c;--i:1"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Acupuntura" data-en-label="Animate the drawing: Acupuncture"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><path d="M8 88q2 -40 26 -52q14 -6 28 0q24 12 26 52z" fill="#efc4a0"/><path d="M48 40v48" stroke="#d9a17c" stroke-width="2" opacity=".6"/><path d="M30 44q-6 10 -6 22" stroke="#d9a17c" stroke-width="2" fill="none" opacity=".5"/><g class="nd" style="--i:0"><path d="M34 54v-26" stroke="#8d969e" stroke-width="1.6"/><rect x="31.5" y="20" width="5" height="10" rx="2" fill="#e1874a"/></g><g class="nd" style="--i:1"><path d="M50 62v-26" stroke="#8d969e" stroke-width="1.6"/><rect x="47.5" y="28" width="5" height="10" rx="2" fill="#e1874a"/></g><g class="nd" style="--i:2"><path d="M64 50v-26" stroke="#8d969e" stroke-width="1.6"/><rect x="61.5" y="16" width="5" height="10" rx="2" fill="#e1874a"/></g><circle cx="34" cy="55" r="2" fill="#e1874a" opacity=".5"/><circle cx="50" cy="63" r="2" fill="#e1874a" opacity=".5"/><circle cx="64" cy="51" r="2" fill="#e1874a" opacity=".5"/></svg></button><h3 data-en="Acupuncture">Acupuntura</h3><p class="svc-b" data-en="Acute pain · Lower-back pain · Neck pain · Muscle injuries.">Dolor agudo · Lumbalgias · Cervicalgias · Lesiones musculares.</p><p class="svc-acts"><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20la%20acupuntura."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a><a class="svc-ask svc-book" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quisiera%20pedir%20cita." data-book="acupuntura"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span data-en="Book">Reservar</span></a></p></li><li class="svc" data-k="reiki" data-wx="8.6" data-wy="27.5" data-ww="10.2" style="--c:#dba6d3;--ink:#97508c;--i:2"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Reiki" data-en-label="Animate the drawing: Reiki"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle class="ring" cx="48" cy="46" r="10" fill="none" stroke="#dba6d3" stroke-width="3"/><circle class="ring r2" cx="48" cy="46" r="10" fill="none" stroke="#c98bc0" stroke-width="2"/><circle cx="48" cy="46" r="7" fill="#f3d6ec"/><path d="M10 70q8 -22 22 -26l10 -2q4 0 2 4l-8 6h10q4 1 2 5l-14 10q-10 8 -24 5z" fill="#efc4a0"/><path d="M86 70q-8 -22 -22 -26l-10 -2q-4 0 -2 4l8 6h-10q-4 1 -2 5l14 10q10 8 24 5z" fill="#f7dcc4"/><path d="M22 22l3 6M74 22l-3 6M48 12v7" stroke="#97508c" stroke-width="2.4" stroke-linecap="round"/></svg></button><h3>Reiki</h3><p class="svc-b" data-en="Laying on of hands.">Imposición de manos.</p><p class="svc-acts"><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20el%20reiki."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a><a class="svc-ask svc-book" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quisiera%20pedir%20cita." data-book="reiki"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span data-en="Book">Reservar</span></a></p></li><li class="svc" data-k="auriculoterapia" data-wx="23.7" data-wy="35.7" data-ww="40.5" style="--c:#12876a;--ink:#0d6b54;--i:3"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Auriculoterapia" data-en-label="Animate the drawing: Auriculotherapy"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><path d="M56 10c-20 -2 -36 14 -34 34c1 10 6 14 8 22c2 9 0 18 10 22c10 4 16 -4 16 -12c0 -8 8 -10 12 -20c6 -14 10 -44 -12 -46z" fill="#efc4a0"/><path d="M54 22c-12 -2 -22 8 -20 20c1 8 8 10 8 18c0 6 4 8 7 6" stroke="#d9a17c" stroke-width="4" fill="none" stroke-linecap="round"/><circle class="pt" style="--i:0" cx="62" cy="24" r="3.4" fill="#12876a"/><circle class="pt" style="--i:1" cx="50" cy="34" r="3.4" fill="#12876a"/><circle class="pt" style="--i:2" cx="58" cy="46" r="3.4" fill="#12876a"/><circle class="pt" style="--i:3" cx="44" cy="58" r="3.4" fill="#12876a"/><circle class="pt" style="--i:4" cx="50" cy="80" r="3.4" fill="#12876a"/></svg></button><h3 data-en="Auriculotherapy">Auriculoterapia</h3><p class="svc-b" data-en="Stimulating specific points on the ear.">Estímulo de puntos concretos de la oreja.</p><p class="svc-acts"><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20la%20auriculoterapia."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a><a class="svc-ask svc-book" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quisiera%20pedir%20cita." data-book="auriculoterapia"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span data-en="Book">Reservar</span></a></p></li><li class="svc" data-k="moxibustion" data-wx="18.5" data-wy="43.7" data-ww="30" style="--c:#3d97de;--ink:#1d6aa6;--i:4"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Moxibustión" data-en-label="Animate the drawing: Moxibustion"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><path class="smoke" pathLength="1" d="M60 34q-8 -6 0 -12t0 -14" stroke="#9fc5e8" stroke-width="3" fill="none" stroke-linecap="round"/><path class="smoke s2" pathLength="1" d="M66 36q8 -8 2 -16t4 -14" stroke="#c4dcf1" stroke-width="2.4" fill="none" stroke-linecap="round"/><g transform="rotate(-38 48 62)"><rect x="40" y="38" width="16" height="50" rx="3" fill="#d8b48a"/><rect x="40" y="52" width="16" height="5" fill="#3d97de"/><rect x="40" y="38" width="16" height="7" rx="3" fill="#ff7a3d"/><rect class="ember" x="42" y="37" width="12" height="4" rx="2" fill="#ffd166"/></g><ellipse cx="44" cy="88" rx="26" ry="4" fill="#000" opacity=".08"/></svg></button><h3 data-en="Moxibustion">Moxibustión</h3><p class="svc-b" data-en="The warmth of moxa (mugwort) on specific points.">El calor de la moxa (artemisa) sobre puntos concretos.</p><p class="svc-acts"><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20la%20moxibusti%C3%B3n."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a><a class="svc-ask svc-book" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quisiera%20pedir%20cita." data-book="moxibustion"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span data-en="Book">Reservar</span></a></p></li><li class="svc" data-k="estetica" data-wx="33.1" data-wy="51.8" data-ww="59" style="--c:#2f3c8c;--ink:#2f3c8c;--i:5"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Estética con radiofrecuencia" data-en-label="Animate the drawing: Radiofrequency skin care"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><path d="M30 12c18 -4 32 8 32 24l6 12c1 2 0 3 -2 3h-4v8c0 4 -2 6 -6 6h-6v14H22V62c-8 -6 -12 -16 -10 -28c2 -12 8 -20 18 -22z" fill="#efc4a0"/><path d="M24 16c10 -6 26 -4 32 6c-10 0 -18 4 -22 10c-2 -8 -6 -12 -10 -16z" fill="#6b4b3e"/><circle cx="50" cy="34" r="2" fill="#4a3a33"/><g class="wv"><path d="M70 40q6 6 0 12" stroke="#3d97de" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M76 36q10 10 0 20" stroke="#3d97de" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".7"/><path d="M82 32q14 14 0 28" stroke="#3d97de" stroke-width="1.8" fill="none" stroke-linecap="round" opacity=".45"/></g><g transform="rotate(30 76 70)"><rect x="70" y="52" width="12" height="38" rx="6" fill="#2f3c8c"/><circle cx="76" cy="52" r="6" fill="#6f7fd6"/></g></svg></button><h3 data-en="Radiofrequency skin care">Estética con radiofrecuencia</h3><p class="svc-b" data-en="Skin treatments with radiofrequency.">Tratamientos estéticos con radiofrecuencia.</p><p class="svc-acts"><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20la%20est%C3%A9tica%20con%20radiofrecuencia."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a><a class="svc-ask svc-book" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quisiera%20pedir%20cita." data-book="estetica"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span data-en="Book">Reservar</span></a></p></li><li class="svc" data-k="bach" data-wx="29.6" data-wy="85.8" data-ww="53" style="--c:#c9a227;--ink:#86680c;--i:6"><button type="button" class="svc-art" aria-label="Ver la ilustración en movimiento: Flores de Bach" data-en-label="Animate the drawing: Bach flowers"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle cx="70" cy="70" r="13" fill="#f6c6d8"/><circle cx="70" cy="58" r="7" fill="#f6c6d8"/><circle cx="82" cy="70" r="7" fill="#f6c6d8"/><circle cx="58" cy="70" r="7" fill="#f6c6d8"/><circle cx="70" cy="82" r="7" fill="#f6c6d8"/><circle cx="70" cy="70" r="6" fill="#f4d35e"/><rect x="20" y="40" width="28" height="44" rx="6" fill="#b8741d"/><rect x="24" y="52" width="20" height="20" rx="2" fill="#f7efe0"/><path d="M28 62h12" stroke="#c9a227" stroke-width="2.4"/><rect x="27" y="30" width="14" height="12" rx="2" fill="#3a3a3a"/><rect x="30" y="16" width="8" height="16" rx="4" fill="#5a5a5a"/><path class="drop" d="M70 30q-4 6 -4 9a4 4 0 0 0 8 0q0 -3 -4 -9z" fill="#c9a227"/></svg></button><h3 data-en="Bach flowers">Flores de Bach</h3><p class="svc-b" data-en="Dr Bach&#x27;s flower remedies.">Los remedios florales del doctor Bach.</p><p class="svc-acts"><a class="svc-ask" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quer%C3%ADa%20preguntar%20por%20las%20flores%20de%20Bach."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Ask">Preguntar</span></a><a class="svc-ask svc-book" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quisiera%20pedir%20cita." data-book="bach"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span data-en="Book">Reservar</span></a></p></li></ul>
 		</div>
 	</div>
 	<div class="card-band"><p class="wrap"><span>Avda. de Taco 184</span><a href="mailto:elolivoherbolario@gmail.com">elolivoherbolario@gmail.com</a><a href="https://www.instagram.com/elolivo_herbolario/">Instagram elolivo_herbolario</a><a class="tel" href="tel:+34689922586">689922586</a></p></div>
@@ -726,7 +771,7 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 				<div class="btns">
 					<a class="btn btn-wa" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Les%20escribo%20desde%20su%20web."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
 					<a class="btn btn-light" href="tel:+34689922586"><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg>689 92 25 86</a>
-					<a class="btn btn-main" href="https://herbolarioelolivo.booksy.com/"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg>Booksy</a>
+					<a class="btn btn-main" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quisiera%20pedir%20cita." data-book><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span data-en="Book an appointment">Reservar cita</span></a>
 					<a class="btn btn-line" href="https://maps.google.com/?cid=3373248533136145399"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span data-en="Directions">Cómo llegar</span></a>
 				</div>
 				<a class="mail" href="mailto:elolivoherbolario@gmail.com">elolivoherbolario@gmail.com</a>
@@ -740,7 +785,7 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 <footer class="foot">
 	<div class="wrap">
 		<p class="fb"><img src="assets/img/marca-240.webp" width="240" height="256" loading="lazy" decoding="async" alt="Herbolario El Olivo"></p>
-		<address>Avda. de Taco, 184 · 38108 La Laguna<br><a href="tel:+34689922586">689 92 25 86</a> · <a href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Les%20escribo%20desde%20su%20web.">WhatsApp</a> · <a href="mailto:elolivoherbolario@gmail.com">elolivoherbolario@gmail.com</a><br><a href="https://www.instagram.com/elolivo_herbolario/">Instagram @elolivo_herbolario</a> · <a href="https://herbolarioelolivo.booksy.com/" data-en="Book on Booksy">Reservar en Booksy</a><br><span data-en="Mon–Fri 9:30–13:00 and 16:00–20:00 · Sat 9:00–13:00 · Sun closed">Lun–Vie 9:30–13:00 y 16:00–20:00 · Sáb 9:00–13:00 · Dom cerrado</span></address>
+		<address>Avda. de Taco, 184 · 38108 La Laguna<br><a href="tel:+34689922586">689 92 25 86</a> · <a href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Les%20escribo%20desde%20su%20web.">WhatsApp</a> · <a href="mailto:elolivoherbolario@gmail.com">elolivoherbolario@gmail.com</a><br><a href="https://www.instagram.com/elolivo_herbolario/">Instagram @elolivo_herbolario</a> · <a href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quisiera%20pedir%20cita." data-book data-en="Book an appointment">Reservar cita</a><br><span data-en="Mon–Fri 9:30–13:00 and 16:00–20:00 · Sat 9:00–13:00 · Sun closed">Lun–Vie 9:30–13:00 y 16:00–20:00 · Sáb 9:00–13:00 · Dom cerrado</span></address>
 		<p class="credit"><span data-en="Website by">Diseño web:</span> <a href="https://teide-digital.com/" style="white-space:nowrap">Teide Digital</a></p>
 	</div>
 </footer>
@@ -748,6 +793,16 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 <a class="fab" id="fab" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Les%20escribo%20desde%20su%20web." aria-label="Escribir por WhatsApp" data-en-label="Message on WhatsApp"><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg></a>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada" data-en-label="Enlarged photo"><button type="button" class="lb-x" id="lb-x" aria-label="Cerrar" data-en-label="Close">×</button><figure style="margin:0"><img id="lb-img" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"><p id="lb-cap"></p></figure></div>
+<dialog class="cita" id="cita" aria-labelledby="cita-t">
+	<div class="cita-head"><img src="assets/img/arbol-120.webp" width="120" height="101" alt=""><div><h2 id="cita-t" data-en="Booking">Pedir cita</h2><p data-en="Three steps, then WhatsApp">Tres pasos y, luego, WhatsApp</p></div><button type="button" class="cita-x" id="cita-x" aria-label="Cerrar" data-en-label="Close">×</button></div>
+	<div class="cita-body" id="cita-body">
+		<section class="paso" id="p1" aria-labelledby="p1-t"><h3 id="p1-t"><i aria-hidden="true">1</i><span data-en="What for?">¿Para qué?</span></h3><div class="cks" role="group" aria-labelledby="p1-t"><button type="button" class="ck" data-s="acupuntura" aria-pressed="false" data-en="Acupuncture">Acupuntura</button><button type="button" class="ck" data-s="reiki" aria-pressed="false">Reiki</button><button type="button" class="ck" data-s="auriculoterapia" aria-pressed="false" data-en="Auriculotherapy">Auriculoterapia</button><button type="button" class="ck" data-s="moxibustion" aria-pressed="false" data-en="Moxibustion">Moxibustión</button><button type="button" class="ck" data-s="estetica" aria-pressed="false" data-en="Radiofrequency skin care">Estética con radiofrecuencia</button><button type="button" class="ck" data-s="bach" aria-pressed="false" data-en="Bach flowers">Flores de Bach</button><button type="button" class="ck" data-s="nose" aria-pressed="false" data-en="Not sure yet">Aún no lo sé</button></div></section>
+		<section class="paso" id="p2" aria-labelledby="p2-t"><h3 id="p2-t"><i aria-hidden="true">2</i><span data-en="Which day, what time?">¿Qué día y a qué hora?</span></h3><div class="dias" id="dias" role="group" aria-label="Día" data-en-label="Day"></div><div class="horas" id="horas"></div></section>
+		<section class="paso" id="p3" aria-labelledby="p3-t"><h3 id="p3-t"><i aria-hidden="true">3</i><span data-en="Your name">Su nombre</span></h3><input class="cita-name" id="cita-name" type="text" maxlength="40" autocomplete="name" aria-labelledby="p3-t" placeholder="Nombre" data-en-ph="Name"></section>
+		<div class="preview"><p class="lbl" data-en="The message they get (it goes in Spanish)">Así les llega el mensaje</p><p class="bubble" id="bubble" lang="es"></p></div>
+	</div>
+	<div class="cita-foot"><a class="btn btn-wa" id="cita-go" href="https://wa.me/34689922586?text=Hola%2C%20Herbolario%20El%20Olivo.%20Quisiera%20pedir%20cita."><svg class="ico fill" aria-hidden="true"><use href="#i-wa"/></svg><span data-en="Send on WhatsApp">Enviar por WhatsApp</span></a><p data-en="It is a request: they confirm the appointment on WhatsApp. This page keeps nothing you type.">Es una petición: le confirman la cita por WhatsApp. Esta página no guarda nada.</p></div>
+</dialog>
 
 <script>
 (function () {
@@ -847,7 +902,7 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 		});
 		$$('[data-tr]').forEach(function (el) { el.hidden = l !== 'en'; });
 		$$('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lang') === l ? 'true' : 'false'); });
-		lastFlap = ''; renderClock(); typedReset(); renderBag();
+		lastFlap = ''; renderClock(); typedReset(); renderBag(); renderBook();
 		try { var u = new URL(location.href); if (l === 'en') u.searchParams.set('lang', 'en'); else u.searchParams.delete('lang'); history.replaceState(null, '', u); } catch (e) {}
 	}
 	$$('.lang button').forEach(function (b) { b.addEventListener('click', function () { if (b.getAttribute('data-lang') !== lang) setLang(b.getAttribute('data-lang')); }); });
@@ -1090,6 +1145,91 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 		bag.push({ c: v }); inp.value = ''; renderBag(); bagEl.classList.remove('bump'); void bagEl.offsetWidth; if (motion) bagEl.classList.add('bump');
 	});
 
+	/* ---- «Pedir cita»: three steps write the WhatsApp message (always Spanish); only their open hours, Canary time ---- */
+	var BOOK = [["acupuntura", "Acupuntura", "Acupuncture", "acupuntura"], ["reiki", "Reiki", "Reiki", "reiki"], ["auriculoterapia", "Auriculoterapia", "Auriculotherapy", "auriculoterapia"], ["moxibustion", "Moxibustión", "Moxibustion", "moxibustión"], ["estetica", "Estética con radiofrecuencia", "Radiofrequency skin care", "estética con radiofrecuencia"], ["bach", "Flores de Bach", "Bach flowers", "flores de Bach"], ["nose", "Aún no lo sé", "Not sure yet", "aún no lo sé, me gustaría que me aconsejen"]], cita = $('#cita'), bk = { s: null, day: null, t: null }, DAYS = [];
+	var MES = { es: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'], en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] };
+	var MES_L = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+	var DSH = { es: ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'], en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] };
+	/* start times every 30 min, the last one half an hour before closing; today only from an hour ahead */
+	function slots(dw, after) { var o = []; (HOURS[dw] || []).forEach(function (r) { for (var t = r[0]; t <= r[1] - 30; t += 30) if (t > after) o.push(t); }); return o; }
+	function daySlots(x) { return slots(x.dw, x.k ? -1 : canary().min + 60); }
+	function bookDays() {
+		var p = {};
+		new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+		var base = Date.UTC(+p.year, +p.month - 1, +p.day), out = [];
+		for (var k = 0; k < 21 && out.length < 12; k++) {
+			var dt = new Date(base + k * 864e5), x = { id: dt.toISOString().slice(0, 10), k: k, dw: dt.getUTCDay(), d: dt.getUTCDate(), m: dt.getUTCMonth() };
+			if (daySlots(x).length) out.push(x);
+		}
+		return out;
+	}
+	function longDay(x, l) { return l === 'en' ? T.en.days[x.dw] + ' ' + x.d + ' ' + MES.en[x.m] : T.es.days[x.dw] + ' ' + x.d + ' de ' + MES_L[x.m]; }
+	function renderDays() {
+		DAYS = bookDays();
+		if (bk.day && !DAYS.some(function (x) { return x.id === bk.day.id; })) { bk.day = null; bk.t = null; }
+		var en = lang === 'en';
+		$('#dias').innerHTML = DAYS.map(function (x, i) {
+			var top = x.k === 0 ? (en ? 'Today' : 'Hoy') : x.k === 1 ? (en ? 'Tmrw' : 'Mañana') : DSH[lang][x.dw];
+			return '<button type="button" class="dia" data-i="' + i + '" aria-pressed="' + !!(bk.day && bk.day.id === x.id) + '" aria-label="' + longDay(x, lang) + '"><small>' + top + '</small><b>' + x.d + '</b><small>' + MES[lang][x.m] + '</small></button>';
+		}).join('');
+	}
+	function renderHours() {
+		var en = lang === 'en', h = $('#horas');
+		if (!bk.day) { h.innerHTML = '<p class="horas-vacio">' + (en ? 'Pick a day and the times appear.' : 'Elija un día y salen las horas.') + '</p>'; return; }
+		var sl = daySlots(bk.day);
+		if (bk.t != null && bk.t !== 'any' && sl.indexOf(+bk.t) < 0) bk.t = null;
+		var ch = function (v, txt) { return '<button type="button" class="ck" data-t="' + v + '" aria-pressed="' + (String(bk.t) === String(v)) + '">' + txt + '</button>'; };
+		var row = function (lbl, list) { return list.length ? '<p class="lbl">' + lbl + '</p><div class="cks">' + list.map(function (v) { return ch(v, hm(v)); }).join('') + '</div>' : ''; };
+		h.innerHTML = row(en ? 'Morning' : 'Por la mañana', sl.filter(function (v) { return v < 840; }))
+			+ row(en ? 'Afternoon' : 'Por la tarde', sl.filter(function (v) { return v >= 840; }))
+			+ '<div class="cks">' + ch('any', en ? 'Any time that day' : 'Me da igual la hora') + '</div>';
+	}
+	function renderMsg() {
+		var s = BOOK.filter(function (b) { return b[0] === bk.s; })[0], nm = $('#cita-name').value.trim().replace(/\s+/g, ' ');
+		$$('.ck[data-s]', cita).forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-s') === bk.s)); });
+		$('#p1').classList.toggle('done', !!s);
+		$('#p2').classList.toggle('done', !!bk.day && bk.t != null);
+		$('#p3').classList.toggle('done', !!nm);
+		var L = ['Hola, Herbolario El Olivo. Quisiera pedir cita.'];
+		if (s) L.push('- Para: ' + s[3]);
+		if (bk.day) L.push('- Día: el ' + longDay(bk.day, 'es') + (bk.t == null ? '' : bk.t === 'any' ? ', a cualquier hora' : ', a las ' + hm(+bk.t)));
+		if (nm) L.push('- A nombre de: ' + nm);
+		L.push('¿Me dicen si puede ser? Gracias.');
+		$('#bubble').textContent = L.join('\n');
+		$('#cita-go').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(L.join('\n'));
+	}
+	function renderBook() { renderDays(); renderHours(); renderMsg(); }
+	function nextStep(id) { var p = $(id), b = $('#cita-body'), r = p.getBoundingClientRect(), br = b.getBoundingClientRect(); if (r.top > br.bottom - 120 || r.top < br.top) b.scrollTo({ top: b.scrollTop + r.top - br.top - 8, behavior: motion ? 'smooth' : 'auto' }); }
+	$$('.ck[data-s]', cita).forEach(function (b) {
+		b.addEventListener('click', function () { var k = b.getAttribute('data-s'); bk.s = bk.s === k ? null : k; renderMsg(); if (bk.s && !bk.day) nextStep('#p2'); });
+	});
+	$('#dias').addEventListener('click', function (e) {
+		var b = e.target.closest('.dia'); if (!b) return;
+		var i = +b.getAttribute('data-i'), x = DAYS[i], sl = $('#dias').scrollLeft;
+		bk.day = bk.day && bk.day.id === x.id ? null : x; bk.t = null;
+		renderDays(); renderHours(); renderMsg();
+		$('#dias').scrollLeft = sl; $('#dias .dia[data-i="' + i + '"]').focus();
+	});
+	$('#horas').addEventListener('click', function (e) {
+		var b = e.target.closest('.ck'); if (!b) return;
+		var v = b.getAttribute('data-t'); bk.t = String(bk.t) === v ? null : (v === 'any' ? 'any' : +v);
+		renderHours(); renderMsg(); $('#horas .ck[data-t="' + v + '"]').focus();
+		if (bk.t != null && !$('#cita-name').value.trim()) nextStep('#p3');
+	});
+	$('#cita-name').addEventListener('input', renderMsg);
+	var bookFrom = null;
+	if (cita.showModal) $$('[data-book]').forEach(function (a) {
+		a.addEventListener('click', function (e) {
+			e.preventDefault(); bookFrom = a;
+			var k = a.getAttribute('data-book'); if (k) bk.s = k;
+			renderBook(); cita.showModal(); root.classList.add('lock'); $('#cita-body').scrollTop = 0;
+		});
+	});
+	$('#cita-x').addEventListener('click', function () { cita.close(); });
+	cita.addEventListener('click', function (e) { if (e.target === cita) cita.close(); });
+	cita.addEventListener('close', function () { root.classList.remove('lock'); if (bookFrom) bookFrom.focus(); });
+	$('#cita-go').addEventListener('click', function () { setTimeout(function () { if (cita.open) cita.close(); }, 400); });
+
 	/* ---- a leaf-coloured ripple on every button press ---- */
 	$$('.btn').forEach(function (b) {
 		b.addEventListener('pointerdown', function (e) {
@@ -1153,7 +1293,7 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 
 	/* ---- start ---- */
 	var q = new URLSearchParams(location.search);
-	if (q.get('lang') === 'en') setLang('en'); else { renderClock(); typedReset(); renderBag(); }
+	if (q.get('lang') === 'en') setLang('en'); else { renderClock(); typedReset(); renderBag(); renderBook(); }
 	minuteTick();
 })();
 </script>
