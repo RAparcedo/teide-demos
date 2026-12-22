@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232447b3'/%3E%3Cpath d='M9 22c2-7 8-11 16-11-2 7-7 12-16 11z' fill='%23eef1ee'/%3E%3Cpath d='M10 21c4-3 7-5 11-7' stroke='%232447b3' stroke-width='1.4' fill='none'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/gloock-text.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/film/film-t-540.webp" imagesrcset="assets/film/film-t-540.webp 540w" imagesizes="100vw" media="not all and (min-width: 900px)" fetchpriority="high"><link rel="preload" as="image" href="assets/film/film-w-960.webp" imagesrcset="assets/film/film-w-960.webp 960w, assets/film/film-w-1440.webp 1440w" imagesizes="100vw" media="(min-width: 900px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/film/film-t-540.webp" imagesrcset="assets/film/film-t-540.webp 540w" imagesizes="(min-resolution: 2.5dppx) 66vw, 100vw" media="not all and (min-width: 900px)" fetchpriority="high"><link rel="preload" as="image" href="assets/film/film-w-960.webp" imagesrcset="assets/film/film-w-960.webp 960w, assets/film/film-w-1440.webp 1440w" imagesizes="100vw" media="(min-width: 900px)" fetchpriority="high">
 <script>
 /* Motion is opt-in: without this class every element sits in its finished state (JS off, reduced motion).
    If the main script never finishes, the class comes off again after 3 s and everything shows. */
@@ -494,7 +494,7 @@ html:not(.js) .tejido { background-image: repeating-linear-gradient(180deg, rgba
 /* without JS: hide what only JS can fill, show the plain hours, keep the bar readable */
 html:not(.js) .js-only { display: none !important; }
 html:not(.js) .topbar { background: rgba(238, 241, 238, .94); }
-@font-face { font-family: "LK gloock"; src: url(data:font/woff2;base64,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) format("woff2"); font-display: block; }
+@font-face { font-family: "LK gloock"; src: url(data:font/woff2;base64,d09GMgABAAAAAAZ8AA4AAAAADBgAAAYoAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgywcKgZgAHQRCAqJWIdhATYCJAMsCxgABCAFhSYHIBsUClFUcnYj++LAbvyxYShlJBmiWmAq+mKNon8GLFhYlQvEBWIX/Nfvdefu6/sTSquewSObahYVo6MRqjoc0kQyKIRCf79Y+z3EfBumSf2Lk099D7NMZiiNSqREnU7m/2dzf9F+ODtZHIc2s6M2o7DjR2Tw/Psnnndbxgq38Q5wMP4Ec1hSsCW3AP7/51jqdQBF4p3Q6QGfSMW/qv/+XS+DMsH2BjjbQCICZP18doKzDQyHW+aGkTkw+3n8kxEYAAAj0oiAO7Ck/NhPFND8EthFswjo/8OAbiV0UQsMiMljSbnKuE8os6USuBPrdpU8gcx14QmeoZyIg0T9LvWv2ntaP/F+I97PotxvSr+pvaH1uSAYzOeWj5jYj3iZVSnfSGHTwhsA9g3mb7jb0y/5zTyqBCNXqhQA9N/6V2J20//uRy2QCT9KAM2a/sX377zf85LkkVNSAHXnrjZFJAAGwp56iJQBlsZAJNBuwcKsaAO1JfCgnDS4Dzpi5tKBc3I8MsbvnWVeHmOhAaiCLaFogGt6OzqxMCSmvXh+2rwrPrAj3s7XATXvFz5B/7wDOypWirBAgwJ1peef3KpCtCMhRaCxuUJxgwoGf8/+br3lorMnTxw9ooxpI+p/MkSdpy0BM6AvQA8AiIyliAkB5fOJu/5Ac5sjRc7IK5kxVU1xUYZIapOoVMyjxvj08vS8BFPefWUHRTXQy5fHl3f0WcZrLoklayiuVRKszjFWFlcIC1ppv0QF+xxhDPC1h8rP2g6nrz81hDtnL6uWRPgXO/ChL0t0nyfGyKgQXHIMh5cLPKxrEsyfr77+dFomuOZbrtyX3q5PGuirMMZprtKaK959aRbtC1cs6N3cKMsTZ9YA/yB56rqXjpftTnFu3C4KV0U7mTBf3oe3AvjM0aMUdTVbi6VN1stJ43VVAnLNEKO1MfT1/fQY212RvGXHWEvy5asYNu+hGE6zl6vgbHMvDvhqKsKCdRWZiM0TCgvVuACuVN8h1H2FzM/FNj+tgUdMXz/ftZUZvusYhmSPqmfSw4QRdv16FF1TRUJ8ymo3F/ZcSYncsObaWAoh/sF1102E58SKdimft0VxiWr6u4J3wRrUNqp50KreocJqeE5OJU2O4Hg1SLe2iYmbHTw4yDAc0pK/oqYlVUiiCYVdCgo7bcbk2VMACCO2Es7EbgJDTkgkeC533UdspZiaAhkJDd2DMQY+nY0p9lwHLrqASAfS56Aiwjp/deZS55H6T4ClDAcfF57Kj7wUZOiiEq/nZ2PgqhtsmSJRynOQ8HCI1TOPyE0M/bjMVomuHPLhGrDScrFD8q1y2wScatSPDNLhLoP/93ObrY0NXHlzCSoOetYPlHhhNmGlaSnGe3cMdlYa+luEFaen8vo/qChuu0w565UK3wR5BAyHt7TrOGoHBmmROrqaWkFB2lqGNcYB6u919A1c/UDvgIiBp42WZYADACJOMW2J0wTKtFjVPY92MU8RCMQQRuwmvFkvzVFa2UFAD+c42bkFR3nLbgaY1U5UN8/T1XG17GEV57Z4LBW+QBQWn+W4vCFllNiscosgRX3JPTjWu9xgWLq4UIIIxq6IHaDvIjvQNliXF8yTf+qC6mJMYVwD+END9bJuWqCM8YtT5nUyyyVtR+YZU18JjhN7CMk09dKDS3ksAAACwld69P8lY/8vISP8AvDzm2YA/jKjP/9/rm6+bYqAzAAI31XKHoDxfgNiju5CIccGvMvvsBmJJh2jB+yN6jlqdPVAc9JbVkzwCTvcqZxLX1WNVNAuCfAKSAwy59Vgpnwbgh3vqyNsyGZ8Goajz1+rTbkIgise36WQQaNjZMGcBQtIgU5BDtg8HomFZIQ8JoWEkS0xpvOEImSMjjFfZNmsWRqD746JZlqgx6kIyxoJQiIPPKv/rcclnKAi5ig0xWzyBSAiUd+9EQVTc3jPKsCYmWafx0WSp3tV7Ly3soJAtBkUKdx+umUkTpgyM4zxfnTnHUkElOaTzel1baI1cwpKLSliwL1k3ozj3d+FxwzMBAVnDBhrJpFdGTvfSw/gGZO2ZJPN2TLaeYpIZ4s+pmlG1BPMnNXO0MxK25dokalgOutnLAAAAA==) format("woff2"); font-display: block; }
 .lk-name { display: grid; gap: var(--lk-name-gap, 2.4cqw); container-type: inline-size; margin: 0; font-family: "LK gloock", var(--lk-name-fallback, Impact, sans-serif); font-weight: 400; font-style: normal; letter-spacing: 0; text-transform: none;  }
 .lk-ln { display: block; white-space: nowrap; line-height: 1; font-size: calc((100vw - 2 * var(--lk-gut, 1.15rem)) / var(--r)); font-size: min(calc(100cqw / var(--r)), calc(var(--lk-name-max-h, min(54cqw, 24svh)) / var(--h))); height: calc(var(--h) * 1em); margin-left: calc(var(--l) * -1em); }
 .lk-ln > span { display: block; margin-top: calc(var(--t) * -1em); }
@@ -576,12 +576,24 @@ html:not(.js) .topbar { background: rgba(238, 241, 238, .94); }
 .lk-dock-inc { display: inline-flex; align-items: center; gap: 3px; margin: 0 0 0 8px; padding: 0; border: 0; background: none; color: var(--lk-dock-fg); font: inherit; font-size: 12px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .lk-dock-inc svg { width: 9px; height: 9px; transition: transform .2s; }
 .lk-dock-inc[aria-expanded="true"] svg { transform: rotate(180deg); }
+.lk-dock-links { display: flex; align-items: center; gap: 12px; min-height: 26px; }
+.lk-dock-links .lk-dock-inc { margin: 0; min-height: 26px; white-space: nowrap; }
+.lk-dock-talk { color: var(--lk-dock-fg); font-size: 12px; font-weight: 600; line-height: 26px; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.lk-dock-two { flex: 1 1 auto; min-width: 0; }
+.lk-dock-two .lk-dock-l { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lk-dock-two .lk-dock-l b { display: inline; font-size: 12px; }
+.lk-end .lk-dock-talk { font-size: 14px; line-height: 44px; }
+.lk-end details { flex: 1 1 100%; }
+.lk-end summary { display: inline-block; min-height: 44px; line-height: 44px; cursor: pointer; color: var(--lk-dock-fg); font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.lk-end details p { max-width: 62ch; margin: 4px auto 0; text-align: left; font-size: 14px; line-height: 1.5; color: var(--lk-dock-fg); }
 .lk-dock-panel { margin: 4px 8px 2px; padding: 12px 14px; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--lk-dock-line); font-size: 13px; line-height: 1.5; }
 .lk-dock-panel[hidden] { display: none; }
 .lk-dock-panel p { margin: 0; }
 .lk-dock-say { display: none; }
 .lk-dock.lk-shown:not(.lk-say) .lk-dock-say { display: grid; }
 .lk-dock-say i { position: absolute; top: 9px; right: 9px; width: 7px; height: 7px; border-radius: 50%; background: var(--lk-dock-go-bg); }
+@media (max-width: 384px) { .lk-dock-two + .lk-dock-go svg { display: none; } .lk-dock-row:has(.lk-dock-two) { padding-left: 10px; gap: 4px; } .lk-dock-links { gap: 9px; } }
+@media (max-width: 340px) { .lk-dock-links .lk-dock-inc, .lk-dock-talk { font-size: 11px; } .lk-dock-two + .lk-dock-go { padding: 0 9px; font-size: 12px; } .lk-dock-two ~ .lk-dock-x { width: 26px; } }
 @media (max-width: 359px) { .lk-dock-go svg { display: none; } .lk-dock-tx small { display: none; } }
 @media (min-width: 760px) { .lk-dock { --lk-gap: 16px; left: auto; width: min(26rem, calc(100% - 32px)); } }
 /* the same line under the footer */
@@ -834,7 +846,7 @@ html:not(.js) .lk-dock.lk-off { transform: none; visibility: visible; }
 <main>
 <header class="hero" id="inicio" data-lk-pace="busy" aria-labelledby="h-name">
 	<div class="lk-strip" data-lk-strip style="--lk-strip-bg:rgba(251, 250, 246, .8);--lk-strip-fg:#13201a;--lk-strip-open:#0f6b38;--lk-strip-shut:#a3371f;--lk-strip-star:#a36a00" role="group" aria-label="Ahora mismo" data-en-label="Right now"><p class="lk-strip-sr"></p><div class="lk-strip-run" aria-hidden="true"><div class="lk-strip-set"><span class="lk-strip-it"><b>5,0</b> en Google · 9 reseñas</span><span class="lk-strip-it">La Laguna</span><span class="lk-strip-it">Osteopatía y acupuntura</span><span class="lk-strip-it">Camino del Medio, 99</span></div><div class="lk-strip-set"></div></div></div>
-	<div class="hero-ph"><div class="lk-film" data-lk-film data-tall="assets/film/film-t" data-wide="assets/film/film-w" data-wide-mq="(min-width: 900px)" data-gate="html.go"><picture><source media="(min-width: 900px)" srcset="assets/film/film-w-960.webp 960w, assets/film/film-w-1440.webp 1440w" sizes="100vw" width="1280" height="720"><img src="assets/film/film-t-540.webp" srcset="assets/film/film-t-540.webp 540w" sizes="100vw" width="540" height="960" alt="La casa azul de Natural Laguna en el Camino del Medio, 99, en La Laguna" data-en-alt="Natural Laguna&#x27;s blue house at Camino del Medio 99, La Laguna" fetchpriority="high" decoding="async"></picture><video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video><button class="lk-film-pause" type="button" aria-pressed="false" aria-label="Pausar el vídeo"><svg class="lk-i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z" fill="currentColor"/></svg><svg class="lk-i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.2v11.6L13.5 8z" fill="currentColor"/></svg></button></div></div>
+	<div class="hero-ph"><div class="lk-film" data-lk-film data-tall="assets/film/film-t" data-wide="assets/film/film-w" data-wide-mq="(min-width: 900px)" data-gate="html.go"><picture><source media="(min-width: 900px)" srcset="assets/film/film-w-960.webp 960w, assets/film/film-w-1440.webp 1440w" sizes="100vw" width="1280" height="720"><img src="assets/film/film-t-540.webp" srcset="assets/film/film-t-540.webp 540w" sizes="(min-resolution: 2.5dppx) 66vw, 100vw" width="540" height="960" alt="La casa azul de Natural Laguna en el Camino del Medio, 99, en La Laguna" data-en-alt="Natural Laguna&#x27;s blue house at Camino del Medio 99, La Laguna" fetchpriority="high" decoding="async"></picture><video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video><button class="lk-film-pause" type="button" aria-pressed="false" aria-label="Pausar el vídeo"><svg class="lk-i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z" fill="currentColor"/></svg><svg class="lk-i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.2v11.6L13.5 8z" fill="currentColor"/></svg></button></div></div>
 	<div class="mist-css" aria-hidden="true"></div>
 	<canvas id="fog" aria-hidden="true"></canvas>
 	<div class="drift" aria-hidden="true"><i></i><i></i></div>
@@ -872,7 +884,7 @@ html:not(.js) .lk-dock.lk-off { transform: none; visibility: visible; }
 	</div>
 </section>
 
-<section class="lk-quiet" data-lk-shot="pausa-1" data-lk-pace="quiet" style="--lk-q-r:4/5;--lk-q-rw:21/9"><div class="lk-quiet-ph"><picture><source media="(min-width: 760px)" srcset="assets/img/hero-w-960.webp 960w, assets/img/hero-w-1440.webp 1440w" sizes="100vw"><img src="assets/img/hero-t-600.webp" srcset="assets/img/hero-t-600.webp 600w, assets/img/hero-t-700.webp 700w" sizes="100vw" width="700" height="875" loading="lazy" decoding="async" alt="La consulta de Natural Laguna: una camilla azul, madera clara y un bosque con niebla pintado en la pared" data-en-alt="The Natural Laguna treatment room: a blue treatment table, pale wood and a misty forest painted on the wall"></picture></div><p class="lk-quiet-line" data-en="Come in. This is where you are seen.">Pase. Aquí se le atiende.</p></section>
+<section class="lk-quiet" data-lk-shot="pausa-1" data-lk-pace="quiet" style="--lk-q-r:4/5;--lk-q-rw:21/9"><div class="lk-quiet-ph"><picture><source media="(min-width: 760px)" srcset="assets/img/hero-w-960.webp 960w, assets/img/hero-w-1440.webp 1440w" sizes="100vw"><img src="assets/img/hero-t-600.webp" srcset="assets/img/hero-t-600.webp 600w, assets/img/hero-t-700.webp 700w" sizes="(min-resolution: 2.5dppx) 66vw, 100vw" width="700" height="875" loading="lazy" decoding="async" alt="La consulta de Natural Laguna: una camilla azul, madera clara y un bosque con niebla pintado en la pared" data-en-alt="The Natural Laguna treatment room: a blue treatment table, pale wood and a misty forest painted on the wall"></picture></div><p class="lk-quiet-line" data-en="Come in. This is where you are seen.">Pase. Aquí se le atiende.</p></section>
 
 <section class="ch ch-casa" id="casa" data-rv data-lk-pace="busy" aria-labelledby="t-casa">
 	<div class="wrap casa-grid">
@@ -936,7 +948,7 @@ html:not(.js) .lk-dock.lk-off { transform: none; visibility: visible; }
 	</div>
 </section>
 
-<section class="lk-quiet" data-lk-shot="pausa-2" data-lk-pace="quiet" style="--lk-q-r:4/5;--lk-q-rw:21/9"><div class="lk-quiet-ph"><picture><source media="(min-width: 760px)" srcset="assets/img/cuerdas-w-1280.webp 1280w" sizes="100vw"><img src="assets/img/cuerdas-480.webp" srcset="assets/img/cuerdas-480.webp 480w, assets/img/cuerdas-670.webp 670w" sizes="100vw" width="670" height="838" loading="lazy" decoding="async" alt="Dos cuerdas de batalla sobre césped artificial" data-en-alt="Two battle ropes on artificial grass"></picture></div><p class="lk-quiet-line" data-en="There is room to move, too.">También hay sitio para moverse.</p></section>
+<section class="lk-quiet" data-lk-shot="pausa-2" data-lk-pace="quiet" style="--lk-q-r:4/5;--lk-q-rw:21/9"><div class="lk-quiet-ph"><picture><source media="(min-width: 760px)" srcset="assets/img/cuerdas-w-1280.webp 1280w" sizes="100vw"><img src="assets/img/cuerdas-480.webp" srcset="assets/img/cuerdas-480.webp 480w, assets/img/cuerdas-670.webp 670w" sizes="(min-resolution: 2.5dppx) 66vw, 100vw" width="670" height="838" loading="lazy" decoding="async" alt="Dos cuerdas de batalla sobre césped artificial" data-en-alt="Two battle ropes on artificial grass"></picture></div><p class="lk-quiet-line" data-en="There is room to move, too.">También hay sitio para moverse.</p></section>
 
 <section class="ch ch-marcha" id="marcha" data-rv data-lk-pace="busy" aria-labelledby="t-marcha">
 	<div class="wrap">
@@ -988,7 +1000,7 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 	</div>
 </section>
 
-<section class="lk-quiet" data-lk-shot="pausa-3" data-lk-pace="quiet" style="--lk-q-r:3/2;--lk-q-rw:21/9"><div class="lk-quiet-ph"><img src="assets/img/casa-800.webp" srcset="assets/img/casa-800.webp 800w, assets/img/casa-1280.webp 1280w" sizes="100vw" width="1280" height="853" loading="lazy" decoding="async" alt="La casa azul de Natural Laguna, con su celosía blanca" data-en-alt="Natural Laguna&#x27;s blue house, with its white lattice wall"></div><p class="lk-quiet-line" data-en="The blue house, at number 99.">La casa azul, en el 99.</p></section>
+<section class="lk-quiet" data-lk-shot="pausa-3" data-lk-pace="quiet" style="--lk-q-r:3/2;--lk-q-rw:21/9"><div class="lk-quiet-ph"><img src="assets/img/casa-800.webp" srcset="assets/img/casa-800.webp 800w, assets/img/casa-1280.webp 1280w" sizes="(min-resolution: 2.5dppx) 66vw, 100vw" width="1280" height="853" loading="lazy" decoding="async" alt="La casa azul de Natural Laguna, con su celosía blanca" data-en-alt="Natural Laguna&#x27;s blue house, with its white lattice wall"></div><p class="lk-quiet-line" data-en="The blue house, at number 99.">La casa azul, en el 99.</p></section>
 
 <section class="ch ch-cita" id="cita" data-rv data-lk-pace="busy" aria-labelledby="t-cita">
 	<div class="wrap">
@@ -1030,12 +1042,12 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 		<p class="credit"><span data-en="Website by">Diseño web:</span> <a href="https://teide-digital.com/" style="white-space:nowrap">Teide Digital</a></p>
 	</div>
 </footer>
-<div class="lk-end" id="lk-end" style="--lk-dock-bg:#0d1838;--lk-dock-fg:#fbfaf6;--lk-dock-mute:#c9d2ee;--lk-dock-line:rgba(159, 182, 255, .3);--lk-dock-main-bg:#2447b3;--lk-dock-main-fg:#fff;--lk-dock-go-bg:#9fd39a;--lk-dock-go-fg:#13201a"><div><p></p><a class="lk-dock-go" target="_blank" rel="noopener" href="https://wa.me/34643514240"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span></span></a></div></div>
+<div class="lk-end" id="lk-end" style="--lk-dock-bg:#0d1838;--lk-dock-fg:#fbfaf6;--lk-dock-mute:#c9d2ee;--lk-dock-line:rgba(159, 182, 255, .3);--lk-dock-main-bg:#2447b3;--lk-dock-main-fg:#fff;--lk-dock-go-bg:#9fd39a;--lk-dock-go-fg:#13201a"><div><p></p><a class="lk-dock-go" target="_blank" rel="noopener" href="https://wa.me/34643514240"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span></span></a><a class="lk-dock-talk" target="_blank" rel="noopener" href="https://wa.me/34643514240"></a><details><summary></summary><p></p></details></div></div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada" data-en-label="Enlarged photo"><button type="button" class="lb-x" id="lb-x" aria-label="Cerrar" data-en-label="Close">×</button><figure style="margin:0"><img id="lb-img" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"><p id="lb-cap"></p></figure></div>
 
 <!-- the action dock: before the page script, so ?lang=en reaches its labels -->
-<noscript><style>.lk-dock.lk-off { transform: none; visibility: visible; }</style></noscript><div class="lk-dock lk-off" id="lk-dock" style="--lk-dock-bg:#0d1838;--lk-dock-fg:#fbfaf6;--lk-dock-mute:#c9d2ee;--lk-dock-line:rgba(159, 182, 255, .3);--lk-dock-main-bg:#2447b3;--lk-dock-main-fg:#fff;--lk-dock-go-bg:#9fd39a;--lk-dock-go-fg:#13201a" role="region" aria-label="Contacto" data-en-label="Contact"><div class="lk-dock-reply"><div><div class="lk-dock-row"><p class="lk-dock-l"></p><a class="lk-dock-go" target="_blank" rel="noopener" href="https://wa.me/34643514240"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span></span></a><button type="button" class="lk-dock-x"><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 2l10 10M12 2 2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div></div></div><div class="lk-dock-bar"><a class="lk-dock-main" href="#cita" data-tap="book"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4.5 6.5h15v13h-15zM4.5 10.5h15M8.5 3.5v4M15.500 3.5v4M9 15l2 2 4-4"/></svg><span class="lk-dock-tx"><b data-en="Book a visit">Pedir cita</b><small data-en="On WhatsApp, ready written">Por WhatsApp, ya escrito</small></span></a><a class="lk-dock-icon" href="https://wa.me/34722312533?text=Hola%2C%20Natural%20Laguna.%20Les%20escribo%20desde%20su%20web." target="_blank" rel="noopener" data-tap="wa" aria-label="Escribir por WhatsApp" data-en-label="Message on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a><a class="lk-dock-icon" href="tel:+34722312533" data-tap="call" aria-label="Llamar a Natural Laguna" data-en-label="Call Natural Laguna"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M6.6 3.5h2.6l1.4 4-1.9 1.3a12 12 0 0 0 6.5 6.5l1.3-1.9 4 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.700a2 2 0 0 1 2-2.2Z"/></svg></a><button type="button" class="lk-dock-icon lk-dock-say" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4.5 5.500h15v10.500h-8l-4 3.500v-3.500h-3z"/><path fill="currentColor" d="M9 10.700a1 1 0 1 1-2 0 1 1 0 0 1 2 0Zm4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0Zm4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></svg><i aria-hidden="true"></i></button></div></div>
+<noscript><style>.lk-dock.lk-off { transform: none; visibility: visible; }</style></noscript><div class="lk-dock lk-off" id="lk-dock" style="--lk-dock-bg:#0d1838;--lk-dock-fg:#fbfaf6;--lk-dock-mute:#c9d2ee;--lk-dock-line:rgba(159, 182, 255, .3);--lk-dock-main-bg:#2447b3;--lk-dock-main-fg:#fff;--lk-dock-go-bg:#9fd39a;--lk-dock-go-fg:#13201a" role="region" aria-label="Contacto" data-en-label="Contact"><div class="lk-dock-reply"><div><div class="lk-dock-panel" id="lk-dock-panel" hidden><p></p></div><div class="lk-dock-row"><div class="lk-dock-two"><p class="lk-dock-l"></p><div class="lk-dock-links"><button type="button" class="lk-dock-inc" aria-expanded="false" aria-controls="lk-dock-panel"><span></span><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M1.5 6.5 5 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><a class="lk-dock-talk" target="_blank" rel="noopener" href="https://wa.me/34643514240"></a></div></div><a class="lk-dock-go" target="_blank" rel="noopener" href="https://wa.me/34643514240"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span></span></a><button type="button" class="lk-dock-x"><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 2l10 10M12 2 2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div></div></div><div class="lk-dock-bar"><a class="lk-dock-main" href="#cita" data-tap="book"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4.5 6.5h15v13h-15zM4.5 10.5h15M8.5 3.5v4M15.500 3.5v4M9 15l2 2 4-4"/></svg><span class="lk-dock-tx"><b data-en="Book a visit">Pedir cita</b><small data-en="On WhatsApp, ready written">Por WhatsApp, ya escrito</small></span></a><a class="lk-dock-icon" href="https://wa.me/34722312533?text=Hola%2C%20Natural%20Laguna.%20Les%20escribo%20desde%20su%20web." target="_blank" rel="noopener" data-tap="wa" aria-label="Escribir por WhatsApp" data-en-label="Message on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a><a class="lk-dock-icon" href="tel:+34722312533" data-tap="call" aria-label="Llamar a Natural Laguna" data-en-label="Call Natural Laguna"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M6.6 3.5h2.6l1.4 4-1.9 1.3a12 12 0 0 0 6.5 6.5l1.3-1.9 4 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.700a2 2 0 0 1 2-2.2Z"/></svg></a><button type="button" class="lk-dock-icon lk-dock-say" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4.5 5.500h15v10.500h-8l-4 3.500v-3.500h-3z"/><path fill="currentColor" d="M9 10.700a1 1 0 1 1-2 0 1 1 0 0 1 2 0Zm4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0Zm4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></svg><i aria-hidden="true"></i></button></div></div>
 
 <script>
 (function () {
@@ -1049,9 +1061,9 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 	var HOURS = [[], [[540, 1260]], [[540, 1020]], [[540, 1260]], [[540, 1020]], [[540, 1140]], []];
 	var lang = 'es';
 	var T = {
-		es: { open: 'Abierto', closed: 'Cerrado', closes: 'hasta las ', opensToday: 'abre hoy a las ', opensOn: 'abre el ', at: ' a las ',
+		es: { open: 'Abierto', closed: 'Cerrado', fest: ['Festivo', 'horario por confirmar'], closes: 'hasta las ', opensToday: 'abre hoy a las ', opensOn: 'abre el ', at: ' a las ',
 			days: ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'], plank: ['Toque una tabla y se mece', '¡Esa se mece!', 'Otra más…', 'Muy bien: «Descansa».'] },
-		en: { open: 'Open', closed: 'Closed', closes: 'until ', opensToday: 'opens today at ', opensOn: 'opens ', at: ' at ',
+		en: { open: 'Open', closed: 'Closed', fest: ['Holiday', 'check the hours'], closes: 'until ', opensToday: 'opens today at ', opensOn: 'opens ', at: ' at ',
 			days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], plank: ['Tap a plank and it swings', 'That one swings!', 'One more…', 'Good: «Rest».'] }
 	};
 	var hm = function (m) { return Math.floor(m / 60) + ':' + ('0' + (m % 60)).slice(-2); };
@@ -1072,6 +1084,8 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 	$$('.hero, .ch').forEach(function (s) { offIO.observe(s); });
 
 	/* ---- Canary time ---- */
+	/* public holidays, from demo-lane/looks/festivos.py */
+	window.festivo = window.festivo || function (k) { var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return '2026-12-25 2027-01-01 2027-01-06 2027-02-02 2027-03-25 2027-03-26 2027-05-01 2027-08-16 2027-10-12 2027-11-01 2027-12-06 2027-12-08 2027-12-25'.indexOf(new Date(Date.UTC(+p.year, p.month - 1, +p.day + (k || 0))).toISOString().slice(0, 10)) > -1; };
 	function canary(date) {
 		var p = {};
 		new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false })
@@ -1079,13 +1093,15 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 		return { dow: { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[p.weekday], min: (+p.hour % 24) * 60 + (+p.minute), h: ('0' + (+p.hour % 24)).slice(-2), m: p.minute };
 	}
 	function status() {
+		if (festivo()) return { fest: true, open: false };
 		var n = canary(), today = HOURS[n.dow] || [], i, k;
 		for (i = 0; i < today.length; i++) if (n.min >= today[i][0] && n.min < today[i][1]) return { open: true, until: today[i][1] };
 		for (i = 0; i < today.length; i++) if (n.min < today[i][0]) return { open: false, today: true, at: today[i][0] };
-		for (k = 1; k <= 7; k++) { var dw = (n.dow + k) % 7; if ((HOURS[dw] || []).length) return { open: false, day: dw, at: HOURS[dw][0][0] }; }
+		for (k = 1; k <= 9; k++) { var dw = (n.dow + k) % 7; if (!festivo(k) && (HOURS[dw] || []).length) return { open: false, day: dw, at: HOURS[dw][0][0] }; }
 		return { open: false };
 	}
 	function statusText(s, t) {
+		if (s.fest) return { w: t.fest[0], d: t.fest[1] };
 		var detail = s.open ? t.closes + hm(s.until) : s.today ? t.opensToday + hm(s.at) : s.day != null ? t.opensOn + t.days[s.day] + t.at + hm(s.at) : '';
 		return { w: s.open ? t.open : t.closed, d: detail };
 	}
@@ -1440,7 +1456,7 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 		var out = [], k = 0, now = canary();
 		while (out.length < 8 && k < 16) {
 			var dt = new Date(Date.now() + k * 864e5), c = canary(dt), sl = HOURS[c.dow] || []; k++;
-			if (!sl.length) continue;
+			if (!sl.length || festivo(k - 1)) continue;
 			if (k === 1 && now.min > sl[0][1] - 60) continue;
 			var f = function (l, o) { o.timeZone = 'Atlantic/Canary'; return new Intl.DateTimeFormat(l, o).format(dt).replace(',', ''); };
 			out.push({ id: 'd' + k,
@@ -1610,6 +1626,7 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 	}
 	if (document.readyState === 'complete') later(); else addEventListener('load', later);
 })();
+window.festivo = window.festivo || function (k) { var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return '2026-12-25 2027-01-01 2027-01-06 2027-02-02 2027-03-25 2027-03-26 2027-05-01 2027-08-16 2027-10-12 2027-11-01 2027-12-06 2027-12-08 2027-12-25'.indexOf(new Date(Date.UTC(+p.year, p.month - 1, +p.day + (k || 0))).toISOString().slice(0, 10)) > -1; };
 (function () {
 	var C = {"hours": [[], [[540, 1260]], [[540, 1020]], [[540, 1260]], [[540, 1020]], [[540, 1140]], []], "items": [{"star": 1, "b": ["5,0", "5.0"], "t": ["en Google · 9 reseñas", "on Google · 9 reviews"]}, {"t": ["La Laguna", null]}, {"t": ["Osteopatía y acupuntura", "Osteopathy and acupuncture"]}, {"t": ["Camino del Medio, 99", null]}], "speed": 26};
 	var d = document, root = d.documentElement, box = d.querySelector('[data-lk-strip]');
@@ -1621,10 +1638,11 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 		if (!C.hours) return null;
 		var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
 		var day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), now = (+p.hour % 24) * 60 + +p.minute, open = null, next = null;
+		if (festivo()) return { open: false, a: L === 'en' ? 'Public holiday' : 'Hoy es festivo', b: L === 'en' ? 'check the hours' : 'horario por confirmar' };
 		(C.hours[day] || []).forEach(function (s) { if (now >= s[0] && now < s[1]) open = s; });
 		if (open) { var left = open[1] - now;
 			return { open: true, a: L === 'en' ? 'Open now' : 'Abierto ahora', b: left <= 45 ? (L === 'en' ? 'closes in ' + left + ' min' : 'cierra en ' + left + ' min') : (L === 'en' ? 'closes at ' : 'cierra a las ') + hm(open[1]) }; }
-		for (var k = 0; k < 8 && !next; k++) { var dd = (day + k) % 7; (C.hours[dd] || []).forEach(function (s) { if (!next && (k > 0 || s[0] > now)) next = { k: k, d: dd, t: s[0] }; }); }
+		for (var k = 0; k < 10 && !next; k++) { if (festivo(k)) continue; var dd = (day + k) % 7; (C.hours[dd] || []).forEach(function (s) { if (!next && (k > 0 || s[0] > now)) next = { k: k, d: dd, t: s[0] }; }); }
 		if (!next) return null;
 		return { open: false, a: L === 'en' ? 'Closed now' : 'Cerrado ahora', b: (L === 'en' ? 'opens ' : 'abre ') + (next.k === 0 ? (L === 'en' ? 'at ' : 'a las ') : next.k === 1 ? (L === 'en' ? 'tomorrow at ' : 'mañana a las ') : (L === 'en' ? 'on ' + DN.en[next.d] + ' at ' : 'el ' + DN.es[next.d] + ' a las ')) + hm(next.t) };
 	}
@@ -1660,8 +1678,9 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 	box.addEventListener('touchstart', hold(true), { passive: true }); box.addEventListener('touchend', hold(false), { passive: true }); box.addEventListener('touchcancel', hold(false), { passive: true });
 	if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; box.classList.toggle('lk-hold', !seen); }).observe(box);
 })();
+window.festivo = window.festivo || function (k) { var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return '2026-12-25 2027-01-01 2027-01-06 2027-02-02 2027-03-25 2027-03-26 2027-05-01 2027-08-16 2027-10-12 2027-11-01 2027-12-06 2027-12-08 2027-12-25'.indexOf(new Date(Date.UTC(+p.year, p.month - 1, +p.day + (k || 0))).toISOString().slice(0, 10)) > -1; };
 (function () {
-	var C = {"hours": [[], [[540, 1260]], [[540, 1020]], [[540, 1260]], [[540, 1020]], [[540, 1140]], []], "hide_when": [".lb.open"], "delay": 0, "show": {"name": "Natural Laguna", "short": "Natural Laguna", "register": "tu", "includes": false}};
+	var C = {"hours": [[], [[540, 1260]], [[540, 1020]], [[540, 1260]], [[540, 1020]], [[540, 1140]], []], "hide_when": [".lb.open"], "delay": 0, "show": {"start": true, "includes": true, "name": "Natural Laguna", "short": "Natural Laguna", "register": "tu"}};
 	var d = document, root = d.documentElement, dock = d.getElementById('lk-dock');
 	if (!dock) return;
 	var en = function () { return /^en/i.test(root.lang); };
@@ -1678,9 +1697,9 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 			var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
 			var day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), now = (+p.hour % 24) * 60 + +p.minute, L = en() ? 'en' : 'es';
 			var open = null, next = null;
-			(C.hours[day] || []).forEach(function (s) { if (now >= s[0] && now < s[1]) open = s; });
-			if (!open) for (var k = 0; k < 8 && !next; k++) { var dd = (day + k) % 7; (C.hours[dd] || []).forEach(function (s) { if (!next && (k > 0 || s[0] > now)) next = { k: k, d: dd, t: s[0] }; }); }
-			var txt = open ? (L === 'en' ? 'Open · closes at ' : 'Abierto · cierra a las ') + hm(open[1])
+			if (!festivo()) (C.hours[day] || []).forEach(function (s) { if (now >= s[0] && now < s[1]) open = s; });
+			if (!open) for (var k = 0; k < 10 && !next; k++) { if (festivo(k)) continue; var dd = (day + k) % 7; (C.hours[dd] || []).forEach(function (s) { if (!next && (k > 0 || s[0] > now)) next = { k: k, d: dd, t: s[0] }; }); }
+			var txt = festivo() ? (L === 'en' ? 'Public holiday · check the hours' : 'Festivo · horario por confirmar') : open ? (L === 'en' ? 'Open · closes at ' : 'Abierto · cierra a las ') + hm(open[1])
 				: next ? (L === 'en' ? 'Closed · opens ' : 'Cerrado · abre ') + (next.k === 0 ? (L === 'en' ? 'at ' : 'a las ') : next.k === 1 ? (L === 'en' ? 'tomorrow at ' : 'mañana a las ') : (L === 'en' ? 'on ' + DN.en[next.d] + ' at ' : 'el ' + DN.es[next.d] + ' a las ')) + hm(next.t) : '';
 			if (!txt) return;
 			sub.innerHTML = '<i class="lk-dot" aria-hidden="true"></i><span></span>'; sub.lastChild.textContent = txt;
@@ -1707,16 +1726,19 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 	if (!R || !S.name) return;
 	var nb = function (s) { return s.replace(/ €/g, ' €'); };
 	var T = {
-		es: { wide: 'Muestra preparada para ', narrow: 'Muestra para ', by: 'Rodolfo, Teide Digital', go: R[0], inc: 'Qué incluye', x: 'Cerrar', open: R[0],
+		es: { wide: 'Muestra preparada para ', narrow: 'Muestra para ', by: 'Rodolfo, Teide Digital', go: R[0], inc: 'Qué incluye', x: 'Cerrar', open: S.start ? 'Quiero empezar, o escribir a Rodolfo' : R[0], start: 'Quiero empezar', talk: R[0].split('? ')[1],
+				smsg: 'Hola Rodolfo. Quiero empezar con la web de ' + S.name + '.',
 			msg: 'Hola Rodolfo, ' + R[1] + ' la muestra de ' + S.name + ' y…',
 			panel: nb('<b>Qué incluye</b> — Web a medida de hasta 5 páginas, en español e inglés, con fotos reales de su negocio. Hosting, dominio, SEO local y la ficha de Google configurada. WhatsApp en un toque y cambios pequeños incluidos. <b>195 € de alta y 35 €/mes, sin permanencia.</b> Factura en regla, sin IGIC añadido. A los 12 meses pagados, la web es suya.') },
-		en: { wide: 'Sample made for ', narrow: 'Sample for ', by: 'Rodolfo, Teide Digital', go: 'Like it? Message me', inc: "What's included", x: 'Close', open: 'Like it? Message me',
+		en: { wide: 'Sample made for ', narrow: 'Sample for ', by: 'Rodolfo, Teide Digital', go: 'Like it? Message me', inc: "What's included", x: 'Close', open: S.start ? 'Start, or message Rodolfo' : 'Like it? Message me', start: "Let's start", talk: 'Message me',
+				smsg: "Hi Rodolfo. I'd like to go ahead with the website for " + S.name + '.',
 			msg: 'Hi Rodolfo, ' + R[2] + ' the sample for ' + S.name + ' and…',
 			panel: nb("<b>What's included</b> — A custom website of up to 5 pages, in Spanish and English, with real photos of your business. Hosting, domain, local SEO and your Google profile set up. One-tap WhatsApp and small changes included. <b>195 € setup and 35 €/month, no minimum term.</b> Proper invoice, no IGIC added. After 12 paid months, the website is yours.") }
 	};
 	var line = dock.querySelector('.lk-dock-l'), go = dock.querySelector('.lk-dock-row .lk-dock-go'), x = dock.querySelector('.lk-dock-x'), say = dock.querySelector('.lk-dock-say');
 	var inc = dock.querySelector('.lk-dock-inc'), panel = dock.querySelector('.lk-dock-panel'), end = d.getElementById('lk-end');
 	var endL = end && end.querySelector('p'), endGo = end && end.querySelector('.lk-dock-go');
+		var talk = dock.querySelector('.lk-dock-talk'), endTalk = end && end.querySelector('.lk-dock-talk'), endInc = end && end.querySelector('details');
 	function ping() {
 		try { if (new URLSearchParams(location.search).get('yo') === '1') return; if (localStorage.getItem('teide_yo') === '1') return; } catch (e) {}
 		if (navigator.webdriver && !window.__lkCheck) return;
@@ -1728,16 +1750,19 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 		try { fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true }); } catch (e) {}
 	}
 	function render() {
-		var t = T[en() ? 'en' : 'es'], href = 'https://wa.me/34643514240?text=' + encodeURIComponent(t.msg);
+		var t = T[en() ? 'en' : 'es'], wa = function (m) { return 'https://wa.me/34643514240?text=' + encodeURIComponent(m); }, href = wa(S.start ? t.smsg : t.msg), word = S.start ? t.start : t.go;
 		line.textContent = t.narrow; line.appendChild(d.createElement('b')).textContent = S.short || S.name;
-		go.lastChild.textContent = t.go; go.href = href;
+		go.lastChild.textContent = word; go.href = href;
+			if (talk) { talk.textContent = t.talk; talk.href = wa(t.msg); }
+			if (endTalk) { endTalk.textContent = t.go; endTalk.href = wa(t.msg); }
+			if (endInc) { endInc.firstChild.textContent = t.inc; endInc.lastChild.innerHTML = t.panel.replace(/^<b>.*?<\/b> — /, ''); }
 		x.setAttribute('aria-label', t.x); say.setAttribute('aria-label', t.open);
 		if (inc) { inc.firstChild.textContent = t.inc; panel.firstChild.innerHTML = t.panel; }
-		if (end) { endL.textContent = t.wide; endL.appendChild(d.createElement('b')).textContent = S.name; endL.appendChild(d.createTextNode(' · ' + t.by)); endGo.lastChild.textContent = t.go; endGo.href = href; }
+		if (end) { endL.textContent = t.wide; endL.appendChild(d.createElement('b')).textContent = S.name; endL.appendChild(d.createTextNode(' · ' + t.by)); endGo.lastChild.textContent = word; endGo.href = href; }
 	}
 	render();
 	new MutationObserver(render).observe(root, { attributes: true, attributeFilter: ['lang'] });
-	go.addEventListener('click', ping); if (endGo) endGo.addEventListener('click', ping);
+	[go, endGo, talk, endTalk].forEach(function (a) { if (a) a.addEventListener('click', ping); });
 	var shown = false, timer = 0;
 	function setSay(on) {
 		dock.classList.toggle('lk-say', on && !endIn);
@@ -1768,6 +1793,7 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 	}, { rootMargin: '0px 0px -12% 0px', threshold: .2 });
 	[].forEach.call(all, function (n) { io.observe(n); });
 })();
+window.festivo = window.festivo || function (k) { var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return '2026-12-25 2027-01-01 2027-01-06 2027-02-02 2027-03-25 2027-03-26 2027-05-01 2027-08-16 2027-10-12 2027-11-01 2027-12-06 2027-12-08 2027-12-25'.indexOf(new Date(Date.UTC(+p.year, p.month - 1, +p.day + (k || 0))).toISOString().slice(0, 10)) > -1; };
 (function () {
 	var d = document, root = d.documentElement;
 	root.classList.add('lk-b-js');
@@ -1787,9 +1813,10 @@ Repetimos seguro.</p><footer><b>D.R.</b> <span data-en="Google · November 2022"
 		return { day: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), min: (+p.hour % 24) * 60 + +p.minute }; }
 	function status(H, L) {
 		var t = now(), open = null, next = null;
+		if (festivo()) return { open: false, day: t.day, a: L === 'en' ? 'Public holiday' : 'Hoy es festivo', b: L === 'en' ? 'Check the hours' : 'Horario por confirmar' };
 		(H[t.day] || []).forEach(function (s) { if (t.min >= s[0] && t.min < s[1]) open = s; });
 		if (open) return { open: true, day: t.day, a: L === 'en' ? 'Open now' : 'Abierto ahora', b: (L === 'en' ? 'Closes at ' : 'Cierra a las ') + hm(open[1]) };
-		for (var k = 0; k < 8 && !next; k++) { var dd = (t.day + k) % 7; (H[dd] || []).forEach(function (s) { if (!next && (k > 0 || s[0] > t.min)) next = { k: k, d: dd, t: s[0] }; }); }
+		for (var k = 0; k < 10 && !next; k++) { if (festivo(k)) continue; var dd = (t.day + k) % 7; (H[dd] || []).forEach(function (s) { if (!next && (k > 0 || s[0] > t.min)) next = { k: k, d: dd, t: s[0] }; }); }
 		return { open: false, day: t.day, a: L === 'en' ? 'Closed now' : 'Cerrado ahora', b: next ? (L === 'en' ? 'Opens ' : 'Abre ') + (next.k === 0 ? (L === 'en' ? 'at ' : 'a las ') : next.k === 1 ? (L === 'en' ? 'tomorrow at ' : 'mañana a las ') : (L === 'en' ? 'on ' + DN.en[next.d] + ' at ' : 'el ' + DN.es[next.d] + ' a las ')) + hm(next.t) : '' };
 	}
 	[].forEach.call(d.querySelectorAll('[data-lk-hours]'), function (box) {
