@@ -768,10 +768,10 @@ mark { background: linear-gradient(transparent 58%, rgba(244, 166, 207, .75) 58%
 	const MON_ES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 	const MON_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 	const STR = {
-		es: { title: 'Clínica Dental Tamaimo · dentista en Tamaimo, Santiago del Teide', open: t => `Abierto · hasta las ${t}`, today: t => `Cerrado · abre hoy a las ${t}`,
+		es: { title: 'Clínica Dental Tamaimo · dentista en Tamaimo, Santiago del Teide', open: t => `Abierto · hasta las ${t}`, fest: 'Festivo · horario por confirmar', today: t => `Cerrado · abre hoy a las ${t}`,
 			later: (k, day, t) => `Cerrado · abre ${k === 1 ? 'mañana' : 'el ' + day} a las ${t}`, days: DAYS_ES, short: ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'], hoy: 'Hoy', man: 'Mañana',
 			asap: 'Lo antes posible', pick: 'Pida su cita', add: 'Añadido', ask: 'Preguntar', m: 'por la mañana', t: 'por la tarde', yourCita: 'Su cita' },
-		en: { title: 'Clínica Dental Tamaimo · dentist in Tamaimo, Santiago del Teide', open: t => `Open · until ${t}`, today: t => `Closed · opens today at ${t}`,
+		en: { title: 'Clínica Dental Tamaimo · dentist in Tamaimo, Santiago del Teide', open: t => `Open · until ${t}`, fest: 'Holiday · check the hours', today: t => `Closed · opens today at ${t}`,
 			later: (k, day, t) => `Closed · opens ${k === 1 ? 'tomorrow' : 'on ' + day} at ${t}`, days: DAYS_EN, short: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], hoy: 'Today', man: 'Tomorrow',
 			asap: 'As soon as possible', pick: 'Book an appointment', add: 'Added', ask: 'Ask about this', m: 'morning', t: 'afternoon', yourCita: 'Your appointment' }
 	};
@@ -790,6 +790,8 @@ mark { background: linear-gradient(transparent 58%, rgba(244, 166, 207, .75) 58%
 	applyStatic();
 
 	// ── Canary time ──
+	/* public holidays, from demo-lane/looks/festivos.py */
+	window.festivo = window.festivo || function (k) { var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return '2026-12-25 2027-01-01 2027-01-06 2027-02-02 2027-03-25 2027-03-26 2027-05-01 2027-08-16 2027-10-12 2027-11-01 2027-12-06 2027-12-08 2027-12-25'.indexOf(new Date(Date.UTC(+p.year, p.month - 1, +p.day + (k || 0))).toISOString().slice(0, 10)) > -1; };
 	let dow = 1, now = 600, Y = 2026, M = 10, D = 25;
 	try {
 		const parts = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric' }).formatToParts(new Date());
@@ -813,9 +815,10 @@ mark { background: linear-gradient(transparent 58%, rgba(244, 166, 207, .75) 58%
 	};
 	const statusTxt = () => {
 		const today = HOURS[dow];
+		if (festivo()) return [false, S().fest];
 		if (today && now >= today[0] && now < today[1]) return [true, S().open(hm(today[1]))];
 		if (today && now < today[0]) return [false, S().today(hm(today[0]))];
-		let k = 1; while (!HOURS[(dow + k) % 7]) k++;
+		let k = 1; while (!HOURS[(dow + k) % 7] || festivo(k)) k++;
 		const nd = (dow + k) % 7;
 		return [false, S().later(k, S().days[nd], hm(HOURS[nd][0]))];
 	};
@@ -928,7 +931,7 @@ mark { background: linear-gradient(transparent 58%, rgba(244, 166, 207, .75) 58%
 		let k = 0, n = 0;
 		while (n < 6 && k < 14) {
 			const dt = new Date(Date.UTC(Y, M, D + k)), w = dt.getUTCDay(), h = HOURS[w];
-			if (h && !(k === 0 && now > h[1] - 60)) {
+			if (h && !festivo(k) && !(k === 0 && now > h[1] - 60)) {
 				const kk = k, b = d.createElement('button'); b.type = 'button'; b.className = 'chip'; b.dataset.k = k;
 				const sm = d.createElement('small'); sm.textContent = k === 0 ? S().hoy : k === 1 ? S().man : S().short[w];
 				b.append(sm, d.createTextNode(dt.getUTCDate()));
