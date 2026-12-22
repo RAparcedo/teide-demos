@@ -861,9 +861,9 @@ Repetimos seguro.</p><footer><b>D.R.</b><span data-en="Google · November 2022">
 	var OPTS = {"svc": [["osteo", "Osteopatía", "Osteopathy", "de osteopatía"], ["acu", "Acupuntura", "Acupuncture", "de acupuntura"], ["otro", "Otra cosa", "Something else", ""]], "franja": [["manana", "Por la mañana", "Morning", "por la mañana"], ["tarde", "Por la tarde", "Afternoon", "por la tarde"], ["igual", "Me da igual", "Either", "a la hora que mejor les venga"]], "vez": [["primera", "Es la primera vez", "It's my first time", "Sería la primera vez que voy."], ["vuelvo", "Ya he venido antes", "I've been before", "Ya he ido otras veces."]]};
 	var lang = 'es';
 	var T = {
-		es: { open: 'Abierto', closed: 'Cerrado', closes: 'hasta las ', opensToday: 'abre hoy a las ', opensOn: 'abre el ', at: ' a las ', now: 'ahora',
+		es: { open: 'Abierto', closed: 'Cerrado', fest: ['Festivo', 'horario por confirmar'], closes: 'hasta las ', opensToday: 'abre hoy a las ', opensOn: 'abre el ', at: ' a las ', now: 'ahora',
 			days: ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'], plank: ['Toque una tabla y se mece', '¡Esa se mece!', 'Otra más…', 'Muy bien: «Descansa».'] },
-		en: { open: 'Open', closed: 'Closed', closes: 'until ', opensToday: 'opens today at ', opensOn: 'opens ', at: ' at ', now: 'now',
+		en: { open: 'Open', closed: 'Closed', fest: ['Holiday', 'check the hours'], closes: 'until ', opensToday: 'opens today at ', opensOn: 'opens ', at: ' at ', now: 'now',
 			days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], plank: ['Tap a plank and it swings', 'That one swings!', 'One more…', 'Good: «Rest».'] }
 	};
 	var hm = function (m) { return Math.floor(m / 60) + ':' + ('0' + (m % 60)).slice(-2); };
@@ -884,6 +884,8 @@ Repetimos seguro.</p><footer><b>D.R.</b><span data-en="Google · November 2022">
 	$$('.hero, .ch').forEach(function (s) { offIO.observe(s); });
 
 	/* ---- Canary time ---- */
+	/* public holidays, from demo-lane/looks/festivos.py */
+	window.festivo = window.festivo || function (k) { var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return '2026-12-25 2027-01-01 2027-01-06 2027-02-02 2027-03-25 2027-03-26 2027-05-01 2027-08-16 2027-10-12 2027-11-01 2027-12-06 2027-12-08 2027-12-25'.indexOf(new Date(Date.UTC(+p.year, p.month - 1, +p.day + (k || 0))).toISOString().slice(0, 10)) > -1; };
 	function canary(date) {
 		var p = {};
 		new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false })
@@ -891,13 +893,15 @@ Repetimos seguro.</p><footer><b>D.R.</b><span data-en="Google · November 2022">
 		return { dow: { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[p.weekday], min: (+p.hour % 24) * 60 + (+p.minute), h: ('0' + (+p.hour % 24)).slice(-2), m: p.minute };
 	}
 	function status() {
+		if (festivo()) return { fest: true, open: false };
 		var n = canary(), today = HOURS[n.dow] || [], i, k;
 		for (i = 0; i < today.length; i++) if (n.min >= today[i][0] && n.min < today[i][1]) return { open: true, until: today[i][1] };
 		for (i = 0; i < today.length; i++) if (n.min < today[i][0]) return { open: false, today: true, at: today[i][0] };
-		for (k = 1; k <= 7; k++) { var dw = (n.dow + k) % 7; if ((HOURS[dw] || []).length) return { open: false, day: dw, at: HOURS[dw][0][0] }; }
+		for (k = 1; k <= 9; k++) { var dw = (n.dow + k) % 7; if (!festivo(k) && (HOURS[dw] || []).length) return { open: false, day: dw, at: HOURS[dw][0][0] }; }
 		return { open: false };
 	}
 	function statusText(s, t) {
+		if (s.fest) return { w: t.fest[0], d: t.fest[1] };
 		var detail = s.open ? t.closes + hm(s.until) : s.today ? t.opensToday + hm(s.at) : s.day != null ? t.opensOn + t.days[s.day] + t.at + hm(s.at) : '';
 		return { w: s.open ? t.open : t.closed, d: detail };
 	}
@@ -1260,7 +1264,7 @@ Repetimos seguro.</p><footer><b>D.R.</b><span data-en="Google · November 2022">
 		var out = [], k = 0, now = canary();
 		while (out.length < 8 && k < 16) {
 			var dt = new Date(Date.now() + k * 864e5), c = canary(dt), sl = HOURS[c.dow] || []; k++;
-			if (!sl.length) continue;
+			if (!sl.length || festivo(k - 1)) continue;
 			if (k === 1 && now.min > sl[0][1] - 60) continue;
 			var f = function (l, o) { o.timeZone = 'Atlantic/Canary'; return new Intl.DateTimeFormat(l, o).format(dt); };
 			var hrs = hm(sl[0][0]).replace(':00', '') + '–' + hm(sl[0][1]).replace(':00', '');
