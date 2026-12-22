@@ -404,6 +404,15 @@ p { margin: 0 0 1em; }
 .sticky .btn { flex: 1; box-shadow: 0 14px 30px -8px rgba(0, 0, 0, .7); }
 @media (min-width: 900px) { .sticky { display: none; } }
 @media (prefers-reduced-motion: reduce) { .sticky { transition: none; } }
+/* narrow phones (320 to 379 px): nothing runs off the right edge */
+@media (max-width: 379px) {
+	.hero-grid, .lp { grid-template-columns: minmax(0, 1fr); }
+	#h1 { font-size: 23vw; }
+	.hero .kick { letter-spacing: .12em; }
+	.trk { grid-template-columns: 1.8rem minmax(0, 1fr) auto; gap: .6rem; }
+	.trk b { font-size: 1.25rem; }
+	.sticky .btn { white-space: nowrap; }
+}
 </style>
 </head>
 <body>
