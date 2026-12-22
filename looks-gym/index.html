@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2307081a'/%3E%3Crect x='6' y='14' width='20' height='4' rx='2' fill='%234b44ff'/%3E%3Crect x='4' y='9' width='4' height='14' rx='1.5' fill='%23ff6a1c'/%3E%3Crect x='24' y='9' width='4' height='14' rx='1.5' fill='%23ff6a1c'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/anton-text.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/film/hero-t-540.webp" imagesrcset="assets/film/hero-t-540.webp 540w, assets/film/hero-t-900.webp 900w" imagesizes="100vw" media="not all and (min-width: 900px)" fetchpriority="high"><link rel="preload" as="image" href="assets/film/hero-w-960.webp" imagesrcset="assets/film/hero-w-960.webp 960w, assets/film/hero-w-1440.webp 1440w" imagesizes="(min-width: 1100px) calc(100vw - 15rem), 100vw" media="(min-width: 900px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/film/hero-t-540.webp" imagesrcset="assets/film/hero-t-540.webp 540w, assets/film/hero-t-780.webp 780w" imagesizes="(min-resolution: 2.5dppx) 66vw, 100vw" media="not all and (min-width: 900px)" fetchpriority="high"><link rel="preload" as="image" href="assets/film/hero-w-960.webp" imagesrcset="assets/film/hero-w-960.webp 960w, assets/film/hero-w-1440.webp 1440w" imagesizes="(min-width: 1100px) calc(100vw - 15rem), 100vw" media="(min-width: 900px)" fetchpriority="high">
 <script>
 /* Motion is opt-in: without this class every element sits in its finished state (JS off, reduced motion).
    If the main script never finishes, the class comes off again after 3 s and everything shows. */
@@ -435,7 +435,7 @@ main, .foot, .lk-end { margin-left: var(--rail); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
 /* ---------- the looks systems (demo-lane/looks) ---------- */
-@font-face { font-family: "LK anton"; src: url(data:font/woff2;base64,d09GMgABAAAAAARoAA4AAAAACKQAAAQVAAIdsgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgRQcKgZgAGQRCAqEfINvATYCJAMsCxgABCAFhTYHIBsKBwiehbHbYojIqVS2r3IWZ4jnv/a6c9/u/iS0ploREpmJkBj1JVLgEAaNQhnGNyMwoE6bUD1pUyFwAeF3gEVE3fa7pCbQhAIs0qApgQgSTDSwIMHs+x9AXff/f+/49ZuA4TweWQEnssZtU/fc80Eam+YEDKiTRemitSzwNlCYWSq6IXqxYpkFlZsIdgAlYiWCLfcUyIuHXxj4R3JZAfg6/BtFe3pJAZhUcl0pypZb2tEhHFHdg59VD1TOcfY9S2QtgguSyDy8q9Dcac658Cs1N/1HppLJDuUCPatIQxiMiXoWvDbH14M5bQh1xd9+WSvLcADXorvsvwnAaiMvAoHx0h+AaxQUGk5QBCeonsEBIQquOXPlyVug6AoI/H7rDthvj9122lCEGHEHQcRtw9k4SXgDO657x47ZhbkT9SgPxqSKxVQ6j83nsDi1ouqaRG5VYkJ1bVxYHI9TK6jmxrCjEjk17OSeayRG621O79WrqIHSfIjdcwXTeZDTe51E4ZGbriT30WitPL2cm9gpzdeMBFcDJHaex2RHXOHU8qpliEfmm8sIq4pbw+xzMkpjB9CHkjVfN/nAKzG9rSF2D20Jj1bDi0/kVVEDQP9S5LRp411XTg1jbN3z6Gw2w3DpHIzr4VmXS+jBMbNf9iCcXfHAf/K0KxOmSVQLqJcbhXgu2P/i7TVLnBI8rT8UW7itV5ZADawwl4s9bIu9V5taGXrb2qf4v3h5AR+C6unf327YtHfAU3Q0ao71TD+5vXGwPNzTMEqji5Z7/06QrSP1247GLsYa/QuTbkwvKwm0O8eyTWsyy03OUslnLHD5wl3yxY6X9uWLQSSHbeDra3tAFIdSVISPgsv3/n10e3Tn5dWrMvzI7WPnR593DZod2xIQ1R4TYuIBg1k0Njc+OTQ5NE7UNtcVgKDGTQ5n+B2JAruvTAET8PX/0oBvn6dBYNcPtFX0D2BSIFzcwPiNpLYHIJTDt/NPQB7hMqexyUNsygWsI0GAowkr/gjIk/wRbJUHIOHX3aCBEG9bmlGkZYF36NLEgXWasudT01w6091N2ST60+wWffy4bs9TMxWuChWpViJbpixlCAoyiYQwwNLPd1agTKEChCAlCuVIl6rMhJVjlkIcLUUwpS0tU6SUDSmpTNkMFyqXQiJVoXy4qFChTHnSZYwxXKaUdEyvR+SVkCrN+PFFSDbEEOkhlstD/UuMiFA6drRUurLQkVlWCNnzto+GhNAOlgGVVD4dYViYJ1uqdAXEQBqgKFcgjUoQK4R0Cnrza1KgIpeaEXr9SMwSIih8qewZk5xEWva+4fiOWWGyCgnZa6cUeQbeyp02G5nHJ2fBXaPL2CDOhUqlnjsU7TxIZoN5JDErmQSpQB78nAmFYuj/LGYA) format("woff2"); font-display: block; }
+@font-face { font-family: "LK anton"; src: url(data:font/woff2;base64,d09GMgABAAAAAARwAA4AAAAACKQAAAQbAAIdsgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgRQcKgZgAGQRCAqEfINvATYCJAMsCxgABCAFhTYHIBsKBwguCmNjdthDROrJrNT25Jt1FjVE9P2y9by/u3eEFIVEXp2QGLUSKXDRolEoQ/lkBAd12oT69bypEIg19DvAIqJu+11SE2hCARZp0JRABAkmGliQYPb9D6CuOyuwEv//e8ev3wQM5/HICjiRNW6buueeD9LYNCdgQJ0sShetZYG3gcLMUtEN0YsVyyyo3ESwDCgRCyJYdE0AvVgCI4F+pFUWA10H/0bRnlVeDEQquU4pyqJLWtZB2KS6e35WPVA5xtnX/KG1CC5IIvPwLoTmTnPOhV9Qc9O/5S1xcSgX6LIKNQo9/YQ9Czw2x9cDYzoh1BV/+2GtqYQDcC6uy/ubDLCwoRcBgf7FPwDOYVBo2IYRbMO6B9YxYXBOz8jKLkRcBQSBv3UH7LfHbjttKEKMuAMj4pZgd5wkeAJ2XOftd8wuzJ2oi/JgRCybjcXTyHQKidLAqqtPodamJNc1JEYm0igNjDpqPDk2hVJPTuu/hiJ03KYMXL0KNWDaDpH7r8BwHqQMXEdhaOjWK2mDOFwHTS/nJiyXtmtGgqsBFDnPI5Kjr1AaaHUyREPzzWWEVEutJ/Y5CaWxA/BDydqum3zglfiB1hC5n7aEhqunJaXQarHBgP/S5bRp28aVUyMJW/c8OpvNcH+bA/318KzhEnpwmNkvexBFrn4Q5DLtiiOOaAH2cgsTnjP2v3h7zd8pxtOmQwkl2wZ4ydiQal8+26Iss6/2DnC3K9XpQS9eXoAPRt307283bNo7bGUdbY58ZiBf7RnGj7K6x0pk0XL772TeOtSQciJhMczgv0jphullpQLuzvdv03JZMPFJIv6MBYYv1CVfVLTML18MIvlkN6fT9oBYCqa0FD4yLt/799H06M7Lq1dl+JHpY+dHnzeGzk5oD47tig/3soDbzJqcm5QWkRaRyOqcawSAoMZNmoNrUhiqr0QGEeDr/6UBvkO9vgC5fsCtwn8ABgXCxQ30v5HU0gAI5fCl/BOcR3Ca0zDPQ5iXCzALB4IdTVjxR3Ce5I/DYnkAJPy6CzgQ4m1TI4y0JOAddGli3TpNWfWpaU6d6e5M2SD606wUV/hx3aq7ZioYlShVp1yeHLkqIQR4EhGRgGWdr1esUoliiFDlSuTLkqHShFVhrhIcrYDwpi2tVKqCAhdXjjyGC1VJx5GhRBFcVKJEjkJZsscYrlSBO6bXEnk5pEofgZwQaYYYLivEKoWof7kRISrGjlbIUhk6MssKIW/e9tEQEdHBsqGGymdBDAsL5cmQpZgYyAQUVYplUjlkhZBFQbvAJoUodakZoTeQxPwhmsJXyJsx8XGkZe8bju+YFaaplpC3dkpXaOCt2WmzkXl80gvrGl1JATkXqpBx7lC688CZDRbixKx8ErhCWAQ6EwzF0P9ZGAEAAAA=) format("woff2"); font-display: block; }
 .lk-name { display: grid; gap: var(--lk-name-gap, 2.4cqw); container-type: inline-size; margin: 0; font-family: "LK anton", var(--lk-name-fallback, Impact, sans-serif); font-weight: 400; font-style: normal; letter-spacing: 0; text-transform: none;  }
 .lk-ln { display: block; white-space: nowrap; line-height: 1; font-size: calc((100vw - 2 * var(--lk-gut, 1.15rem)) / var(--r)); font-size: min(calc(100cqw / var(--r)), calc(var(--lk-name-max-h, min(54cqw, 24svh)) / var(--h))); height: calc(var(--h) * 1em); margin-left: calc(var(--l) * -1em); }
 .lk-ln > span { display: block; margin-top: calc(var(--t) * -1em); }
@@ -518,12 +518,24 @@ main, .foot, .lk-end { margin-left: var(--rail); }
 .lk-dock-inc { display: inline-flex; align-items: center; gap: 3px; margin: 0 0 0 8px; padding: 0; border: 0; background: none; color: var(--lk-dock-fg); font: inherit; font-size: 12px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .lk-dock-inc svg { width: 9px; height: 9px; transition: transform .2s; }
 .lk-dock-inc[aria-expanded="true"] svg { transform: rotate(180deg); }
+.lk-dock-links { display: flex; align-items: center; gap: 12px; min-height: 26px; }
+.lk-dock-links .lk-dock-inc { margin: 0; min-height: 26px; white-space: nowrap; }
+.lk-dock-talk { color: var(--lk-dock-fg); font-size: 12px; font-weight: 600; line-height: 26px; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.lk-dock-two { flex: 1 1 auto; min-width: 0; }
+.lk-dock-two .lk-dock-l { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lk-dock-two .lk-dock-l b { display: inline; font-size: 12px; }
+.lk-end .lk-dock-talk { font-size: 14px; line-height: 44px; }
+.lk-end details { flex: 1 1 100%; }
+.lk-end summary { display: inline-block; min-height: 44px; line-height: 44px; cursor: pointer; color: var(--lk-dock-fg); font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.lk-end details p { max-width: 62ch; margin: 4px auto 0; text-align: left; font-size: 14px; line-height: 1.5; color: var(--lk-dock-fg); }
 .lk-dock-panel { margin: 4px 8px 2px; padding: 12px 14px; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--lk-dock-line); font-size: 13px; line-height: 1.5; }
 .lk-dock-panel[hidden] { display: none; }
 .lk-dock-panel p { margin: 0; }
 .lk-dock-say { display: none; }
 .lk-dock.lk-shown:not(.lk-say) .lk-dock-say { display: grid; }
 .lk-dock-say i { position: absolute; top: 9px; right: 9px; width: 7px; height: 7px; border-radius: 50%; background: var(--lk-dock-go-bg); }
+@media (max-width: 384px) { .lk-dock-two + .lk-dock-go svg { display: none; } .lk-dock-row:has(.lk-dock-two) { padding-left: 10px; gap: 4px; } .lk-dock-links { gap: 9px; } }
+@media (max-width: 340px) { .lk-dock-links .lk-dock-inc, .lk-dock-talk { font-size: 11px; } .lk-dock-two + .lk-dock-go { padding: 0 9px; font-size: 12px; } .lk-dock-two ~ .lk-dock-x { width: 26px; } }
 @media (max-width: 359px) { .lk-dock-go svg { display: none; } .lk-dock-tx small { display: none; } }
 @media (min-width: 760px) { .lk-dock { --lk-gap: 16px; left: auto; width: min(26rem, calc(100% - 32px)); } }
 /* the same line under the footer */
@@ -793,7 +805,7 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 <main id="top">
 	<!-- 0 · hero -->
 	<section class="hero" aria-labelledby="h-name" data-lk-pace="quiet">
-		<div class="hero-ph"><div class="lk-film" data-lk-film data-tall="assets/film/hero-t" data-wide="assets/film/hero-w" data-wide-mq="(min-width: 900px)" data-gate="html.done" data-after="2.8"><picture><source media="(min-width: 900px)" srcset="assets/film/hero-w-960.webp 960w, assets/film/hero-w-1440.webp 1440w" sizes="(min-width: 1100px) calc(100vw - 15rem), 100vw" width="1280" height="720"><img src="assets/film/hero-t-540.webp" srcset="assets/film/hero-t-540.webp 540w, assets/film/hero-t-900.webp 900w" sizes="100vw" width="540" height="960" alt="La sala de Colina GYM con las tiras de luz azul encendidas" data-en-alt="Colina GYM&#x27;s gym floor with the blue light strips on" fetchpriority="high" decoding="async"></picture><video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video><button class="lk-film-pause" type="button" aria-pressed="false" aria-label="Pausar el vídeo"><svg class="lk-i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z" fill="currentColor"/></svg><svg class="lk-i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.2v11.6L13.5 8z" fill="currentColor"/></svg></button></div></div>
+		<div class="hero-ph"><div class="lk-film" data-lk-film data-tall="assets/film/hero-t" data-wide="assets/film/hero-w" data-wide-mq="(min-width: 900px)" data-gate="html.done" data-after="2.8"><picture><source media="(min-width: 900px)" srcset="assets/film/hero-w-960.webp 960w, assets/film/hero-w-1440.webp 1440w" sizes="(min-width: 1100px) calc(100vw - 15rem), 100vw" width="1280" height="720"><img src="assets/film/hero-t-540.webp" srcset="assets/film/hero-t-540.webp 540w, assets/film/hero-t-780.webp 780w" sizes="(min-resolution: 2.5dppx) 66vw, 100vw" width="540" height="960" alt="La sala de Colina GYM con las tiras de luz azul encendidas" data-en-alt="Colina GYM&#x27;s gym floor with the blue light strips on" fetchpriority="high" decoding="async"></picture><video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video><button class="lk-film-pause" type="button" aria-pressed="false" aria-label="Pausar el vídeo"><svg class="lk-i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z" fill="currentColor"/></svg><svg class="lk-i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.2v11.6L13.5 8z" fill="currentColor"/></svg></button></div></div>
 		<svg class="leds" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">
 			<path pathLength="1" style="--i:0" d="M-20 70 L1020 300"/>
 			<path pathLength="1" style="--i:1" d="M-20 128 L1020 370"/>
@@ -876,7 +888,7 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 	</section>
 
 	<!-- the breath: one photo, one line -->
-	<section class="lk-quiet" data-lk-shot="quiet-1" data-lk-pace="quiet" style="--lk-q-r:4/5;--lk-q-rw:16/9"><div class="lk-quiet-ph"><img src="assets/img/luces-480.webp" srcset="assets/img/luces-480.webp 480w, assets/img/luces-780.webp 780w, assets/img/luces-960.webp 960w" sizes="100vw" width="960" height="1200" loading="lazy" decoding="async" alt="La sala con las tiras de luz encendidas en el techo y las máquinas de discos naranjas y negras" data-en-alt="The gym floor with the light strips on along the ceiling and the orange and black plate-loaded machines"></div><p class="lk-quiet-line" data-en="Blue light and iron.">Luz azul y hierro.</p></section>
+	<section class="lk-quiet" data-lk-shot="quiet-1" data-lk-pace="quiet" style="--lk-q-r:4/5;--lk-q-rw:16/9"><div class="lk-quiet-ph"><img src="assets/img/luces-480.webp" srcset="assets/img/luces-480.webp 480w, assets/img/luces-780.webp 780w, assets/img/luces-960.webp 960w" sizes="(min-resolution: 2.5dppx) 66vw, 100vw" width="960" height="1200" loading="lazy" decoding="async" alt="La sala con las tiras de luz encendidas en el techo y las máquinas de discos naranjas y negras" data-en-alt="The gym floor with the light strips on along the ceiling and the orange and black plate-loaded machines"></div><p class="lk-quiet-line" data-en="Blue light and iron.">Luz azul y hierro.</p></section>
 
 	<!-- 3 · en la pared -->
 	<section class="sec s-muro" id="pared" aria-labelledby="h-pared" data-lk-pace="busy">
@@ -942,7 +954,7 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 	</section>
 
 	<!-- the breath: one photo, one line -->
-	<section class="lk-quiet" data-lk-shot="quiet-2" data-lk-pace="quiet" style="--lk-q-r:4/5;--lk-q-rw:16/9"><div class="lk-quiet-ph"><img src="assets/film/hero-t-540.webp" srcset="assets/film/hero-t-540.webp 540w, assets/film/hero-t-900.webp 900w" sizes="100vw" width="900" height="1600" loading="lazy" decoding="async" alt="El saco de boxeo colgado en la zona funcional, bajo la luz azul" data-en-alt="The punch bag hanging in the functional zone, under the blue light"></div><p class="lk-quiet-line" data-en="People come here to train.">Aquí se viene a entrenar.</p></section>
+	<section class="lk-quiet" data-lk-shot="quiet-2" data-lk-pace="quiet" style="--lk-q-r:4/5;--lk-q-rw:16/9"><div class="lk-quiet-ph"><img src="assets/film/hero-t-540.webp" srcset="assets/film/hero-t-540.webp 540w, assets/film/hero-t-780.webp 780w" sizes="(min-resolution: 2.5dppx) 66vw, 100vw" width="780" height="1387" loading="lazy" decoding="async" alt="El saco de boxeo colgado en la zona funcional, bajo la luz azul" data-en-alt="The punch bag hanging in the functional zone, under the blue light"></div><p class="lk-quiet-line" data-en="People come here to train.">Aquí se viene a entrenar.</p></section>
 
 	<!-- 6 · su pase -->
 	<section class="sec s-pase" id="pase" aria-labelledby="h-pase" data-lk-pace="busy">
@@ -1012,7 +1024,7 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 	</div>
 	<p class="credit"><span data-en="Website by">Diseño web:</span> <a href="https://teide-digital.com/" style="white-space:nowrap">Teide Digital</a></p>
 </footer>
-<div class="lk-end" id="lk-end" style="--lk-dock-bg:#07081a;--lk-dock-fg:#fbfaf8;--lk-dock-mute:#aeb0cc;--lk-dock-line:rgba(156,152,255,.28);--lk-dock-main-bg:#0e7a3c;--lk-dock-main-fg:#fff;--lk-dock-go-bg:#ff6a1c;--lk-dock-go-fg:#2a0e00"><div><p></p><a class="lk-dock-go" target="_blank" rel="noopener" href="https://wa.me/34643514240"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span></span></a></div></div>
+<div class="lk-end" id="lk-end" style="--lk-dock-bg:#07081a;--lk-dock-fg:#fbfaf8;--lk-dock-mute:#aeb0cc;--lk-dock-line:rgba(156,152,255,.28);--lk-dock-main-bg:#0e7a3c;--lk-dock-main-fg:#fff;--lk-dock-go-bg:#ff6a1c;--lk-dock-go-fg:#2a0e00"><div><p></p><a class="lk-dock-go" target="_blank" rel="noopener" href="https://wa.me/34643514240"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span></span></a><a class="lk-dock-talk" target="_blank" rel="noopener" href="https://wa.me/34643514240"></a><details><summary></summary><p></p></details></div></div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto" data-en-label="Photo">
 	<div><img id="lb-img" alt=""><p class="lb-cap" id="lb-cap"></p></div>
@@ -1020,7 +1032,7 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 </div>
 
 <!-- the dock sits BEFORE the page's script, so a first load in English (?lang=en) translates its label too -->
-<noscript><style>.lk-dock.lk-off { transform: none; visibility: visible; }</style></noscript><div class="lk-dock lk-off" id="lk-dock" style="--lk-dock-bg:#07081a;--lk-dock-fg:#fbfaf8;--lk-dock-mute:#aeb0cc;--lk-dock-line:rgba(156,152,255,.28);--lk-dock-main-bg:#0e7a3c;--lk-dock-main-fg:#fff;--lk-dock-go-bg:#ff6a1c;--lk-dock-go-fg:#2a0e00" role="region" aria-label="Contacto" data-en-label="Contact"><div class="lk-dock-reply"><div><div class="lk-dock-row"><p class="lk-dock-l"></p><a class="lk-dock-go" target="_blank" rel="noopener" href="https://wa.me/34643514240"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span></span></a><button type="button" class="lk-dock-x"><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 2l10 10M12 2 2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div></div></div><div class="lk-dock-bar"><a class="lk-dock-main" href="https://wa.me/34644727197?text=Hola%2C%20Colina%20GYM.%20Les%20escribo%20desde%20su%20web." target="_blank" rel="noopener" data-tap="wa"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span class="lk-dock-tx"><b data-en="Message on WhatsApp">Escribir por WhatsApp</b><small>644 72 71 97</small></span></a><a class="lk-dock-icon" href="tel:+34644727197" data-tap="call" aria-label="Llamar a Colina GYM" data-en-label="Call Colina GYM"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M6.6 3.5h2.6l1.4 4-1.9 1.3a12 12 0 0 0 6.5 6.5l1.3-1.9 4 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.700a2 2 0 0 1 2-2.2Z"/></svg></a><button type="button" class="lk-dock-icon lk-dock-say" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4.5 5.500h15v10.500h-8l-4 3.500v-3.500h-3z"/><path fill="currentColor" d="M9 10.700a1 1 0 1 1-2 0 1 1 0 0 1 2 0Zm4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0Zm4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></svg><i aria-hidden="true"></i></button></div></div>
+<noscript><style>.lk-dock.lk-off { transform: none; visibility: visible; }</style></noscript><div class="lk-dock lk-off" id="lk-dock" style="--lk-dock-bg:#07081a;--lk-dock-fg:#fbfaf8;--lk-dock-mute:#aeb0cc;--lk-dock-line:rgba(156,152,255,.28);--lk-dock-main-bg:#0e7a3c;--lk-dock-main-fg:#fff;--lk-dock-go-bg:#ff6a1c;--lk-dock-go-fg:#2a0e00" role="region" aria-label="Contacto" data-en-label="Contact"><div class="lk-dock-reply"><div><div class="lk-dock-panel" id="lk-dock-panel" hidden><p></p></div><div class="lk-dock-row"><div class="lk-dock-two"><p class="lk-dock-l"></p><div class="lk-dock-links"><button type="button" class="lk-dock-inc" aria-expanded="false" aria-controls="lk-dock-panel"><span></span><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M1.5 6.5 5 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><a class="lk-dock-talk" target="_blank" rel="noopener" href="https://wa.me/34643514240"></a></div></div><a class="lk-dock-go" target="_blank" rel="noopener" href="https://wa.me/34643514240"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span></span></a><button type="button" class="lk-dock-x"><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 2l10 10M12 2 2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div></div></div><div class="lk-dock-bar"><a class="lk-dock-main" href="https://wa.me/34644727197?text=Hola%2C%20Colina%20GYM.%20Les%20escribo%20desde%20su%20web." target="_blank" rel="noopener" data-tap="wa"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span class="lk-dock-tx"><b data-en="Message on WhatsApp">Escribir por WhatsApp</b><small>644 72 71 97</small></span></a><a class="lk-dock-icon" href="tel:+34644727197" data-tap="call" aria-label="Llamar a Colina GYM" data-en-label="Call Colina GYM"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M6.6 3.5h2.6l1.4 4-1.9 1.3a12 12 0 0 0 6.5 6.5l1.3-1.9 4 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.700a2 2 0 0 1 2-2.2Z"/></svg></a><button type="button" class="lk-dock-icon lk-dock-say" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4.5 5.500h15v10.500h-8l-4 3.500v-3.500h-3z"/><path fill="currentColor" d="M9 10.700a1 1 0 1 1-2 0 1 1 0 0 1 2 0Zm4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0Zm4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></svg><i aria-hidden="true"></i></button></div></div>
 <script>
 (function () {
 	'use strict';
@@ -1032,9 +1044,9 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 	var HOURS = [[], [[480, 1320]], [[480, 1320]], [[480, 1320]], [[480, 1320]], [[480, 1320]], [[480, 1200]]];
 	var lang = 'es';
 	var T = {
-		es: { open: 'Abierto', closed: 'Cerrado', closes: 'hasta las ', opensToday: 'abre hoy a las ', opensOn: 'abre el ', at: ' a las ',
+		es: { open: 'Abierto', closed: 'Cerrado', fest: ['Festivo', 'horario por confirmar'], closes: 'hasta las ', opensToday: 'abre hoy a las ', opensOn: 'abre el ', at: ' a las ',
 			days: ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'] },
-		en: { open: 'Open', closed: 'Closed', closes: 'until ', opensToday: 'opens today at ', opensOn: 'opens ', at: ' at ',
+		en: { open: 'Open', closed: 'Closed', fest: ['Holiday', 'check the hours'], closes: 'until ', opensToday: 'opens today at ', opensOn: 'opens ', at: ' at ',
 			days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'] }
 	};
 	var hm = function (m) { return Math.floor(m / 60) + ':' + ('0' + (m % 60)).slice(-2); };
@@ -1063,6 +1075,8 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 	}
 
 	/* ---- Canary time ---- */
+	/* public holidays, from demo-lane/looks/festivos.py */
+	window.festivo = window.festivo || function (k) { var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return '2026-12-25 2027-01-01 2027-01-06 2027-02-02 2027-03-25 2027-03-26 2027-05-01 2027-08-16 2027-10-12 2027-11-01 2027-12-06 2027-12-08 2027-12-25'.indexOf(new Date(Date.UTC(+p.year, p.month - 1, +p.day + (k || 0))).toISOString().slice(0, 10)) > -1; };
 	function canary(date) {
 		var p = {};
 		new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false })
@@ -1070,13 +1084,15 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 		return { dow: { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[p.weekday], min: (+p.hour % 24) * 60 + (+p.minute), h: ('0' + (+p.hour % 24)).slice(-2), m: p.minute };
 	}
 	function status() {
+		if (festivo()) return { fest: true, open: false };
 		var n = canary(), today = HOURS[n.dow] || [], i, k;
 		for (i = 0; i < today.length; i++) if (n.min >= today[i][0] && n.min < today[i][1]) return { open: true, until: today[i][1] };
 		for (i = 0; i < today.length; i++) if (n.min < today[i][0]) return { open: false, today: true, at: today[i][0] };
-		for (k = 1; k <= 7; k++) { var dw = (n.dow + k) % 7; if ((HOURS[dw] || []).length) return { open: false, day: dw, at: HOURS[dw][0][0], tomorrow: k === 1 }; }
+		for (k = 1; k <= 9; k++) { var dw = (n.dow + k) % 7; if (!festivo(k) && (HOURS[dw] || []).length) return { open: false, day: dw, at: HOURS[dw][0][0], tomorrow: k === 1 }; }
 		return { open: false };
 	}
 	function statusText(s, t) {
+		if (s.fest) return { w: t.fest[0], d: t.fest[1] };
 		var detail = s.open ? t.closes + hm(s.until) : s.today ? t.opensToday + hm(s.at) : s.day != null ? t.opensOn + t.days[s.day] + t.at + hm(s.at) : '';
 		return { w: s.open ? t.open : t.closed, d: detail };
 	}
@@ -1394,6 +1410,7 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 	}
 	if (document.readyState === 'complete') later(); else addEventListener('load', later);
 })();
+window.festivo = window.festivo || function (k) { var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return '2026-12-25 2027-01-01 2027-01-06 2027-02-02 2027-03-25 2027-03-26 2027-05-01 2027-08-16 2027-10-12 2027-11-01 2027-12-06 2027-12-08 2027-12-25'.indexOf(new Date(Date.UTC(+p.year, p.month - 1, +p.day + (k || 0))).toISOString().slice(0, 10)) > -1; };
 (function () {
 	var C = {"hours": [[], [[480, 1320]], [[480, 1320]], [[480, 1320]], [[480, 1320]], [[480, 1320]], [[480, 1200]]], "items": [{"star": 1, "b": ["4,8", "4.8"], "t": ["en Google · 77 reseñas", "on Google · 77 reviews"]}, {"t": ["Costa Adeje", null]}, {"t": ["C. Irlanda, 4", null]}, {"t": ["Gimnasio · Tenerife Sur", "Gym · South Tenerife"]}], "speed": 26};
 	var d = document, root = d.documentElement, box = d.querySelector('[data-lk-strip]');
@@ -1405,10 +1422,11 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 		if (!C.hours) return null;
 		var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
 		var day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), now = (+p.hour % 24) * 60 + +p.minute, open = null, next = null;
+		if (festivo()) return { open: false, a: L === 'en' ? 'Public holiday' : 'Hoy es festivo', b: L === 'en' ? 'check the hours' : 'horario por confirmar' };
 		(C.hours[day] || []).forEach(function (s) { if (now >= s[0] && now < s[1]) open = s; });
 		if (open) { var left = open[1] - now;
 			return { open: true, a: L === 'en' ? 'Open now' : 'Abierto ahora', b: left <= 45 ? (L === 'en' ? 'closes in ' + left + ' min' : 'cierra en ' + left + ' min') : (L === 'en' ? 'closes at ' : 'cierra a las ') + hm(open[1]) }; }
-		for (var k = 0; k < 8 && !next; k++) { var dd = (day + k) % 7; (C.hours[dd] || []).forEach(function (s) { if (!next && (k > 0 || s[0] > now)) next = { k: k, d: dd, t: s[0] }; }); }
+		for (var k = 0; k < 10 && !next; k++) { if (festivo(k)) continue; var dd = (day + k) % 7; (C.hours[dd] || []).forEach(function (s) { if (!next && (k > 0 || s[0] > now)) next = { k: k, d: dd, t: s[0] }; }); }
 		if (!next) return null;
 		return { open: false, a: L === 'en' ? 'Closed now' : 'Cerrado ahora', b: (L === 'en' ? 'opens ' : 'abre ') + (next.k === 0 ? (L === 'en' ? 'at ' : 'a las ') : next.k === 1 ? (L === 'en' ? 'tomorrow at ' : 'mañana a las ') : (L === 'en' ? 'on ' + DN.en[next.d] + ' at ' : 'el ' + DN.es[next.d] + ' a las ')) + hm(next.t) };
 	}
@@ -1444,8 +1462,9 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 	box.addEventListener('touchstart', hold(true), { passive: true }); box.addEventListener('touchend', hold(false), { passive: true }); box.addEventListener('touchcancel', hold(false), { passive: true });
 	if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; box.classList.toggle('lk-hold', !seen); }).observe(box);
 })();
+window.festivo = window.festivo || function (k) { var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return '2026-12-25 2027-01-01 2027-01-06 2027-02-02 2027-03-25 2027-03-26 2027-05-01 2027-08-16 2027-10-12 2027-11-01 2027-12-06 2027-12-08 2027-12-25'.indexOf(new Date(Date.UTC(+p.year, p.month - 1, +p.day + (k || 0))).toISOString().slice(0, 10)) > -1; };
 (function () {
-	var C = {"hours": [[], [[480, 1320]], [[480, 1320]], [[480, 1320]], [[480, 1320]], [[480, 1320]], [[480, 1200]]], "hide_when": [".lb.open", ".intro:not(.gone)"], "delay": 2600, "show": {"name": "Colina GYM", "short": "Colina GYM", "register": "ustedes", "includes": false}};
+	var C = {"hours": [[], [[480, 1320]], [[480, 1320]], [[480, 1320]], [[480, 1320]], [[480, 1320]], [[480, 1200]]], "hide_when": [".lb.open", ".intro:not(.gone)"], "delay": 2600, "show": {"start": true, "includes": true, "name": "Colina GYM", "short": "Colina GYM", "register": "ustedes"}};
 	var d = document, root = d.documentElement, dock = d.getElementById('lk-dock');
 	if (!dock) return;
 	var en = function () { return /^en/i.test(root.lang); };
@@ -1462,9 +1481,9 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 			var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
 			var day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), now = (+p.hour % 24) * 60 + +p.minute, L = en() ? 'en' : 'es';
 			var open = null, next = null;
-			(C.hours[day] || []).forEach(function (s) { if (now >= s[0] && now < s[1]) open = s; });
-			if (!open) for (var k = 0; k < 8 && !next; k++) { var dd = (day + k) % 7; (C.hours[dd] || []).forEach(function (s) { if (!next && (k > 0 || s[0] > now)) next = { k: k, d: dd, t: s[0] }; }); }
-			var txt = open ? (L === 'en' ? 'Open · closes at ' : 'Abierto · cierra a las ') + hm(open[1])
+			if (!festivo()) (C.hours[day] || []).forEach(function (s) { if (now >= s[0] && now < s[1]) open = s; });
+			if (!open) for (var k = 0; k < 10 && !next; k++) { if (festivo(k)) continue; var dd = (day + k) % 7; (C.hours[dd] || []).forEach(function (s) { if (!next && (k > 0 || s[0] > now)) next = { k: k, d: dd, t: s[0] }; }); }
+			var txt = festivo() ? (L === 'en' ? 'Public holiday · check the hours' : 'Festivo · horario por confirmar') : open ? (L === 'en' ? 'Open · closes at ' : 'Abierto · cierra a las ') + hm(open[1])
 				: next ? (L === 'en' ? 'Closed · opens ' : 'Cerrado · abre ') + (next.k === 0 ? (L === 'en' ? 'at ' : 'a las ') : next.k === 1 ? (L === 'en' ? 'tomorrow at ' : 'mañana a las ') : (L === 'en' ? 'on ' + DN.en[next.d] + ' at ' : 'el ' + DN.es[next.d] + ' a las ')) + hm(next.t) : '';
 			if (!txt) return;
 			sub.innerHTML = '<i class="lk-dot" aria-hidden="true"></i><span></span>'; sub.lastChild.textContent = txt;
@@ -1491,16 +1510,19 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 	if (!R || !S.name) return;
 	var nb = function (s) { return s.replace(/ €/g, ' €'); };
 	var T = {
-		es: { wide: 'Muestra preparada para ', narrow: 'Muestra para ', by: 'Rodolfo, Teide Digital', go: R[0], inc: 'Qué incluye', x: 'Cerrar', open: R[0],
+		es: { wide: 'Muestra preparada para ', narrow: 'Muestra para ', by: 'Rodolfo, Teide Digital', go: R[0], inc: 'Qué incluye', x: 'Cerrar', open: S.start ? 'Quiero empezar, o escribir a Rodolfo' : R[0], start: 'Quiero empezar', talk: R[0].split('? ')[1],
+				smsg: 'Hola Rodolfo. Quiero empezar con la web de ' + S.name + '.',
 			msg: 'Hola Rodolfo, ' + R[1] + ' la muestra de ' + S.name + ' y…',
 			panel: nb('<b>Qué incluye</b> — Web a medida de hasta 5 páginas, en español e inglés, con fotos reales de su negocio. Hosting, dominio, SEO local y la ficha de Google configurada. WhatsApp en un toque y cambios pequeños incluidos. <b>195 € de alta y 35 €/mes, sin permanencia.</b> Factura en regla, sin IGIC añadido. A los 12 meses pagados, la web es suya.') },
-		en: { wide: 'Sample made for ', narrow: 'Sample for ', by: 'Rodolfo, Teide Digital', go: 'Like it? Message me', inc: "What's included", x: 'Close', open: 'Like it? Message me',
+		en: { wide: 'Sample made for ', narrow: 'Sample for ', by: 'Rodolfo, Teide Digital', go: 'Like it? Message me', inc: "What's included", x: 'Close', open: S.start ? 'Start, or message Rodolfo' : 'Like it? Message me', start: "Let's start", talk: 'Message me',
+				smsg: "Hi Rodolfo. I'd like to go ahead with the website for " + S.name + '.',
 			msg: 'Hi Rodolfo, ' + R[2] + ' the sample for ' + S.name + ' and…',
 			panel: nb("<b>What's included</b> — A custom website of up to 5 pages, in Spanish and English, with real photos of your business. Hosting, domain, local SEO and your Google profile set up. One-tap WhatsApp and small changes included. <b>195 € setup and 35 €/month, no minimum term.</b> Proper invoice, no IGIC added. After 12 paid months, the website is yours.") }
 	};
 	var line = dock.querySelector('.lk-dock-l'), go = dock.querySelector('.lk-dock-row .lk-dock-go'), x = dock.querySelector('.lk-dock-x'), say = dock.querySelector('.lk-dock-say');
 	var inc = dock.querySelector('.lk-dock-inc'), panel = dock.querySelector('.lk-dock-panel'), end = d.getElementById('lk-end');
 	var endL = end && end.querySelector('p'), endGo = end && end.querySelector('.lk-dock-go');
+		var talk = dock.querySelector('.lk-dock-talk'), endTalk = end && end.querySelector('.lk-dock-talk'), endInc = end && end.querySelector('details');
 	function ping() {
 		try { if (new URLSearchParams(location.search).get('yo') === '1') return; if (localStorage.getItem('teide_yo') === '1') return; } catch (e) {}
 		if (navigator.webdriver && !window.__lkCheck) return;
@@ -1512,16 +1534,19 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 		try { fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true }); } catch (e) {}
 	}
 	function render() {
-		var t = T[en() ? 'en' : 'es'], href = 'https://wa.me/34643514240?text=' + encodeURIComponent(t.msg);
+		var t = T[en() ? 'en' : 'es'], wa = function (m) { return 'https://wa.me/34643514240?text=' + encodeURIComponent(m); }, href = wa(S.start ? t.smsg : t.msg), word = S.start ? t.start : t.go;
 		line.textContent = t.narrow; line.appendChild(d.createElement('b')).textContent = S.short || S.name;
-		go.lastChild.textContent = t.go; go.href = href;
+		go.lastChild.textContent = word; go.href = href;
+			if (talk) { talk.textContent = t.talk; talk.href = wa(t.msg); }
+			if (endTalk) { endTalk.textContent = t.go; endTalk.href = wa(t.msg); }
+			if (endInc) { endInc.firstChild.textContent = t.inc; endInc.lastChild.innerHTML = t.panel.replace(/^<b>.*?<\/b> — /, ''); }
 		x.setAttribute('aria-label', t.x); say.setAttribute('aria-label', t.open);
 		if (inc) { inc.firstChild.textContent = t.inc; panel.firstChild.innerHTML = t.panel; }
-		if (end) { endL.textContent = t.wide; endL.appendChild(d.createElement('b')).textContent = S.name; endL.appendChild(d.createTextNode(' · ' + t.by)); endGo.lastChild.textContent = t.go; endGo.href = href; }
+		if (end) { endL.textContent = t.wide; endL.appendChild(d.createElement('b')).textContent = S.name; endL.appendChild(d.createTextNode(' · ' + t.by)); endGo.lastChild.textContent = word; endGo.href = href; }
 	}
 	render();
 	new MutationObserver(render).observe(root, { attributes: true, attributeFilter: ['lang'] });
-	go.addEventListener('click', ping); if (endGo) endGo.addEventListener('click', ping);
+	[go, endGo, talk, endTalk].forEach(function (a) { if (a) a.addEventListener('click', ping); });
 	var shown = false, timer = 0;
 	function setSay(on) {
 		dock.classList.toggle('lk-say', on && !endIn);
@@ -1554,7 +1579,7 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 	[].forEach.call(all, function (n) { io.observe(n); });
 })();
 
-
+window.festivo = window.festivo || function (k) { var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return '2026-12-25 2027-01-01 2027-01-06 2027-02-02 2027-03-25 2027-03-26 2027-05-01 2027-08-16 2027-10-12 2027-11-01 2027-12-06 2027-12-08 2027-12-25'.indexOf(new Date(Date.UTC(+p.year, p.month - 1, +p.day + (k || 0))).toISOString().slice(0, 10)) > -1; };
 (function () {
 	var d = document, root = d.documentElement;
 	root.classList.add('lk-b-js');
@@ -1574,9 +1599,10 @@ html.lk-ink-js .lk-ink-ul:not(.lk-drawn) path { stroke-dashoffset: 5; }
 		return { day: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), min: (+p.hour % 24) * 60 + +p.minute }; }
 	function status(H, L) {
 		var t = now(), open = null, next = null;
+		if (festivo()) return { open: false, day: t.day, a: L === 'en' ? 'Public holiday' : 'Hoy es festivo', b: L === 'en' ? 'Check the hours' : 'Horario por confirmar' };
 		(H[t.day] || []).forEach(function (s) { if (t.min >= s[0] && t.min < s[1]) open = s; });
 		if (open) return { open: true, day: t.day, a: L === 'en' ? 'Open now' : 'Abierto ahora', b: (L === 'en' ? 'Closes at ' : 'Cierra a las ') + hm(open[1]) };
-		for (var k = 0; k < 8 && !next; k++) { var dd = (t.day + k) % 7; (H[dd] || []).forEach(function (s) { if (!next && (k > 0 || s[0] > t.min)) next = { k: k, d: dd, t: s[0] }; }); }
+		for (var k = 0; k < 10 && !next; k++) { if (festivo(k)) continue; var dd = (t.day + k) % 7; (H[dd] || []).forEach(function (s) { if (!next && (k > 0 || s[0] > t.min)) next = { k: k, d: dd, t: s[0] }; }); }
 		return { open: false, day: t.day, a: L === 'en' ? 'Closed now' : 'Cerrado ahora', b: next ? (L === 'en' ? 'Opens ' : 'Abre ') + (next.k === 0 ? (L === 'en' ? 'at ' : 'a las ') : next.k === 1 ? (L === 'en' ? 'tomorrow at ' : 'mañana a las ') : (L === 'en' ? 'on ' + DN.en[next.d] + ' at ' : 'el ' + DN.es[next.d] + ' a las ')) + hm(next.t) : '' };
 	}
 	[].forEach.call(d.querySelectorAll('[data-lk-hours]'), function (box) {
