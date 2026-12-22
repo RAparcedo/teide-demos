@@ -788,6 +788,8 @@ Gracias.</p>
 	});
 
 	/* ---------- opening hours: attending now? (Canary time) ---------- */
+	/* public holidays, from demo-lane/looks/festivos.py */
+	window.festivo = window.festivo || function (k) { var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return '2026-12-25 2027-01-01 2027-01-06 2027-02-02 2027-03-25 2027-03-26 2027-05-01 2027-08-16 2027-10-12 2027-11-01 2027-12-06 2027-12-08 2027-12-25'.indexOf(new Date(Date.UTC(+p.year, p.month - 1, +p.day + (k || 0))).toISOString().slice(0, 10)) > -1; };
 	function canary() {
 		try {
 			var p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date()), o = {};
@@ -798,14 +800,16 @@ Gracias.</p>
 	function hm(m) { return Math.floor(m / 60) + ':' + ('0' + m % 60).slice(-2); }
 	var DAYS = { es: ['el domingo', 'el lunes', 'el martes', 'el miércoles', 'el jueves', 'el viernes', 'el sábado'], en: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
 		it: ['domenica', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato'] };
+	var FEST = { es: 'Festivo · horario por confirmar', en: 'Holiday · check the hours', it: 'Festivo · orario da confermare' };
 	var ST = { es: ['Atendemos ahora · hasta las ', 'hoy', 'mañana', 'Ahora cerrado · volvemos ', ' a las '], en: ['Open now · until ', 'today', 'tomorrow', 'Closed now · back ', ' at '],
 		it: ['Aperti ora · fino alle ', 'oggi', 'domani', 'Ora chiusi · riapriamo ', ' alle '] };
 	function status() {
-		var t = canary(), slot = (HOURS[t.d] || [])[0], open = slot && t.m >= slot[0] && t.m < slot[1], txt, S = ST[lang];
-		if (open) txt = S[0] + hm(slot[1]);
+		var t = canary(), slot = (HOURS[t.d] || [])[0], fest = festivo(), open = !fest && slot && t.m >= slot[0] && t.m < slot[1], txt, S = ST[lang];
+		if (fest) txt = FEST[lang];
+		else if (open) txt = S[0] + hm(slot[1]);
 		else {
 			var k = 0, d = t.d, s = null;
-			if (slot && t.m < slot[0]) s = slot; else for (k = 1; k <= 7; k++) { d = (t.d + k) % 7; if ((HOURS[d] || [])[0]) { s = HOURS[d][0]; break; } }
+			if (slot && t.m < slot[0]) s = slot; else for (k = 1; k <= 9; k++) { d = (t.d + k) % 7; if (!festivo(k) && (HOURS[d] || [])[0]) { s = HOURS[d][0]; break; } }
 			var when = k === 0 ? S[1] : k === 1 ? S[2] : DAYS[lang][d];
 			txt = s ? S[3] + when + S[4] + hm(s[0]) : '';
 		}
