@@ -817,9 +817,9 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 	var SHELF = {}; [["jalea", "Jalea real", "Royal jelly"], ["colageno", "Colágeno", "Collagen"], ["melatonina", "Melatonina", "Melatonin"], ["barritas", "Barritas de proteínas", "Protein bars"], ["drenante", "Drenantes", "Draining drinks"], ["higado", "Para el hígado", "Liver support"], ["bach", "Flores de Bach", "Bach flowers"], ["herbora", "Complementos Herbora", "Herbora supplements"], ["cosmetica", "Cosmética natural", "Natural cosmetics"], ["sal", "Lámparas de sal", "Salt lamps"]].forEach(function (s) { SHELF[s[0]] = s; });
 	var lang = 'es';
 	var T = {
-		es: { open: 'Abierto', closed: 'Cerrado', closes: 'hasta las ', opensToday: 'abre hoy a las ', opensOn: 'abre el ', at: ' a las ', now: 'ahora',
+		es: { open: 'Abierto', closed: 'Cerrado', fest: ['Festivo', 'horario por confirmar'], closes: 'hasta las ', opensToday: 'abre hoy a las ', opensOn: 'abre el ', at: ' a las ', now: 'ahora',
 			days: ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'] },
-		en: { open: 'Open', closed: 'Closed', closes: 'until ', opensToday: 'opens today at ', opensOn: 'opens ', at: ' at ', now: 'now',
+		en: { open: 'Open', closed: 'Closed', fest: ['Holiday', 'check the hours'], closes: 'until ', opensToday: 'opens today at ', opensOn: 'opens ', at: ' at ', now: 'now',
 			days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'] }
 	};
 	var hm = function (m) { return Math.floor(m / 60) + ':' + ('0' + (m % 60)).slice(-2); };
@@ -840,6 +840,8 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 	$$('.hero, .ch').forEach(function (s) { offIO.observe(s); });
 
 	/* ---- Canary time ---- */
+	/* public holidays, from demo-lane/looks/festivos.py */
+	window.festivo = window.festivo || function (k) { var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return '2026-12-25 2027-01-01 2027-01-06 2027-02-02 2027-03-25 2027-03-26 2027-05-01 2027-08-16 2027-10-12 2027-11-01 2027-12-06 2027-12-08 2027-12-25'.indexOf(new Date(Date.UTC(+p.year, p.month - 1, +p.day + (k || 0))).toISOString().slice(0, 10)) > -1; };
 	function canary(date) {
 		var p = {};
 		new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Canary', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false })
@@ -847,13 +849,15 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 		return { dow: { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[p.weekday], min: (+p.hour % 24) * 60 + (+p.minute), h: ('0' + (+p.hour % 24)).slice(-2), m: p.minute };
 	}
 	function status() {
+		if (festivo()) return { fest: true, open: false };
 		var n = canary(), today = HOURS[n.dow] || [], i, k;
 		for (i = 0; i < today.length; i++) if (n.min >= today[i][0] && n.min < today[i][1]) return { open: true, until: today[i][1] };
 		for (i = 0; i < today.length; i++) if (n.min < today[i][0]) return { open: false, today: true, at: today[i][0] };
-		for (k = 1; k <= 7; k++) { var dw = (n.dow + k) % 7; if ((HOURS[dw] || []).length) return { open: false, day: dw, at: HOURS[dw][0][0], tomorrow: k === 1 }; }
+		for (k = 1; k <= 9; k++) { var dw = (n.dow + k) % 7; if (!festivo(k) && (HOURS[dw] || []).length) return { open: false, day: dw, at: HOURS[dw][0][0], tomorrow: k === 1 }; }
 		return { open: false };
 	}
 	function statusText(s, t) {
+		if (s.fest) return { w: t.fest[0], d: t.fest[1] };
 		var detail = s.open ? t.closes + hm(s.until) : s.today ? t.opensToday + hm(s.at) : s.day != null ? t.opensOn + t.days[s.day] + t.at + hm(s.at) : '';
 		return { w: s.open ? t.open : t.closed, d: detail };
 	}
@@ -1159,7 +1163,7 @@ html:not(.js) .topbar { background: rgba(238, 246, 228, .94); }
 		var base = Date.UTC(+p.year, +p.month - 1, +p.day), out = [];
 		for (var k = 0; k < 21 && out.length < 12; k++) {
 			var dt = new Date(base + k * 864e5), x = { id: dt.toISOString().slice(0, 10), k: k, dw: dt.getUTCDay(), d: dt.getUTCDate(), m: dt.getUTCMonth() };
-			if (daySlots(x).length) out.push(x);
+			if (!festivo(k) && daySlots(x).length) out.push(x);
 		}
 		return out;
 	}
