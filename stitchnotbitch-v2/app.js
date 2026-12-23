@@ -83,7 +83,7 @@
         done: function (t) { paper.classList.remove('on'); cnt.textContent = (t.stitches || 0).toLocaleString(C.lang); strand.style.display = 'none'; yb.style.setProperty('--y', yarnCol(t.d)); if (t.d.animal === 'other') cnt.parentNode.style.visibility = 'hidden'; else cnt.parentNode.style.visibility = ''; } });
       ready = true; make('new');
     }
-    function fromHash(go) { var m = /friend=([a-z.]+)/.exec(location.hash); if (!m) return false; load(m[1]); words(); if (ready) make('new'); if (go) $('#make').scrollIntoView(); return true; }
+    function fromHash(go) { var m = /friend=([a-z.]+)/.exec(location.hash); if (!m) return false; load(m[1]); words(); if (ready) make('new'); if (go) $('.or').scrollIntoView(); return true; }
     f.addEventListener('input', function (e) { touched = true; make(); }); f.addEventListener('submit', function (e) { e.preventDefault(); });
     addEventListener('hashchange', function () { fromHash(true); });
     $('.dice').addEventListener('click', function () {
@@ -91,8 +91,8 @@
       r('animal'); r('a'); r('b', v('a')); r('c', v('a')); r('extra'); r('yarn'); make('new');
     });
     fromHash(location.hash.indexOf('friend=') > 0); words(); seen(paper, begin, '0px 0px -25% 0px');
-    // the one bar at the bottom sends the sketch while the bench is on screen
-    if (dockA && 'IntersectionObserver' in window) { var h0 = dockA.href, t0 = $('span', dockA).textContent; new IntersectionObserver(function (e) { var on = e[0].isIntersecting; $('span', dockA).textContent = on ? C.send : t0; dockA.dataset.live = on ? 1 : ''; if (!on) dockA.href = h0; }, { rootMargin: '-45% 0px -45% 0px' }).observe($('#make')); dockA.addEventListener('click', function () { if (dockA.dataset.live) dockA.href = send.href; }); }
+    // the one bar at the bottom sends the sketch while the bench is on screen (never while the photo card above it is)
+    if (dockA && 'IntersectionObserver' in window) { var h0 = dockA.href, t0 = $('span', dockA).textContent; new IntersectionObserver(function (e) { var on = e[0].isIntersecting; $('span', dockA).textContent = on ? C.send : t0; dockA.dataset.live = on ? 1 : ''; if (!on) dockA.href = h0; }, { rootMargin: '-45% 0px -45% 0px' }).observe($('.make .grid')); dockA.addEventListener('click', function () { if (dockA.dataset.live) dockA.href = send.href; }); }
   })();
 
   /* ---- the blanket: filter and height order, squares slide to their new place ---- */
