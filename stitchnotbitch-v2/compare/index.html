@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Stitchnotbitch: now and new, side by side</title><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Tilt;src:url(../fonts/tilt.woff2) format("woff2")}@font-face{font-family:Fig;src:url(../fonts/figtree.woff2) format("woff2");font-weight:300 900}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:#2b1420;color:#fff6e6;font:500 1rem/1.35 Fig,system-ui,sans-serif;display:grid;grid-template-rows:auto 1fr;height:100dvh;overflow:hidden}
+header{display:flex;flex-wrap:wrap;gap:.5rem .6rem;align-items:center;padding:.6rem .75rem}
+h1{font:400 1.15rem/1 Tilt,sans-serif;margin:0 auto 0 .1rem}
+.g{display:flex;border-radius:12px;overflow:hidden;box-shadow:inset 0 0 0 2px #8b6474}
+button{font:inherit;font-weight:600;color:inherit;background:none;border:0;min-height:2.75rem;padding:.4rem .85rem;cursor:pointer}button[aria-pressed=true]{background:#ffd23f;color:#2b1420}
+button:focus-visible,a:focus-visible{outline:3px solid #ffd23f;outline-offset:2px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:0 6px 6px;min-height:0}
+section{display:grid;grid-template-rows:auto 1fr;min-height:0;min-width:0}
+h2{margin:0;font:400 1.05rem/1 Tilt,sans-serif;padding:.45rem .3rem .5rem;display:flex;justify-content:space-between;align-items:center;gap:.5rem}h2 a{color:#ffd23f;font:600 .92rem/1 Fig,sans-serif;padding:.5rem 0}
+.f{position:relative;overflow:hidden;border-radius:12px;background:#fff;min-height:0}
+.f.ph{background:#432030}
+iframe{position:absolute;top:0;left:50%;border:0;transform-origin:0 0;background:#fff}
+@media (max-width:40rem){h1{width:100%}#sync,.d{display:none}button{padding:.4rem .7rem}}
+</style></head><body>
+<header><h1>Stitchnotbitch, now and new</h1>
+<div class="g d" role="group" aria-label="Screen"><button data-w="390" aria-pressed="true">Phone</button><button data-w="1280" aria-pressed="false">Computer</button></div>
+<div class="g" role="group" aria-label="Page"><button data-p="" aria-pressed="true">Home</button><button data-p="toys/giraffe.html" aria-pressed="false">Gerry</button><button data-p="es/" aria-pressed="false">Español</button></div>
+<div class="g"><button id="sync" aria-pressed="false">Scroll both together</button></div><div class="g"><button id="again">Play again</button></div></header>
+<main><section><h2>Now <a id="la" target="_blank">open</a></h2><div class="f"><iframe id="a" title="The site as it is today"></iframe></div></section>
+<section><h2>New <a id="lb" target="_blank">open</a></h2><div class="f"><iframe id="b" title="The new version"></iframe></div></section></main>
+<script>
+(function(){var $=function(i){return document.getElementById(i)},F=[$("a"),$("b")],R=["../before/","../"],w=innerWidth>640&&/[?&]w=1280/.test(location.search)?1280:390,p="",sync=false,lock=0;
+function fit(){F.forEach(function(f){var b=f.parentNode.getBoundingClientRect(),s=Math.min(b.width/w,w<500?1:9);f.style.width=w+"px";f.style.height=b.height/s+"px";f.style.transform="scale("+s+")";f.style.marginLeft=-(w*s/2)+"px";f.parentNode.classList.toggle("ph",w<500)})}
+function file(){return p===""?"index.html":p==="es/"?"es/index.html":p}
+function go(){F.forEach(function(f,i){f.src=R[i]+file()});$("la").href=R[0]+file();$("lb").href=R[1]+file()}
+function hook(f,o){f.addEventListener("load",function(){try{var W=f.contentWindow;W.addEventListener("scroll",function(){if(!sync||lock)return;var O=o.contentWindow,D=W.document.documentElement,E=O.document.documentElement;lock=1;O.scrollTo({top:W.scrollY/(D.scrollHeight-W.innerHeight)*(E.scrollHeight-O.innerHeight),behavior:"instant"});requestAnimationFrame(function(){requestAnimationFrame(function(){lock=0})})},{passive:true})}catch(e){}})}
+hook(F[0],F[1]);hook(F[1],F[0]);
+function set(k,v){document.querySelectorAll("["+k+"]").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute(k)===String(v))})}
+document.querySelectorAll("[data-w]").forEach(function(b){b.onclick=function(){w=+b.dataset.w;set("data-w",w);fit();go()}});
+document.querySelectorAll("[data-p]").forEach(function(b){b.onclick=function(){p=b.dataset.p;set("data-p",p);go()}});
+$("sync").onclick=function(){sync=!sync;this.setAttribute("aria-pressed",sync)};$("again").onclick=go;
+set("data-w",w);addEventListener("resize",fit);fit();go()})();
+</script></body></html>
