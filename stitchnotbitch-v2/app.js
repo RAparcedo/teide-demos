@@ -1,4 +1,4 @@
-/* Stitchnotbitch v2: class photo, sketch bench, blanket, toy box, headings. No library. Everything rests when nothing happens. */
+/* Stitchnotbitch v2: class photo, the bunny on the hook, blanket, toy box, headings. No library. Everything rests when nothing happens. */
 (function () {
   'use strict';
   var D = document, H = D.documentElement, $ = function (s, r) { return (r || D).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || D).querySelectorAll(s)); };
@@ -38,62 +38,23 @@
     });
   })();
 
-  /* ---- the bench ---- */
+  /* ---- a bunny crocheted once, stitch by stitch. Something to watch: nothing to choose, nothing to send ---- */
   var bench = $('#bench');
-  if (bench) (function () {
-    var f = $('#mk'), paper = $('.paper'), hook = $('.hook'), strand = $('#strand'), yb = $('.yb'), cnt = $('.count b'), forT = $('.for'), letter = $('.letter'), send = $('#send'), mail = $('#mail'), dockA = $('.dock a'), b, ready = false, touched = false, n0 = 0;
-    var last = '', started = false;
-    function v(n) { var e = f.elements[n]; return e ? (e.value || '').trim() : ''; }
-    function design() { return { animal: v('animal'), a: v('a'), b: v('b'), c: v('c'), extra: v('extra'), yarn: v('yarn') }; }
-    function code() { return [v('animal'), v('a'), v('b'), v('c'), v('extra'), v('yarn'), v('size')].join('.'); }
-    function lab(n) { var i = $('input[name=' + n + ']:checked', f); return i ? i.dataset.l || '' : ''; }
+  if (bench && window.Yarn) seen($('.paper'), function () {
+    var paper = $('.paper'), hook = $('.hook'), strand = $('#strand'), yb = $('.yb'), cnt = $('.count b'), n0 = 0;
     function place(x, y) { // x, y as shares of the canvas
       var c = bench.getBoundingClientRect(), p = paper.getBoundingClientRect(), X = c.left - p.left + x * c.width, Y = c.top - p.top + y * c.height, hs = hook.getBoundingClientRect().width;
       hook.style.transform = 'translate(' + (X - hs * .13) + 'px,' + (Y - hs * .13) + 'px)';
       var bx = p.width - yb.offsetWidth * .6 - 10, by = p.height - yb.offsetHeight * .75;
       strand.setAttribute('d', 'M' + X + ' ' + Y + 'C' + (X + 30) + ' ' + (Y + 90) + ' ' + (bx - 70) + ' ' + (by + 40) + ' ' + bx + ' ' + by);
     }
-    function text() {
-      var other = v('animal') === 'other', what = other ? (v('what') || lab('animal')) : lab('animal'), L = [J.hi.replace('{what}', what), ''];
-      L.push(J.main + ': ' + lab('a'), J.second + ': ' + lab('b'), J.kind + ': ' + lab('yarn').toLowerCase());
-      if (!other && v('extra') !== 'none') L.push(J.extra + ': ' + lab('extra').toLowerCase() + ' (' + lab('c') + ')');
-      L.push(J.size + ': ' + lab('size'));
-      if (v('who')) L.push(J['for'] + ': ' + v('who')); if (v('when')) L.push(J.when + ': ' + v('when'));
-      return L.join('\n');
-    }
-    function words() {
-      var t = text(), full = t + '\n\n' + J.sketch + ': ' + location.href.split('#')[0] + '#friend=' + code();
-      letter.textContent = t; send.href = wa(full); mail.href = 'mailto:' + C.email + '?subject=' + encodeURIComponent(J.mail_s) + '&body=' + encodeURIComponent(full);
-      forT.hidden = !v('who'); forT.textContent = C['for'] + ' ' + v('who');
-      ['a', 'b', 'c'].forEach(function (n) { var s = $('[data-swn=' + n + ']'); if (s) s.textContent = lab(n); });
-      var o = v('animal') === 'other'; $('#fo').hidden = !o; $('#fx').hidden = o; $('#fc').hidden = o || v('extra') === 'none';
-    }
-    function make(how) {
-      words(); if (!ready) return; var c = code().split('.').slice(0, 6).join('.'); if (c === last) return;
-      var was = last.split('.'), now = c.split('.'); if (how !== 'new' && was[0] === now[0] && was[5] === now[5]) how = how || 'recolour'; else how = 'new'; last = c;
-      b.make(design(), how);
-    }
-    function load(c) { var p = c.split('.'), k = ['animal', 'a', 'b', 'c', 'extra', 'yarn', 'size']; p.forEach(function (x, i) { var e = k[i] && $('input[name=' + k[i] + '][value="' + x.replace(/[^a-z]/g, '') + '"]', f); if (e) e.checked = true; }); }
     function yarnCol(d) { var y = Yarn.YARN[d.a]; return typeof y === 'string' ? y : y[0]; }
-    function begin() {
-      if (started) return; started = true;
-      b = new Yarn.Bench(bench, { scale: Math.min(1.5, Math.max(1, (devicePixelRatio || 1) * bench.clientHeight / 760)), still: still,
-        start: function (t) { n0 = t.stitches; paper.classList.add('on'); strand.style.display = ''; yb.style.setProperty('--y', yarnCol(t.d)); strand.style.stroke = yarnCol(t.d); },
-        tick: function (x, y, i, n) { place(x, y); cnt.textContent = Math.round(i / n * n0).toLocaleString(C.lang); yb.style.transform = 'rotate(' + (-i * .35) + 'deg) scale(' + (1 - i / n * .28) + ')'; },
-        done: function (t) { paper.classList.remove('on'); cnt.textContent = (t.stitches || 0).toLocaleString(C.lang); strand.style.display = 'none'; yb.style.setProperty('--y', yarnCol(t.d)); if (t.d.animal === 'other') cnt.parentNode.style.visibility = 'hidden'; else cnt.parentNode.style.visibility = ''; } });
-      ready = true; make('new');
-    }
-    function fromHash(go) { var m = /friend=([a-z.]+)/.exec(location.hash); if (!m) return false; load(m[1]); words(); if (ready) make('new'); if (go) $('.or').scrollIntoView(); return true; }
-    f.addEventListener('input', function (e) { touched = true; make(); }); f.addEventListener('submit', function (e) { e.preventDefault(); });
-    addEventListener('hashchange', function () { fromHash(true); });
-    $('.dice').addEventListener('click', function () {
-      function r(n, not) { var l = $$('input[name=' + n + ']', f).filter(function (i) { return i.value !== not && !(n === 'animal' && (i.value === 'other' || i.checked)); }); return (l[Math.floor(Math.random() * l.length)].checked = true); }
-      r('animal'); r('a'); r('b', v('a')); r('c', v('a')); r('extra'); r('yarn'); make('new');
-    });
-    fromHash(location.hash.indexOf('friend=') > 0); words(); seen(paper, begin, '0px 0px -25% 0px');
-    // the one bar at the bottom sends the sketch while the bench is on screen (never while the photo card above it is)
-    if (dockA && 'IntersectionObserver' in window) { var h0 = dockA.href, t0 = $('span', dockA).textContent; new IntersectionObserver(function (e) { var on = e[0].isIntersecting; $('span', dockA).textContent = on ? C.send : t0; dockA.dataset.live = on ? 1 : ''; if (!on) dockA.href = h0; }, { rootMargin: '-45% 0px -45% 0px' }).observe($('.make .grid')); dockA.addEventListener('click', function () { if (dockA.dataset.live) dockA.href = send.href; }); }
-  })();
+    new Yarn.Bench(bench, { scale: Math.min(1.5, Math.max(1, (devicePixelRatio || 1) * bench.clientHeight / 760)), still: still,
+      start: function (t) { n0 = t.stitches; paper.classList.add('on'); yb.style.setProperty('--y', yarnCol(t.d)); strand.style.stroke = yarnCol(t.d); },
+      tick: function (x, y, i, n) { place(x, y); cnt.textContent = Math.round(i / n * n0).toLocaleString(C.lang); yb.style.transform = 'rotate(' + (-i * .35) + 'deg) scale(' + (1 - i / n * .28) + ')'; },
+      done: function (t) { paper.classList.remove('on'); cnt.textContent = (t.stitches || 0).toLocaleString(C.lang); strand.style.display = 'none'; yb.style.setProperty('--y', yarnCol(t.d)); }
+    }).make({ animal: 'bunny', a: 'cream', b: 'candy', c: 'teal', extra: 'bow', yarn: 'cotton' }, 'new');
+  }, '0px 0px -25% 0px');
 
   /* ---- the blanket: filter and height order, squares slide to their new place ---- */
   var bl = $('#blanket');
@@ -151,6 +112,7 @@
   var pose = $('.pose'), tb = $('#turn');
   if (pose && tb) { var im = $$('img', pose), at = 0; tb.addEventListener('click', function () { var nx = (at + 1) % im.length, i = im[nx], go = function () { im[at].hidden = true; i.hidden = false; at = nx; pose.classList.remove('turn'); void pose.offsetWidth; pose.classList.add('turn'); }; if (i.dataset.src) { i.onload = go; i.src = i.dataset.src; delete i.dataset.src; } else go(); }); }
 
-  /* the bar at the bottom leaves the footer alone */
-  var dock = $('.dock'), ft = $('.end') || $('.foot'); if (dock && ft && 'IntersectionObserver' in window) new IntersectionObserver(function (e) { dock.classList.toggle('off', e[0].isIntersecting); }, { rootMargin: '0px 0px -30% 0px' }).observe(ft);
+  /* the bar at the bottom steps aside for the footer, and while the same button is already on screen */
+  var dock = $('.dock'), away = [$('.end') || $('.foot'), $('#tell')].filter(Boolean), on = [];
+  if (dock && 'IntersectionObserver' in window) away.forEach(function (el, i) { new IntersectionObserver(function (e) { on[i] = e[0].isIntersecting; dock.classList.toggle('off', on.some(Boolean)); }, { rootMargin: i ? '0px 0px -8% 0px' : '0px 0px -30% 0px' }).observe(el); });
 })();
